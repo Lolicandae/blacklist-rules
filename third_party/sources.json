@@ -1,7 +1,7 @@
 {
   "adrules": {
     "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules_domainset.txt",
-    "sha256": "64e0aea2ab12f1d8b0fc789faf0ddd37b59608038fed8901de915db078c5a3a8",
+    "sha256": "8442da701349bb7717276566dbe1e2a6cb47a347f364f3a376213c7f08ae46f9",
     "kind": "Domain",
     "notices": "NOTICE.md",
     "outputs": {
@@ -288,7 +288,7 @@
   },
   "apple": {
     "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.yaml",
-    "sha256": "477dc7b621a2350d21446b1c0bf17708c1a73b2531b9367946fccc427ffa24f7",
+    "sha256": "c6c8f557711646dcbca0951d577db2093dee0f4fe87b62505faa37ede63e3ebb",
     "kind": "Domain",
     "notices": "licenses/MetaCubeX/LICENSE",
     "outputs": {
@@ -486,7 +486,7 @@
   },
   "surge_adrules": {
     "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list",
-    "sha256": "989b3e49ec59efdc221b6ce721cf1f52da156e5d1bdd78f02d41c90def1457a2",
+    "sha256": "04df5bc49d1d85bfa39f0a4486c71ce2aecd6155fa299f90a15b5956424f6a99",
     "kind": "SurgeSplit",
     "notices": "NOTICE.md",
     "outputs": {
@@ -890,7 +890,7 @@
   },
   "mrs_adrules": {
     "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules-mihomo.mrs",
-    "sha256": "0c025621da1cb47d502ff2febdd7772070f1a501bdc1dd353f0d024711848b3a",
+    "sha256": "b719798b95a9757afa96fb6061f17c72ad8e142e2f3b8e175cdd709c236c0258",
     "kind": "MrsDomain",
     "notices": "NOTICE.md",
     "outputs": {
