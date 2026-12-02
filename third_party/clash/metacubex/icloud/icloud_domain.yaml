@@ -2,9 +2,8 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/icloud.yaml
 # Notices: third_party/licenses/MetaCubeX/LICENSE
 payload:
-  - www-cdn.icloud.com.akadns.net
-  - +.applemx-icloud.com
-  - +.icloud-content.com
+  - +.icloudbox.net
+  - +.myicloud.net
   - +.icloud-isupport.com
   - +.icloud-sandbox.com
   - +.icloud.ch
@@ -27,9 +26,9 @@ payload:
   - +.icloud.sk
   - +.icloud.vn
   - +.icloudads.net
-  - +.icloudbox.net
-  - +.icloudbrowser.net
+  - +.icloud-content.com
   - +.icloude.com
+  - +.applemx-icloud.com
   - +.icloudhome.com
   - +.icloudmail.net
   - +.icloudmusic.net
@@ -44,9 +43,11 @@ payload:
   - +.icloudsetup.com
   - +.ios-icloud.com
   - +.me.com
-  - +.myicloud.net
+  - +.icloudbrowser.net
   - +.mylcloud.net
   - +.wwwicloud.com
+  - +.icloud.com.akadns.net
+  - +.icloud.com.edgekey.net
   - +.apple-icloud.cn
   - +.appleicloud.cn
   - +.icloud-apple.cn
