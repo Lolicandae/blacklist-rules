@@ -1,7 +1,7 @@
 {
   "adrules": {
     "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules_domainset.txt",
-    "sha256": "1983bf7c2e6da3e994496f84084b132cb30a9ef81ebf603a875051f3f5ac0fc3",
+    "sha256": "8198bbf1071fc5f53a80c1567bc1d8c82f50d1a80aa30dd8560564ef92aab83c",
     "kind": "Domain",
     "notices": "NOTICE.md",
     "outputs": {
@@ -150,7 +150,7 @@
   },
   "github": {
     "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.yaml",
-    "sha256": "b30aa61d5476764f5194f2f4a4b566f5055882394e75291af2237366e2077f80",
+    "sha256": "d13336c90dca1e73ab42da19c865e2e7f116d5288d061bc1bf9597fbc411d623",
     "kind": "Domain",
     "notices": "licenses/MetaCubeX/LICENSE",
     "outputs": {
@@ -288,7 +288,7 @@
   },
   "apple": {
     "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.yaml",
-    "sha256": "ae656817814dd612b0d8d814d11303cbbb94ce1f792ab88b4463f86adf81d1fa",
+    "sha256": "0114b267e36c6a9972bf23f05587eb825323a9f821811330dd0af0d1b7ecfe74",
     "kind": "Domain",
     "notices": "licenses/MetaCubeX/LICENSE",
     "outputs": {
@@ -387,7 +387,7 @@
   },
   "disney": {
     "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.yaml",
-    "sha256": "8931d356f6fdd841a74cbc0bd19f32c1b8a2e97f27ab0e5dc2116b84d9c519d2",
+    "sha256": "2da23ea7980af64b9506d2b769dd576508381dda1c2ccbc598e41724de4a925c",
     "kind": "Domain",
     "notices": "licenses/MetaCubeX/LICENSE",
     "outputs": {
@@ -486,7 +486,7 @@
   },
   "surge_adrules": {
     "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list",
-    "sha256": "6bd42fd4c8b3d4da9fad7a9476543390fe3f8e69a2c15cbb677dbbff4647258d",
+    "sha256": "fd4d9a430db7f83b48193277e3b2f94f97817ed56a7dbe8ace4d97a8a7bda522",
     "kind": "SurgeSplit",
     "notices": "NOTICE.md",
     "outputs": {
@@ -881,7 +881,7 @@
   },
   "surge_loyalsoldier_direct": {
     "source": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt",
-    "sha256": "595676b505ceb1fd71a62265fa069ee355953210dce63bac1b5d718696b52821",
+    "sha256": "5624f1377ed3ea423980d382a061b8932bebc138c38eec6189988f77fa105edc",
     "kind": "DomainSet",
     "notices": "licenses/Loyalsoldier/LICENSE",
     "outputs": {
@@ -890,7 +890,7 @@
   },
   "mrs_adrules": {
     "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules-mihomo.mrs",
-    "sha256": "bb877932df128534b7b7a5f4d743fafb3eb7fee842fe34d7530fcf8e14759993",
+    "sha256": "991afa85a404f3f4ce00362313250debd82dc7e5dc0e7a35773747a9ef0cfcfb",
     "kind": "MrsDomain",
     "notices": "NOTICE.md",
     "outputs": {
