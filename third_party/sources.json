@@ -1,7 +1,7 @@
 {
   "adrules": {
     "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules_domainset.txt",
-    "sha256": "8198bbf1071fc5f53a80c1567bc1d8c82f50d1a80aa30dd8560564ef92aab83c",
+    "sha256": "58965bec47d2c5eb2ad9a395731a60b7e8f32919d23108269c2a9ecb7dfd680e",
     "kind": "Domain",
     "notices": "NOTICE.md",
     "outputs": {
@@ -288,7 +288,7 @@
   },
   "apple": {
     "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.yaml",
-    "sha256": "0114b267e36c6a9972bf23f05587eb825323a9f821811330dd0af0d1b7ecfe74",
+    "sha256": "3e3c15a915ed6bbbe747daab57e5e92fee3a915d7382119e41dfa0f625ff7f4a",
     "kind": "Domain",
     "notices": "licenses/MetaCubeX/LICENSE",
     "outputs": {
@@ -387,7 +387,7 @@
   },
   "disney": {
     "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.yaml",
-    "sha256": "2da23ea7980af64b9506d2b769dd576508381dda1c2ccbc598e41724de4a925c",
+    "sha256": "a116bc6b8b5dfbab333cd3b4eb7156b4c86883faf43d8a1d81c7652b5ddafef8",
     "kind": "Domain",
     "notices": "licenses/MetaCubeX/LICENSE",
     "outputs": {
@@ -486,7 +486,7 @@
   },
   "surge_adrules": {
     "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list",
-    "sha256": "fd4d9a430db7f83b48193277e3b2f94f97817ed56a7dbe8ace4d97a8a7bda522",
+    "sha256": "c662d9449fba36d700e17bd912e7b51dd85369d53fe88685a2c470a1d67e939a",
     "kind": "SurgeSplit",
     "notices": "NOTICE.md",
     "outputs": {
@@ -890,7 +890,7 @@
   },
   "mrs_adrules": {
     "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules-mihomo.mrs",
-    "sha256": "991afa85a404f3f4ce00362313250debd82dc7e5dc0e7a35773747a9ef0cfcfb",
+    "sha256": "02dc317266e25d85016c8d8eb1192810c0e280eade2c87715e89c948a31fc7ee",
     "kind": "MrsDomain",
     "notices": "NOTICE.md",
     "outputs": {
