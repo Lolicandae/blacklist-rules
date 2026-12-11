@@ -1,7 +1,7 @@
 {
   "adrules": {
     "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules_domainset.txt",
-    "sha256": "eef7850600c13af7babb51e983c5a6e58a79625e401298ae5689f483dc5473e5",
+    "sha256": "61a1eed8a32cd13d963ae5203912b005e3266ae32cba5b5e6ea14e928b88f60c",
     "kind": "Domain",
     "notices": "NOTICE.md",
     "outputs": {
@@ -288,7 +288,7 @@
   },
   "apple": {
     "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.yaml",
-    "sha256": "0c0821e27409fe86e4fca8379c187f97a371467b379cbe9b80010f75972f45ad",
+    "sha256": "f843760a39baca35d0b4732ccbe7ebf6b1122f248dddaabd1ac83f349a9e985b",
     "kind": "Domain",
     "notices": "licenses/MetaCubeX/LICENSE",
     "outputs": {
@@ -387,7 +387,7 @@
   },
   "disney": {
     "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.yaml",
-    "sha256": "2da23ea7980af64b9506d2b769dd576508381dda1c2ccbc598e41724de4a925c",
+    "sha256": "a116bc6b8b5dfbab333cd3b4eb7156b4c86883faf43d8a1d81c7652b5ddafef8",
     "kind": "Domain",
     "notices": "licenses/MetaCubeX/LICENSE",
     "outputs": {
@@ -486,7 +486,7 @@
   },
   "surge_adrules": {
     "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list",
-    "sha256": "1123a3fef349e28a1dd950b80b2d167d54e622e4a625cf60e699db0839a9ce83",
+    "sha256": "4d632ac0408f41ebc3d7212d2a8ac5e2c2cd5ee95c307c33d658e2c4ed13db90",
     "kind": "SurgeSplit",
     "notices": "NOTICE.md",
     "outputs": {
@@ -881,7 +881,7 @@
   },
   "surge_loyalsoldier_direct": {
     "source": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt",
-    "sha256": "9ce4161d4ec4006a64f4951506f1325978ca1ab7746be38cd20756b844587880",
+    "sha256": "07e96f7b329ad8b75e36d4defea2c56c37ba4db093922aaa0018729cf31a8e65",
     "kind": "DomainSet",
     "notices": "licenses/Loyalsoldier/LICENSE",
     "outputs": {
@@ -890,7 +890,7 @@
   },
   "mrs_adrules": {
     "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules-mihomo.mrs",
-    "sha256": "923519ec43aa0d3fa6d18acf82d0751ad1572066c8e9da4bca9765bad1452e82",
+    "sha256": "3fcb081f927bca35784d2d8b8ca9b591cf27f5d3a7addb08d979b5e1cae5a6af",
     "kind": "MrsDomain",
     "notices": "NOTICE.md",
     "outputs": {
