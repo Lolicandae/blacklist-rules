@@ -1047,7 +1047,13 @@ function main(config) {
   config["dns"] = dnsConfig;
   config["sniffer"] = snifferConfig;
   config["profile"] = profileConfig;
-  config["rules"] = rules;
+  // Keep a TCP-only proxy from sending UDP to a later rule such as DIRECT.
+  config["sub-rules"] = { ...config["sub-rules"], "udp-routing": [...rules] };
+  config["rules"] = [
+    "SUB-RULE,(NETWORK,UDP),udp-routing",
+    "NETWORK,UDP,REJECT",
+    ...rules
+  ];
   config["rule-providers"] = ruleProviders;
 
   return config;
