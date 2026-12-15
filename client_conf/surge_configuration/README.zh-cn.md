@@ -77,7 +77,7 @@
   - `OneDrive`：默认为 `DIRECT`。
 - 技术服务
   - `Aliyun`：默认为 `DIRECT`。
-  - `Cloudflare`：默认为 `DIRECT`。
+  - `Cloudflare`：默认为 `Proxy`。
   - `Docker`：默认为 `DIRECT`。
   - `Homebrew`：默认为 `DIRECT`。
   - `Python`：默认为 `DIRECT`。

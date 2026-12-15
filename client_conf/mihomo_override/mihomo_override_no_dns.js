@@ -757,7 +757,7 @@ function main(config) {
       "url": "https://cloudflare.com",
       "name": "Cloudflare",
       "type": "select",
-      "proxies": [...defaultDirectGroups]
+      "proxies": [...defaultProxyGroups]
     },
     {
       ...groupBaseOption,

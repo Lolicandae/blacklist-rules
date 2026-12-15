@@ -518,7 +518,7 @@ proxy-groups:
       url: "https://cloudflare.com",
       name: Cloudflare,
       type: select,
-      <<: *dr,
+      <<: *pr,
     }
   - {
       url: "https://docker.com",

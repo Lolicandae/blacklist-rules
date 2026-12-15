@@ -77,7 +77,7 @@ This file is mainly designed to proxy these following:
   - `OneDrive`: `DIRECT` in default.
 - Tech
   - `Aliyun`: `DIRECT` in default.
-  - `Cloudflare`: `DIRECT` in default.
+  - `Cloudflare`: `Proxy` in default.
   - `Docker`: `DIRECT` in default.
   - `Homebrew`: `DIRECT` in default.
   - `Python`: `DIRECT` in default.
