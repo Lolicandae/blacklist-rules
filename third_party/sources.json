@@ -1,0 +1,1287 @@
+{
+  "adrules": {
+    "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules_domainset.txt",
+    "sha256": "dfcc0738703bfdc62fb120390d01d0c47765d4c4d0b497ab74e763b9142e94d7",
+    "kind": "Domain",
+    "notices": "NOTICE.md",
+    "outputs": {
+      "clash": "clash/cats-team/adrules/adrules_domain.yaml",
+      "sing-box": "sing-box/cats-team/adrules/adrules_domain.json"
+    }
+  },
+  "private_ip": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.yaml",
+    "sha256": "5c8fcfcb7305fe6a74fb279bf9aa05047fcb4b0a6289a96c81a6ee2b084148e9",
+    "kind": "IP",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/private/private_ip.yaml",
+      "surge": "surge/metacubex/private/private_ip.list",
+      "sing-box": "sing-box/metacubex/private/private_ip.json"
+    }
+  },
+  "private_domain": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.yaml",
+    "sha256": "7f396a73bf5c01725cf4a51e6089239491a0d8cb3c808bd1c524d78391221440",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/private/private_domain.yaml",
+      "surge": "surge/metacubex/private/private_domain.list",
+      "sing-box": "sing-box/metacubex/private/private_domain.json"
+    }
+  },
+  "steam": {
+    "source": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/rule/Clash/Steam/Steam_OCD_Domain.txt",
+    "sha256": "423b850bf372850df0ae07a2a57555378210e7861839623d5fd6176266c5171c",
+    "kind": "Domain",
+    "notices": "licenses/Rule-for-OCD/LICENSE",
+    "outputs": {
+      "clash": "clash/peiyingyao/steam/steam_domain.yaml",
+      "sing-box": "sing-box/peiyingyao/steam/steam_domain.json"
+    }
+  },
+  "canva": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/canva.yaml",
+    "sha256": "82875e4c40ba74770f2047ee976e48e1bf201aaa449b9ac89bbe452de89bcba1",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/canva/canva_domain.yaml",
+      "sing-box": "sing-box/metacubex/canva/canva_domain.json"
+    }
+  },
+  "copilot_ip": {
+    "source": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/rule/Clash/Copilot/Copilot_OCD_IP.txt",
+    "sha256": "e27b94bb50bf9300e5f9cd77dd7e8449ccad896bd53a0a581f9a3e11e44331f2",
+    "kind": "IP",
+    "notices": "licenses/Rule-for-OCD/LICENSE",
+    "outputs": {
+      "clash": "clash/peiyingyao/copilot/copilot_ip.yaml",
+      "surge": "surge/peiyingyao/copilot/copilot_ip.list",
+      "sing-box": "sing-box/peiyingyao/copilot/copilot_ip.json"
+    }
+  },
+  "copilot_domain": {
+    "source": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/rule/Clash/Copilot/Copilot_OCD_Domain.txt",
+    "sha256": "3d1c0ea51d1af09f9892f77c9b951fb42b533e86f132458a2abcfb9951a5a87e",
+    "kind": "Domain",
+    "notices": "licenses/Rule-for-OCD/LICENSE",
+    "outputs": {
+      "clash": "clash/peiyingyao/copilot/copilot_domain.yaml",
+      "surge": "surge/peiyingyao/copilot/copilot_domain.list",
+      "sing-box": "sing-box/peiyingyao/copilot/copilot_domain.json"
+    }
+  },
+  "gemini": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.yaml",
+    "sha256": "0acb822a8475f1fdab9d183570c58a7c32e69104c61bcf18242053d0ffa59620",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/google-gemini/google-gemini_domain.yaml",
+      "sing-box": "sing-box/metacubex/google-gemini/google-gemini_domain.json"
+    }
+  },
+  "adobeactivation": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/adobe-activation.yaml",
+    "sha256": "ea9fbc50608e97b3f3fd7d6702d148a7b6ca0bd9f9be8f2be178e56e15123d97",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/adobe-activation/adobe-activation_domain.yaml",
+      "surge": "surge/metacubex/adobe-activation/adobe-activation_domain.list",
+      "sing-box": "sing-box/metacubex/adobe-activation/adobe-activation_domain.json"
+    }
+  },
+  "googlefcm": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/googlefcm.yaml",
+    "sha256": "7e8eca66d28e535ae803ccab47eb3f87601f67f04bf042502956471471133bfb",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/googlefcm/googlefcm_domain.yaml",
+      "surge": "surge/metacubex/googlefcm/googlefcm_domain.list",
+      "sing-box": "sing-box/metacubex/googlefcm/googlefcm_domain.json"
+    }
+  },
+  "z-library": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/z-library.yaml",
+    "sha256": "34a2a5a9ba02f490aacc64caf2fa06d2a5c408fb7801ef38a00ffae18954cb25",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/z-library/z-library_domain.yaml",
+      "surge": "surge/metacubex/z-library/z-library_domain.list",
+      "sing-box": "sing-box/metacubex/z-library/z-library_domain.json"
+    }
+  },
+  "linuxdo": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/linuxdo.yaml",
+    "sha256": "768cdd2e49f29b71b7faaf0c7b48c508ac3e6d4061298fa4511b51b7da837d3d",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/linuxdo/linuxdo_domain.yaml",
+      "sing-box": "sing-box/metacubex/linuxdo/linuxdo_domain.json"
+    }
+  },
+  "twitter_ip": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/twitter.yaml",
+    "sha256": "628e65668a500d5882b0bcaeb417c630d6a148b30c181943b7da3ad048b34a73",
+    "kind": "IP",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/twitter/twitter_ip.yaml",
+      "surge": "surge/metacubex/twitter/twitter_ip.list",
+      "sing-box": "sing-box/metacubex/twitter/twitter_ip.json"
+    }
+  },
+  "twitter_domain": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitter.yaml",
+    "sha256": "e21969caac51ecd0534345a8b19166d7a0c31cd595a8eef167e1d82f5ed1d414",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/twitter/twitter_domain.yaml",
+      "surge": "surge/metacubex/twitter/twitter_domain.list",
+      "sing-box": "sing-box/metacubex/twitter/twitter_domain.json"
+    }
+  },
+  "github": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.yaml",
+    "sha256": "d13336c90dca1e73ab42da19c865e2e7f116d5288d061bc1bf9597fbc411d623",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/github/github_domain.yaml",
+      "surge": "surge/metacubex/github/github_domain.list",
+      "sing-box": "sing-box/metacubex/github/github_domain.json"
+    }
+  },
+  "gitlab": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gitlab.yaml",
+    "sha256": "ce8c4424ed88659f6db7bff7153b202c6b50bd597d26e6f66692c40829e0e142",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/gitlab/gitlab_domain.yaml",
+      "sing-box": "sing-box/metacubex/gitlab/gitlab_domain.json"
+    }
+  },
+  "onedrive": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/onedrive.yaml",
+    "sha256": "f892e0c94d56b72c6fdb7e12aab431b4203c5806edcc7453a46eb46433591005",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/onedrive/onedrive_domain.yaml",
+      "surge": "surge/metacubex/onedrive/onedrive_domain.list",
+      "sing-box": "sing-box/metacubex/onedrive/onedrive_domain.json"
+    }
+  },
+  "microsoft": {
+    "source": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/rule/Clash/Microsoft/Microsoft_OCD_Domain.txt",
+    "sha256": "ea8d62064fce5a4d68c554a10fc5ac3e3b348bdf1bb24230f2e1b79b24d43b64",
+    "kind": "Domain",
+    "notices": "licenses/Rule-for-OCD/LICENSE",
+    "outputs": {
+      "clash": "clash/peiyingyao/microsoft/microsoft_domain.yaml",
+      "surge": "surge/peiyingyao/microsoft/microsoft_domain.list",
+      "sing-box": "sing-box/peiyingyao/microsoft/microsoft_domain.json"
+    }
+  },
+  "openai": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.yaml",
+    "sha256": "86b952c619431df4bafb58b83b81b6ddbba9202d96494c98672738f985f08153",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/openai/openai_domain.yaml",
+      "surge": "surge/metacubex/openai/openai_domain.list",
+      "sing-box": "sing-box/metacubex/openai/openai_domain.json"
+    }
+  },
+  "anthropic": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.yaml",
+    "sha256": "ff53ece5feaab75a13455c467ff405f036a774a4c95cc068316500ebf9d78496",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/anthropic/anthropic_domain.yaml",
+      "surge": "surge/metacubex/anthropic/anthropic_domain.list",
+      "sing-box": "sing-box/metacubex/anthropic/anthropic_domain.json"
+    }
+  },
+  "discord": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/discord.yaml",
+    "sha256": "b066c5e8bcf3f5ceb00eac510414cbd3b61b36485f2aed0a672e07f6a50a6f17",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/discord/discord_domain.yaml",
+      "surge": "surge/metacubex/discord/discord_domain.list",
+      "sing-box": "sing-box/metacubex/discord/discord_domain.json"
+    }
+  },
+  "aliyun": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/aliyun.yaml",
+    "sha256": "6a03dd2e3f29a7c927cd670794f8fa4bb7339b83836eae646deac61c99149914",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/aliyun/aliyun_domain.yaml",
+      "sing-box": "sing-box/metacubex/aliyun/aliyun_domain.json"
+    }
+  },
+  "cloudflare": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cloudflare.yaml",
+    "sha256": "e9e9928f3b951309627d7b3e3f25bb6a3115a4f959bdb2b9b464127a32377fe8",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/cloudflare/cloudflare_domain.yaml",
+      "sing-box": "sing-box/metacubex/cloudflare/cloudflare_domain.json"
+    }
+  },
+  "docker": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/docker.yaml",
+    "sha256": "3aea2a4360d163b3f0c3229e750bb0d5ed1f7dd407d23ea4e7670e13570b1091",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/docker/docker_domain.yaml",
+      "surge": "surge/metacubex/docker/docker_domain.list",
+      "sing-box": "sing-box/metacubex/docker/docker_domain.json"
+    }
+  },
+  "homebrew": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/homebrew.yaml",
+    "sha256": "cec0c9606075cf100c0420e4863cbadfe4bf1de2a076cba679a6500ecd005f1c",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/homebrew/homebrew_domain.yaml",
+      "sing-box": "sing-box/metacubex/homebrew/homebrew_domain.json"
+    }
+  },
+  "python": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/python.yaml",
+    "sha256": "f15bb5e2fa4bd80e7dd66f21617768e5d4c0257877b70c7d4953066f0af8d288",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/python/python_domain.yaml",
+      "sing-box": "sing-box/metacubex/python/python_domain.json"
+    }
+  },
+  "icloud": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/icloud.yaml",
+    "sha256": "411e5075f71c3ff8d488281f0511938dcf90d2e4a9c538e9f9998ba580047f64",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/icloud/icloud_domain.yaml",
+      "surge": "surge/metacubex/icloud/icloud_domain.list",
+      "sing-box": "sing-box/metacubex/icloud/icloud_domain.json"
+    }
+  },
+  "apple": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.yaml",
+    "sha256": "33c8d7ad642abacdfacf2c20218c409b91ae7c59190e274e3d7cc68143dda7b4",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/apple/apple_domain.yaml",
+      "surge": "surge/metacubex/apple/apple_domain.list",
+      "sing-box": "sing-box/metacubex/apple/apple_domain.json"
+    }
+  },
+  "youtube": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.yaml",
+    "sha256": "ec32854438b8ad4e2f2f2ee0d578834c667f1d0cec4c82357e34629452d2fc5d",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/youtube/youtube_domain.yaml",
+      "surge": "surge/metacubex/youtube/youtube_domain.list",
+      "sing-box": "sing-box/metacubex/youtube/youtube_domain.json"
+    }
+  },
+  "google_ip": {
+    "source": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/rule/Clash/Google/Google_OCD_IP.txt",
+    "sha256": "332d1d17281d628e29a830befaf229e4e7abef4323adc89a8d56ae311b22479c",
+    "kind": "IP",
+    "notices": "licenses/Rule-for-OCD/LICENSE",
+    "outputs": {
+      "clash": "clash/peiyingyao/google/google_ip.yaml",
+      "surge": "surge/peiyingyao/google/google_ip.list",
+      "sing-box": "sing-box/peiyingyao/google/google_ip.json"
+    }
+  },
+  "google_domain": {
+    "source": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/rule/Clash/Google/Google_OCD_Domain.txt",
+    "sha256": "befdf8c4cad15ab41b8735805c26e533a3322c448a25176b95d0ff7b9833e373",
+    "kind": "Domain",
+    "notices": "licenses/Rule-for-OCD/LICENSE",
+    "outputs": {
+      "clash": "clash/peiyingyao/google/google_domain.yaml",
+      "surge": "surge/peiyingyao/google/google_domain.list",
+      "sing-box": "sing-box/peiyingyao/google/google_domain.json"
+    }
+  },
+  "twitch": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitch.yaml",
+    "sha256": "9b63fc83955f30a8a437fd1dbaf65bf03b5e24f974bcf7157ba1f8847582d73f",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/twitch/twitch_domain.yaml",
+      "surge": "surge/metacubex/twitch/twitch_domain.list",
+      "sing-box": "sing-box/metacubex/twitch/twitch_domain.json"
+    }
+  },
+  "niconico": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/niconico.yaml",
+    "sha256": "a92dc4ffda45378fcfb51a7eea36407a529a14315c9df1e38d419a061b8872a3",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/niconico/niconico_domain.yaml",
+      "surge": "surge/metacubex/niconico/niconico_domain.list",
+      "sing-box": "sing-box/metacubex/niconico/niconico_domain.json"
+    }
+  },
+  "pixiv": {
+    "source": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/rule/Clash/Pixiv/Pixiv_OCD_Domain.txt",
+    "sha256": "b7f84c53940f6144e49a3eb3471f18cfcc423f6a51e2ea9f6a73a77cf20f9e59",
+    "kind": "Domain",
+    "notices": "licenses/Rule-for-OCD/LICENSE",
+    "outputs": {
+      "clash": "clash/peiyingyao/pixiv/pixiv_domain.yaml",
+      "surge": "surge/peiyingyao/pixiv/pixiv_domain.list",
+      "sing-box": "sing-box/peiyingyao/pixiv/pixiv_domain.json"
+    }
+  },
+  "netflix_ip": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.yaml",
+    "sha256": "409cee1a04e691b033057429b3ecf2d3fb306ef199ec98316cbd5b4eab500084",
+    "kind": "IP",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/netflix/netflix_ip.yaml",
+      "surge": "surge/metacubex/netflix/netflix_ip.list",
+      "sing-box": "sing-box/metacubex/netflix/netflix_ip.json"
+    }
+  },
+  "netflix_domain": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.yaml",
+    "sha256": "8df5a09035034ed72169f566ccc08779f30cebc2bf47681bf512fceef1296a68",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/netflix/netflix_domain.yaml",
+      "surge": "surge/metacubex/netflix/netflix_domain.list",
+      "sing-box": "sing-box/metacubex/netflix/netflix_domain.json"
+    }
+  },
+  "disney": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.yaml",
+    "sha256": "2da23ea7980af64b9506d2b769dd576508381dda1c2ccbc598e41724de4a925c",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/disney/disney_domain.yaml",
+      "surge": "surge/metacubex/disney/disney_domain.list",
+      "sing-box": "sing-box/metacubex/disney/disney_domain.json"
+    }
+  },
+  "bilibili": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bilibili.yaml",
+    "sha256": "d50190957169dab46966df8572bec3a8ab95714b220bf50ac5e8a86fb225a7df",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/bilibili/bilibili_domain.yaml",
+      "surge": "surge/metacubex/bilibili/bilibili_domain.list",
+      "sing-box": "sing-box/metacubex/bilibili/bilibili_domain.json"
+    }
+  },
+  "spotify": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.yaml",
+    "sha256": "385c642d4b578412e43efb6594fa5de3d296f3b31959e5e1520d39213e452347",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/spotify/spotify_domain.yaml",
+      "surge": "surge/metacubex/spotify/spotify_domain.list",
+      "sing-box": "sing-box/metacubex/spotify/spotify_domain.json"
+    }
+  },
+  "dmm": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/dmm.yaml",
+    "sha256": "4735069a4af2697eaf7df82df59d052f857a1d28ef4e0d3efdb6e2accb732976",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/dmm/dmm_domain.yaml",
+      "surge": "surge/metacubex/dmm/dmm_domain.list",
+      "sing-box": "sing-box/metacubex/dmm/dmm_domain.json"
+    }
+  },
+  "telegram_ip": {
+    "source": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/rule/Clash/Telegram/Telegram_OCD_IP.txt",
+    "sha256": "2a0ee9e814281808c137f51bdcaeceb742c81a954dde52ed3da76faf52d143dd",
+    "kind": "IP",
+    "notices": "licenses/Rule-for-OCD/LICENSE",
+    "outputs": {
+      "clash": "clash/peiyingyao/telegram/telegram_ip.yaml",
+      "surge": "surge/peiyingyao/telegram/telegram_ip.list",
+      "sing-box": "sing-box/peiyingyao/telegram/telegram_ip.json"
+    }
+  },
+  "telegram_domain": {
+    "source": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/rule/Clash/Telegram/Telegram_OCD_Domain.txt",
+    "sha256": "679397a5bd8114f8e7dac4f65be4241dc1848ad05bb578b3b53c9be1145c4895",
+    "kind": "Domain",
+    "notices": "licenses/Rule-for-OCD/LICENSE",
+    "outputs": {
+      "clash": "clash/peiyingyao/telegram/telegram_domain.yaml",
+      "surge": "surge/peiyingyao/telegram/telegram_domain.list",
+      "sing-box": "sing-box/peiyingyao/telegram/telegram_domain.json"
+    }
+  },
+  "gfw": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gfw.yaml",
+    "sha256": "78cb3b3f998be47819cedc875843e7d425d362e7daf0e063edd2944b0134b255",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/gfw/gfw_domain.yaml",
+      "surge": "surge/metacubex/gfw/gfw_domain.list",
+      "sing-box": "sing-box/metacubex/gfw/gfw_domain.json"
+    }
+  },
+  "applications": {
+    "source": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/applications.txt",
+    "sha256": "33bc8f07bacf74082fcb5f361eded1f6f9d3abcedcbe37ada2eb2ab4ae031732",
+    "kind": "Process",
+    "notices": "licenses/Loyalsoldier/LICENSE",
+    "outputs": {
+      "clash": "clash/loyalsoldier/applications/applications_process.yaml",
+      "surge": "surge/loyalsoldier/applications/applications_process.list",
+      "sing-box": "sing-box/loyalsoldier/applications/applications_process.json"
+    }
+  },
+  "cn_domain": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.yaml",
+    "sha256": "f03c301bc6ef21349da52b377e164aa1518f5549188575bc08b4e4436651b620",
+    "kind": "Domain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "clash": "clash/metacubex/cn/cn_domain.yaml",
+      "surge": "surge/metacubex/cn/cn_domain.list",
+      "sing-box": "sing-box/metacubex/cn/cn_domain.json"
+    }
+  },
+  "surge_adrules": {
+    "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list",
+    "sha256": "26c3f160f344f1ef61ec04b2eca13bb548f219a82562e6722215b7560386daa9",
+    "kind": "SurgeSplit",
+    "notices": "NOTICE.md",
+    "outputs": {
+      "Domain": "surge/cats-team/adrules/adrules_domain.list"
+    }
+  },
+  "surge_blackmatrix7_lan": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Lan/Lan.list",
+    "sha256": "65decf7849f37cbc66cff8e1155ea1d6344c748c6ead772db2f9e9c7e6a1d546",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/lan/lan_domain.list",
+      "IP": "surge/blackmatrix7/lan/lan_ip.list"
+    }
+  },
+  "surge_ruleforocd_steam": {
+    "source": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/rule/Surge/Steam/Steam.list",
+    "sha256": "290ebccc4be56defc7d36f85d8c9777101548a4f2147ca29fe50b794c6a8dec7",
+    "kind": "SurgeSplit",
+    "notices": "licenses/Rule-for-OCD/LICENSE",
+    "outputs": {
+      "Domain": "surge/peiyingyao/steam/steam_domain.list",
+      "Keyword": "surge/peiyingyao/steam/steam_keyword.list",
+      "IP": "surge/peiyingyao/steam/steam_ip.list"
+    }
+  },
+  "surge_metacubex_canva": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/canva.list",
+    "sha256": "6fe98f224cb0ee56d809ed85227a0043a0b0858bc5a76467062e883c0e959f24",
+    "kind": "DomainSet",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "Domain": "surge/metacubex/canva/canva_domain.list"
+    }
+  },
+  "surge_blackmatrix7_adobeactivation": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/AdobeActivation/AdobeActivation.list",
+    "sha256": "a8437015fd61d6d2480bbc33217bded475297f43f0e4906f3a1b737477bd6006",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/adobeactivation/adobeactivation_domain.list",
+      "IP": "surge/blackmatrix7/adobeactivation/adobeactivation_ip.list"
+    }
+  },
+  "surge_blackmatrix7_googlefcm": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GoogleFCM/GoogleFCM.list",
+    "sha256": "9794f848f2935db94be703f797921f8c512a1ddd213c20c47c1f884dccbd82ca",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/googlefcm/googlefcm_domain.list",
+      "IP": "surge/blackmatrix7/googlefcm/googlefcm_ip.list"
+    }
+  },
+  "surge_geosite2surge_z-library": {
+    "source": "https://raw.githubusercontent.com/coderbean/geosite2surge/main/surge-rules/z-library.list",
+    "sha256": "37e2a1aca42dcce605f5f426e9005811d23e515ad15e307e6c28c8ee40449d40",
+    "kind": "SurgeSplit",
+    "notices": "NOTICE.md",
+    "outputs": {
+      "Domain": "surge/coderbean/z-library/z-library_domain.list"
+    }
+  },
+  "surge_metacubex_linuxdo": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/linuxdo.list",
+    "sha256": "d2cf0b049bcd15635ff4de3cf3ba154cfdd59899a3a2ddb8678745f6f284f7c7",
+    "kind": "DomainSet",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "Domain": "surge/metacubex/linuxdo/linuxdo_domain.list"
+    }
+  },
+  "surge_blackmatrix7_twitter": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Twitter/Twitter.list",
+    "sha256": "64c836f2431ca0d4728cc545bb74280ee50c886e346040012e6cdd2f3eee3f97",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/twitter/twitter_domain.list",
+      "Keyword": "surge/blackmatrix7/twitter/twitter_keyword.list",
+      "IP": "surge/blackmatrix7/twitter/twitter_ip.list"
+    }
+  },
+  "surge_blackmatrix7_claude": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Claude/Claude.list",
+    "sha256": "870e7e25d798e7f00338507f773b0eea4dfd15e25e9df0a27d5ae421ae1ab378",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/claude/claude_domain.list"
+    }
+  },
+  "surge_blackmatrix7_openai": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OpenAI/OpenAI.list",
+    "sha256": "6f4047cdbf6953cf5d9b38c4ccd6da7bc6f1acb91b7a87134f25d5b8f5d2408b",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/openai/openai_domain.list",
+      "Keyword": "surge/blackmatrix7/openai/openai_keyword.list",
+      "IP": "surge/blackmatrix7/openai/openai_ip.list",
+      "ASN": "surge/blackmatrix7/openai/openai_asn.list"
+    }
+  },
+  "surge_blackmatrix7_copilot": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Copilot/Copilot.list",
+    "sha256": "12773330de34b84b7fd2f3f2af598480ea62d8574d8e9b8ae9d011a53c044d39",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/copilot/copilot_domain.list",
+      "Keyword": "surge/blackmatrix7/copilot/copilot_keyword.list",
+      "IP": "surge/blackmatrix7/copilot/copilot_ip.list",
+      "ASN": "surge/blackmatrix7/copilot/copilot_asn.list"
+    }
+  },
+  "surge_metacubex_google-gemini": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.list",
+    "sha256": "ecc6be2c78662fbd789d8c1bd0847db549dd011b7f30985e68702c0fd4c825dc",
+    "kind": "DomainSet",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "Domain": "surge/metacubex/google-gemini/google-gemini_domain.list"
+    }
+  },
+  "surge_blackmatrix7_github": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GitHub/GitHub.list",
+    "sha256": "ced8ab0ecda5775d04ec8ee6a57b282181108565331a6a1d85e9a26fee25d79b",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/github/github_domain.list",
+      "Keyword": "surge/blackmatrix7/github/github_keyword.list"
+    }
+  },
+  "surge_metacubex_gitlab": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gitlab.list",
+    "sha256": "1b6c88c147c03925bc73878e30985985d58b39be22338e8688aaca8079ba4f69",
+    "kind": "DomainSet",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "Domain": "surge/metacubex/gitlab/gitlab_domain.list"
+    }
+  },
+  "surge_blackmatrix7_onedrive": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OneDrive/OneDrive.list",
+    "sha256": "c13255b88e542f92ce26a8cca4367adcea81f9f04e00a41d03dc4869caa070ea",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/onedrive/onedrive_domain.list",
+      "Keyword": "surge/blackmatrix7/onedrive/onedrive_keyword.list",
+      "Process": "surge/blackmatrix7/onedrive/onedrive_process.list"
+    }
+  },
+  "surge_blackmatrix7_microsoft": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Microsoft/Microsoft.list",
+    "sha256": "a2854b28dc9f903a64933c74fff5b50166e9bbebc70fdfce18c592f75793ff14",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/microsoft/microsoft_domain.list",
+      "Keyword": "surge/blackmatrix7/microsoft/microsoft_keyword.list",
+      "UserAgent": "surge/blackmatrix7/microsoft/microsoft_useragent.list",
+      "Process": "surge/blackmatrix7/microsoft/microsoft_process.list"
+    }
+  },
+  "surge_blackmatrix7_discord": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Discord/Discord.list",
+    "sha256": "3d18c8fe716de06891ba3d6c34dba254cb65138a10f79e1a1a0628b5237ecb2c",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/discord/discord_domain.list"
+    }
+  },
+  "surge_metacubex_aliyun": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/aliyun.list",
+    "sha256": "3af40b173a3745d89d8527db80a53ddd43ace29ae2d26b1b5e78756ebf3efa0b",
+    "kind": "DomainSet",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "Domain": "surge/metacubex/aliyun/aliyun_domain.list"
+    }
+  },
+  "surge_metacubex_cloudflare": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cloudflare.list",
+    "sha256": "f0b3b2c6dcbcd3f6e52fb8c3fc955dfe189cada562567f019b1e1d5d35b76aba",
+    "kind": "DomainSet",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "Domain": "surge/metacubex/cloudflare/cloudflare_domain.list"
+    }
+  },
+  "surge_blackmatrix7_docker": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Docker/Docker.list",
+    "sha256": "2a608ae68e9984677e76da00cf5d76a361e112e75fe5a5d27c65a5117aeadb31",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/docker/docker_domain.list"
+    }
+  },
+  "surge_metacubex_homebrew": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/homebrew.list",
+    "sha256": "e6767b940d6b96cb3d51e1601654e7ed9a7dc60283506d1587f9153c208fcd26",
+    "kind": "DomainSet",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "Domain": "surge/metacubex/homebrew/homebrew_domain.list"
+    }
+  },
+  "surge_metacubex_python": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/python.list",
+    "sha256": "a75a350a649ad833ca1c53cb975be9c5bc908bbe11747c7784615c74e7d62103",
+    "kind": "DomainSet",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "Domain": "surge/metacubex/python/python_domain.list"
+    }
+  },
+  "surge_blackmatrix7_icloud": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/iCloud/iCloud.list",
+    "sha256": "e34e2c63cb431ab0a1838d218aba4d8ddb102774f49727f3de44bc8261227475",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/icloud/icloud_domain.list",
+      "Keyword": "surge/blackmatrix7/icloud/icloud_keyword.list"
+    }
+  },
+  "surge_blackmatrix7_apple_domainset": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Apple/Apple_Domain.list",
+    "sha256": "a686ef716dffb43a4c0d4062dcc5d01f52a055756b923233c85cf1d9d10eb59c",
+    "kind": "DomainSet",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/apple/apple_domainset.list"
+    }
+  },
+  "surge_blackmatrix7_apple": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Apple/Apple.list",
+    "sha256": "cdfd3d4746541b6a73b129e510b37ed8b77e0b9737270f7fc83448304560ffbd",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Keyword": "surge/blackmatrix7/apple/apple_keyword.list",
+      "IP": "surge/blackmatrix7/apple/apple_ip.list",
+      "UserAgent": "surge/blackmatrix7/apple/apple_useragent.list",
+      "Process": "surge/blackmatrix7/apple/apple_process.list"
+    }
+  },
+  "surge_blackmatrix7_youtube": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/YouTube/YouTube.list",
+    "sha256": "42274e143447066e26e1ebbf21ae03ce6efb40827f41e2775a84fb16d390713d",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/youtube/youtube_domain.list",
+      "Keyword": "surge/blackmatrix7/youtube/youtube_keyword.list",
+      "IP": "surge/blackmatrix7/youtube/youtube_ip.list",
+      "UserAgent": "surge/blackmatrix7/youtube/youtube_useragent.list"
+    }
+  },
+  "surge_blackmatrix7_google": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Google/Google.list",
+    "sha256": "4b08fd3ef47e2668d2a4bb79777773e2408394fdda60ac36014e1a4d3456ba6f",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/google/google_domain.list",
+      "Keyword": "surge/blackmatrix7/google/google_keyword.list",
+      "IP": "surge/blackmatrix7/google/google_ip.list",
+      "UserAgent": "surge/blackmatrix7/google/google_useragent.list",
+      "Process": "surge/blackmatrix7/google/google_process.list"
+    }
+  },
+  "surge_blackmatrix7_twitch": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Twitch/Twitch.list",
+    "sha256": "5f1e5ba766fcef3196ea6f03e05c1859af7d1122338beaceaea2919b6c82f7a8",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/twitch/twitch_domain.list",
+      "Keyword": "surge/blackmatrix7/twitch/twitch_keyword.list",
+      "IP": "surge/blackmatrix7/twitch/twitch_ip.list",
+      "Process": "surge/blackmatrix7/twitch/twitch_process.list"
+    }
+  },
+  "surge_blackmatrix7_niconico": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Niconico/Niconico.list",
+    "sha256": "88c2662a8ebcffaf6d6a5b92ebbc1368eb13dc87e998cb4d29ba8f5a23e5f8bd",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/niconico/niconico_domain.list",
+      "UserAgent": "surge/blackmatrix7/niconico/niconico_useragent.list"
+    }
+  },
+  "surge_blackmatrix7_pixiv": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Pixiv/Pixiv.list",
+    "sha256": "c8d9cce7aa65eeb4369e32191b9a4cf3c5457ecdb7f7e68864b3dd69f4b3ae4d",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/pixiv/pixiv_domain.list"
+    }
+  },
+  "surge_blackmatrix7_netflix": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Netflix/Netflix.list",
+    "sha256": "aa03f015949e8f6f981d90a7d8b1acf7e88472ee48601632bd964b0bb740f8aa",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/netflix/netflix_domain.list",
+      "Keyword": "surge/blackmatrix7/netflix/netflix_keyword.list",
+      "IP": "surge/blackmatrix7/netflix/netflix_ip.list",
+      "UserAgent": "surge/blackmatrix7/netflix/netflix_useragent.list",
+      "Process": "surge/blackmatrix7/netflix/netflix_process.list"
+    }
+  },
+  "surge_blackmatrix7_disney": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Disney/Disney.list",
+    "sha256": "d0cfd6aee89d9d3075aef9dfadd98a2a3c6a2dba487f5091c801d1bcd70e9884",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/disney/disney_domain.list",
+      "UserAgent": "surge/blackmatrix7/disney/disney_useragent.list",
+      "Process": "surge/blackmatrix7/disney/disney_process.list"
+    }
+  },
+  "surge_blackmatrix7_bilibili": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/BiliBili/BiliBili.list",
+    "sha256": "8537129301d5e4040d9f2b2255217458a16c96eef850ec22367352c512bc3988",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/bilibili/bilibili_domain.list",
+      "IP": "surge/blackmatrix7/bilibili/bilibili_ip.list",
+      "UserAgent": "surge/blackmatrix7/bilibili/bilibili_useragent.list",
+      "Process": "surge/blackmatrix7/bilibili/bilibili_process.list"
+    }
+  },
+  "surge_blackmatrix7_spotify": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Spotify/Spotify.list",
+    "sha256": "33bd52e8f23cda9374876259621c8fba21554035e20fa55daffbfcaee2109079",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/spotify/spotify_domain.list",
+      "Keyword": "surge/blackmatrix7/spotify/spotify_keyword.list",
+      "IP": "surge/blackmatrix7/spotify/spotify_ip.list",
+      "UserAgent": "surge/blackmatrix7/spotify/spotify_useragent.list",
+      "Process": "surge/blackmatrix7/spotify/spotify_process.list"
+    }
+  },
+  "surge_blackmatrix7_dmm": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/DMM/DMM.list",
+    "sha256": "255c924e26503a11d8f1d96b696ca623140686c7d34512c935fef27210f8b0b4",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/dmm/dmm_domain.list",
+      "IP": "surge/blackmatrix7/dmm/dmm_ip.list"
+    }
+  },
+  "surge_blackmatrix7_telegram": {
+    "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Telegram/Telegram.list",
+    "sha256": "3b375bee8b2ff16d6c955804a5a3638e6e8fdfcc58d209506a928bdd4cc9891a",
+    "kind": "SurgeSplit",
+    "notices": "licenses/blackmatrix7-LICENSE",
+    "outputs": {
+      "Domain": "surge/blackmatrix7/telegram/telegram_domain.list",
+      "Keyword": "surge/blackmatrix7/telegram/telegram_keyword.list",
+      "IP": "surge/blackmatrix7/telegram/telegram_ip.list",
+      "ASN": "surge/blackmatrix7/telegram/telegram_asn.list",
+      "Process": "surge/blackmatrix7/telegram/telegram_process.list",
+      "Logical": "surge/blackmatrix7/telegram/telegram_logical.list"
+    }
+  },
+  "surge_loyalsoldier_gfw": {
+    "source": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/gfw.txt",
+    "sha256": "e280cdc3f75e08502db4f8342705a58ebc6fa4b8297cadb0eabe24526af1a471",
+    "kind": "DomainSet",
+    "notices": "licenses/Loyalsoldier/LICENSE",
+    "outputs": {
+      "Domain": "surge/loyalsoldier/gfw/gfw_domain.list"
+    }
+  },
+  "surge_loyalsoldier_direct": {
+    "source": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt",
+    "sha256": "9b462732b9a5be29f2b7560a3fe7ba77a410211c057476cc82317d6c39402a44",
+    "kind": "DomainSet",
+    "notices": "licenses/Loyalsoldier/LICENSE",
+    "outputs": {
+      "Domain": "surge/loyalsoldier/direct/direct_domain.list"
+    }
+  },
+  "mrs_adrules": {
+    "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules-mihomo.mrs",
+    "sha256": "be1d4fcaff13cdb705bc480af57453d6db8f8708a0e291dcfc9f2f1294afe365",
+    "kind": "MrsDomain",
+    "notices": "NOTICE.md",
+    "outputs": {
+      "mrs": "clash/cats-team/adrules/adrules_domain.mrs"
+    }
+  },
+  "mrs_private_ip": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.mrs",
+    "sha256": "65027bee3076ec49024935c0eb9e4b85a447687db384d4b8d2763b6c2566ec1f",
+    "kind": "MrsIP",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/private/private_ip.mrs"
+    }
+  },
+  "mrs_private_domain": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs",
+    "sha256": "df452ab1bfb572f366f00001fa4525f16f137dc670aed2c60af0100dc397d3ec",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/private/private_domain.mrs"
+    }
+  },
+  "mrs_steam": {
+    "source": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/rule/Clash/Steam/Steam_OCD_Domain.mrs",
+    "sha256": "ddf306cdccfba6f281ef29fb7c8cedbdfa36a897dca21cb5e913eaceb0399303",
+    "kind": "MrsDomain",
+    "notices": "licenses/Rule-for-OCD/LICENSE",
+    "outputs": {
+      "mrs": "clash/peiyingyao/steam/steam_domain.mrs"
+    }
+  },
+  "mrs_canva": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/canva.mrs",
+    "sha256": "2d333991be8c2ac410dc18e566b0de59f2e6b14880ac06eb834d2c2fbf981cb1",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/canva/canva_domain.mrs"
+    }
+  },
+  "mrs_copilot_ip": {
+    "source": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/rule/Clash/Copilot/Copilot_OCD_IP.mrs",
+    "sha256": "f395f8f030637bbc9fea291f99ab25d4249522ae2c744e976ac6bd65267c6564",
+    "kind": "MrsIP",
+    "notices": "licenses/Rule-for-OCD/LICENSE",
+    "outputs": {
+      "mrs": "clash/peiyingyao/copilot/copilot_ip.mrs"
+    }
+  },
+  "mrs_copilot_domain": {
+    "source": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/rule/Clash/Copilot/Copilot_OCD_Domain.mrs",
+    "sha256": "76f0ede938b55b32cd64d7f455cb27153a2654f9f90bf6d4cbc54f2b3cbd60e7",
+    "kind": "MrsDomain",
+    "notices": "licenses/Rule-for-OCD/LICENSE",
+    "outputs": {
+      "mrs": "clash/peiyingyao/copilot/copilot_domain.mrs"
+    }
+  },
+  "mrs_gemini": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.mrs",
+    "sha256": "d752553f089e456f9a88a73c1e8aec27e6e3fdc4411bd85f2642a30d5276a8cc",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/google-gemini/google-gemini_domain.mrs"
+    }
+  },
+  "mrs_adobeactivation": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/adobe-activation.mrs",
+    "sha256": "b3bf450578fe4d17950ae14d9b9370acd6ab96712a5ab00a642f8921efe392a6",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/adobe-activation/adobe-activation_domain.mrs"
+    }
+  },
+  "mrs_googlefcm": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/googlefcm.mrs",
+    "sha256": "7196a82539722cdaa8454f821a8ac903b9df89d6f25009667f0ffa083b006cd9",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/googlefcm/googlefcm_domain.mrs"
+    }
+  },
+  "mrs_z-library": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/z-library.mrs",
+    "sha256": "11531946e22eddf73af2dc7dea3949d2abed205f298a57e12e54c8ce4e6d2bd4",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/z-library/z-library_domain.mrs"
+    }
+  },
+  "mrs_linuxdo": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/linuxdo.mrs",
+    "sha256": "1a1101416e26c9c849b890d1a7a092fa8d8d0aa1cdece9aa5c287e6a94f34b3e",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/linuxdo/linuxdo_domain.mrs"
+    }
+  },
+  "mrs_twitter_ip": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/twitter.mrs",
+    "sha256": "16727d291489484dc0044f0b3b1e4195f82b9d529580b94d7ec1ed3354008bb4",
+    "kind": "MrsIP",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/twitter/twitter_ip.mrs"
+    }
+  },
+  "mrs_twitter_domain": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitter.mrs",
+    "sha256": "b287eac1d2a97da62e17cffddf55e0296665a289a41fba774fdba7397e6ea3f7",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/twitter/twitter_domain.mrs"
+    }
+  },
+  "mrs_github": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs",
+    "sha256": "a15bd2cdd84db2ebcdca1ae3041265f90172445ebd6c07a6eb3118e5929e5fac",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/github/github_domain.mrs"
+    }
+  },
+  "mrs_gitlab": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gitlab.mrs",
+    "sha256": "4a5fc306dd8e1a97818feb6278d24319f89a57ba3270fb84cac3a663b37c19c6",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/gitlab/gitlab_domain.mrs"
+    }
+  },
+  "mrs_onedrive": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/onedrive.mrs",
+    "sha256": "0ecdba8f4bfa5161df4d0923ddba160ce6e85fc0c8cfa0ac5b9bac27384ac8bc",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/onedrive/onedrive_domain.mrs"
+    }
+  },
+  "mrs_microsoft": {
+    "source": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/rule/Clash/Microsoft/Microsoft_OCD_Domain.mrs",
+    "sha256": "69c91153ca68ff001680300bd061cdce6fe7bea568fb148de5fc3d63063d298e",
+    "kind": "MrsDomain",
+    "notices": "licenses/Rule-for-OCD/LICENSE",
+    "outputs": {
+      "mrs": "clash/peiyingyao/microsoft/microsoft_domain.mrs"
+    }
+  },
+  "mrs_openai": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.mrs",
+    "sha256": "07d0a1c6681987bcb0db4b31e332bbd7b7201995b9250dbe2adc4656f2665f87",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/openai/openai_domain.mrs"
+    }
+  },
+  "mrs_anthropic": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.mrs",
+    "sha256": "fd237979b2ee3132ce2003fdca9331e2abcdbfed52d1e6bbebfe06432182ffc6",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/anthropic/anthropic_domain.mrs"
+    }
+  },
+  "mrs_discord": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/discord.mrs",
+    "sha256": "d7387b23e75ca9a93086ee7f9d398efb936c64bdbb85d97aa7dea99de2381891",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/discord/discord_domain.mrs"
+    }
+  },
+  "mrs_aliyun": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/aliyun.mrs",
+    "sha256": "007e0af61c68b921224fcbdb25f1ffd8a461e124b8a314a3d6ff145f585e2a75",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/aliyun/aliyun_domain.mrs"
+    }
+  },
+  "mrs_cloudflare": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cloudflare.mrs",
+    "sha256": "38cbac3280497704d1d7069693a099b7ee64ae73f48ca24efee40cafb9134b64",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/cloudflare/cloudflare_domain.mrs"
+    }
+  },
+  "mrs_docker": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/docker.mrs",
+    "sha256": "39623c359a043ccb14262d40a392c4fda2cc0fd431b92e354a203b18abbdc17e",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/docker/docker_domain.mrs"
+    }
+  },
+  "mrs_homebrew": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/homebrew.mrs",
+    "sha256": "02beb311c59e4f2a4cb2d0049919c05cbbb393a171b29b3e1e72925f04cab688",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/homebrew/homebrew_domain.mrs"
+    }
+  },
+  "mrs_python": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/python.mrs",
+    "sha256": "6c0f289b24e1df60f5ab68af6862de99d6e351f75f9e81367e28dc60c6c40324",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/python/python_domain.mrs"
+    }
+  },
+  "mrs_icloud": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/icloud.mrs",
+    "sha256": "9e8969cf0dcc46d22120872378c5b91e972e950f10d96247db7d2a072b3bb0d6",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/icloud/icloud_domain.mrs"
+    }
+  },
+  "mrs_apple": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.mrs",
+    "sha256": "bd54ab13897ee21d8f980bfa388a1c0d7a01043fda8340756b3e90607b872e4c",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/apple/apple_domain.mrs"
+    }
+  },
+  "mrs_youtube": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs",
+    "sha256": "e212b2ce9f39b30f4e2ab57da9ed0937673606bc56bb46e5d55ad7dd9af00aef",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/youtube/youtube_domain.mrs"
+    }
+  },
+  "mrs_google_ip": {
+    "source": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/rule/Clash/Google/Google_OCD_IP.mrs",
+    "sha256": "385efe1b53becd83c39dc9ffa1b2ec529224eb17a761fb7c9d2790defdadf695",
+    "kind": "MrsIP",
+    "notices": "licenses/Rule-for-OCD/LICENSE",
+    "outputs": {
+      "mrs": "clash/peiyingyao/google/google_ip.mrs"
+    }
+  },
+  "mrs_google_domain": {
+    "source": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/rule/Clash/Google/Google_OCD_Domain.mrs",
+    "sha256": "9978b4375c9a584a091ee78913fa28943214d63f169e8960cc593c086e5cd3de",
+    "kind": "MrsDomain",
+    "notices": "licenses/Rule-for-OCD/LICENSE",
+    "outputs": {
+      "mrs": "clash/peiyingyao/google/google_domain.mrs"
+    }
+  },
+  "mrs_twitch": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitch.mrs",
+    "sha256": "665312b3eea08e5b6d7807bed816b201f0d8c8ae06e2484ed32e9c1e3e14db88",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/twitch/twitch_domain.mrs"
+    }
+  },
+  "mrs_niconico": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/niconico.mrs",
+    "sha256": "888d2ede181d5e662ee4312105db8f3e63505b7d5b38a9dd494ac93ecc4e2e89",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/niconico/niconico_domain.mrs"
+    }
+  },
+  "mrs_pixiv": {
+    "source": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/rule/Clash/Pixiv/Pixiv_OCD_Domain.mrs",
+    "sha256": "abd9698e807fcea116128e715cc360987464fb4feb97b7281f073da00b8ed112",
+    "kind": "MrsDomain",
+    "notices": "licenses/Rule-for-OCD/LICENSE",
+    "outputs": {
+      "mrs": "clash/peiyingyao/pixiv/pixiv_domain.mrs"
+    }
+  },
+  "mrs_netflix_ip": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.mrs",
+    "sha256": "3fba174fdae1efe489d9b489126fa48e8a340f6d1f96b1478afad0c43781c14a",
+    "kind": "MrsIP",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/netflix/netflix_ip.mrs"
+    }
+  },
+  "mrs_netflix_domain": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.mrs",
+    "sha256": "daecea060b67af1c82fe9624e7a164f59d16be6ee4d61257526e0be0e9a5b57c",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/netflix/netflix_domain.mrs"
+    }
+  },
+  "mrs_disney": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.mrs",
+    "sha256": "6c6da49c66ab6f8d0c84a969828315199e258cf5316b91aeb8c6bd9259898577",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/disney/disney_domain.mrs"
+    }
+  },
+  "mrs_bilibili": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bilibili.mrs",
+    "sha256": "5f5329b62eb0f4f27d900f15b085e1d89dd01f21c2613835fbc76fcecf86e0b8",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/bilibili/bilibili_domain.mrs"
+    }
+  },
+  "mrs_spotify": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.mrs",
+    "sha256": "a13485a346bf4add7f8d3859453b11c9a03f34e1bf047c991f13dbe57c2a7e3f",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/spotify/spotify_domain.mrs"
+    }
+  },
+  "mrs_dmm": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/dmm.mrs",
+    "sha256": "236f5b202439aacc0153985fb87659a8e1e6d230761781e16720a6e5317e6e2d",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/dmm/dmm_domain.mrs"
+    }
+  },
+  "mrs_telegram_ip": {
+    "source": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/rule/Clash/Telegram/Telegram_OCD_IP.mrs",
+    "sha256": "4bf7ab72e61586ba31270c5bf9dfd0e7a8e4e3b23444e3e6ff0eca5677bb3c83",
+    "kind": "MrsIP",
+    "notices": "licenses/Rule-for-OCD/LICENSE",
+    "outputs": {
+      "mrs": "clash/peiyingyao/telegram/telegram_ip.mrs"
+    }
+  },
+  "mrs_telegram_domain": {
+    "source": "https://raw.githubusercontent.com/peiyingyao/Rule-for-OCD/master/rule/Clash/Telegram/Telegram_OCD_Domain.mrs",
+    "sha256": "a41a84d6d5c12152428541a363e240f54791f1b518aa1c9b93b289cb50da9cd1",
+    "kind": "MrsDomain",
+    "notices": "licenses/Rule-for-OCD/LICENSE",
+    "outputs": {
+      "mrs": "clash/peiyingyao/telegram/telegram_domain.mrs"
+    }
+  },
+  "mrs_gfw": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gfw.mrs",
+    "sha256": "6f4a0157e67e093f6be74e6d34ebb45d16e2e2c8f79ee8ad8093b200608b9eaa",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/gfw/gfw_domain.mrs"
+    }
+  },
+  "mrs_cn_domain": {
+    "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs",
+    "sha256": "0b8c7c4d9773471991dd65737fdb16f3bf1baf2512c8b764d4c235318f01b7c6",
+    "kind": "MrsDomain",
+    "notices": "licenses/MetaCubeX/LICENSE",
+    "outputs": {
+      "mrs": "clash/metacubex/cn/cn_domain.mrs"
+    }
+  }
+}
