@@ -30,6 +30,8 @@ payload:
   - +.v2rayssr.com # Location Verification.
   # /*Canon USA*/
   - +.usa.canon.com # Location Verification.
+  # /*ChatGPT*/
+  - +.openai.launchgiftcards.com # Location Verification.
   # /*CloudStorage*/
   # buzzheavier
   - +.buzzheavier.com # The index of this website.

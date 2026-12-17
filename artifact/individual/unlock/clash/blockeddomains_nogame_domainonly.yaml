@@ -26,6 +26,8 @@ payload:
   - +.v2rayssr.com # Location Verification.
   # /*Canon USA*/
   - +.usa.canon.com # Location Verification.
+  # /*ChatGPT*/
+  - +.openai.launchgiftcards.com # Location Verification.
   # /*Forum*/
   # nodeseek
   - +.nodeseek.com # Location Verification.
