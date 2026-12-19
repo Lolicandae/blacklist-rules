@@ -1,7 +1,7 @@
 {
   "adrules": {
     "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules_domainset.txt",
-    "sha256": "f01f4ff208a5abb63bfd730071280fb6d3d1bbea60ac1f1ccb0ead62cc37b0f1",
+    "sha256": "a81975c6449130e53b5993a2dde15b4bec53e78b0ea0b2f3a4e1e41787ca6c7f",
     "kind": "Domain",
     "notices": "NOTICE.md",
     "outputs": {
@@ -288,7 +288,7 @@
   },
   "apple": {
     "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.yaml",
-    "sha256": "ba17f445de0217decb77f342129fd4c13298d1abe832be7771a4be3a528a2cea",
+    "sha256": "66b56a0bddd8dd3f2a254777538557eabf6504a23c749577a6abcf3adbf617d0",
     "kind": "Domain",
     "notices": "licenses/MetaCubeX/LICENSE",
     "outputs": {
@@ -387,7 +387,7 @@
   },
   "disney": {
     "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.yaml",
-    "sha256": "21fee1a588ef81d49cb45714f7efa4d85c05af2b315443f6d55a4fbab6168391",
+    "sha256": "228d84391d452cf7a245b600eeef6927934159316bb13995ddfc451b748e8827",
     "kind": "Domain",
     "notices": "licenses/MetaCubeX/LICENSE",
     "outputs": {
@@ -453,7 +453,7 @@
   },
   "gfw": {
     "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gfw.yaml",
-    "sha256": "aa0abdd46f6949dc8de420bdba628507cc656631c46a902bca86d80c9eaba825",
+    "sha256": "0621b06a870a29e2e87da9af379747725813fb3269f4c5b604cfb3f6467ad079",
     "kind": "Domain",
     "notices": "licenses/MetaCubeX/LICENSE",
     "outputs": {
@@ -486,7 +486,7 @@
   },
   "surge_adrules": {
     "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list",
-    "sha256": "ee9ebd591bbface91c1f7b71244c3d530274a9d2945bb974b4bf8be038ee67db",
+    "sha256": "ab41f7201e3d0ce0dea42960e851caff7eec4b7b251498d99758168ca50ddaf1",
     "kind": "SurgeSplit",
     "notices": "NOTICE.md",
     "outputs": {
@@ -890,7 +890,7 @@
   },
   "mrs_adrules": {
     "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules-mihomo.mrs",
-    "sha256": "aa0f613e092d337e00a0ccbe06a8aba0a678b3fd9acda206afef413778eeb24d",
+    "sha256": "e3d768e3c1519aa315830931317f7f596f09ef938df136a31b4899033ac5c2b6",
     "kind": "MrsDomain",
     "notices": "NOTICE.md",
     "outputs": {
@@ -1268,7 +1268,7 @@
   },
   "mrs_gfw": {
     "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gfw.mrs",
-    "sha256": "3143a006694199668fc49882305757643240b19453067d23757bb876a04b7009",
+    "sha256": "67681102bc1d58a702289eea4ca7e5ca1e1b5b82d6a7098d3f292cd32bb26cea",
     "kind": "MrsDomain",
     "notices": "licenses/MetaCubeX/LICENSE",
     "outputs": {
