@@ -1,7 +1,7 @@
 {
   "adrules": {
     "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules_domainset.txt",
-    "sha256": "474ce91372a6a68e7c847f30ac63b2ef706ede6c1c92a316db8b8ec47505ae1e",
+    "sha256": "edf68df58c5c43254b3d2bcad6ab494b04eb967f29a838d0fd57a0186b5bf8e8",
     "kind": "Domain",
     "notices": "NOTICE.md",
     "outputs": {
@@ -150,7 +150,7 @@
   },
   "github": {
     "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.yaml",
-    "sha256": "b30aa61d5476764f5194f2f4a4b566f5055882394e75291af2237366e2077f80",
+    "sha256": "d13336c90dca1e73ab42da19c865e2e7f116d5288d061bc1bf9597fbc411d623",
     "kind": "Domain",
     "notices": "licenses/MetaCubeX/LICENSE",
     "outputs": {
@@ -288,7 +288,7 @@
   },
   "apple": {
     "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.yaml",
-    "sha256": "275ce7bf5d27af811288543ff00d3ce082d029fc1d7a74155a8b26c8b6eac611",
+    "sha256": "5ea74c4d16cdbd4faabfe8e6b5113eb61e3b0fb8b022157a3f4a89ba0bbe81cf",
     "kind": "Domain",
     "notices": "licenses/MetaCubeX/LICENSE",
     "outputs": {
@@ -398,7 +398,7 @@
   },
   "bilibili": {
     "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bilibili.yaml",
-    "sha256": "d50190957169dab46966df8572bec3a8ab95714b220bf50ac5e8a86fb225a7df",
+    "sha256": "7fb044340e7dcc3ff2d4338dbf7b7725a80fed9ef8ae330b30172ea018ea0a63",
     "kind": "Domain",
     "notices": "licenses/MetaCubeX/LICENSE",
     "outputs": {
@@ -486,7 +486,7 @@
   },
   "surge_adrules": {
     "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list",
-    "sha256": "0cc1076f747b8d0125056e1895c2cfbb99225778efe314e55295451f2ffcf15b",
+    "sha256": "b23c18e0f4484b4dc8b7612214b05b9fd3f71128edc903ea4d35960a1f5cfa31",
     "kind": "SurgeSplit",
     "notices": "NOTICE.md",
     "outputs": {
@@ -890,7 +890,7 @@
   },
   "mrs_adrules": {
     "source": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules-mihomo.mrs",
-    "sha256": "0cec767f4d6e6e5be5e1bc8c7d91f00e123c6b0779c7b152f45595f64a0eb8d6",
+    "sha256": "35be8b586575818829ddba2c1e171b314928e2e94487f0b270ae749e71395f4e",
     "kind": "MrsDomain",
     "notices": "NOTICE.md",
     "outputs": {
