@@ -2,6 +2,14 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitch.yaml
 # Notices: third_party/licenses/MetaCubeX/LICENSE
 payload:
+  - +.ext-twitch.tv
+  - +.jtvnw.net
+  - +.live-video.net
+  - +.ttvnw.net
+  - +.twitch.tv
+  - +.twitchcdn.net
+  - +.twitchcon.com
+  - +.twitchsvc.net
   - d1g1f25tn8m2e6.cloudfront.net
   - d1m7jfoe9zdc1j.cloudfront.net
   - d1mhjrowxxagfy.cloudfront.net
@@ -29,11 +37,3 @@ payload:
   - dqrpb9wgowsf5.cloudfront.net
   - ds0h3roq6wcgc.cloudfront.net
   - dykkng5hnh52u.cloudfront.net
-  - +.ext-twitch.tv
-  - +.jtvnw.net
-  - +.live-video.net
-  - +.ttvnw.net
-  - +.twitch.tv
-  - +.twitchcdn.net
-  - +.twitchcon.com
-  - +.twitchsvc.net

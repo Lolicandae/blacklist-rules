@@ -1,19 +1,20 @@
 # Converted by blacklist-rules; matching rules retain upstream ownership.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitter.yaml
 # Notices: third_party/licenses/MetaCubeX/LICENSE
-.twitter.jp
-.twitter.biz
+.ads-twitter.com
+.cms-twdigitalassets.com
+.periscope.tv
 .pscp.tv
 .t.co
 .tellapart.com
 .tweetdeck.com
 .twimg.com
-.twittercommunity.com
-.x.com
-.twitter.com
-.periscope.tv
-.cms-twdigitalassets.com
 .twitpic.com
+.twitter.biz
+.twitter.com
+.twitter.jp
+.twitter.map.fastly.net
+.twittercommunity.com
 .twitterflightschool.com
 .twitterinc.com
 .twitteroauth.com
@@ -23,5 +24,4 @@
 .twttr.net
 .twvid.com
 .vine.co
-.twitter.map.fastly.net
-.ads-twitter.com
+.x.com

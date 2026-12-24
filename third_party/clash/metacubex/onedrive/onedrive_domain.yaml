@@ -2,19 +2,14 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/onedrive.yaml
 # Notices: third_party/licenses/MetaCubeX/LICENSE
 payload:
-  - +.onedrive
-  - +.onedriveupdater
-  - +.sharepointonline.com
-  - +.microsoftpersonalcontent.com
-  - +.onedrive.com
-  - +.sharepoint.cn
-  - +.livefilestore.com
-  - +.sharepoint.com
   - +.1drv.com
-  - +.storage.msn.com
-  - +.spoprod-a.akamaihd.net
-  - +.storage.live.com
-  - +.oneclient.sfx.ms
-  - +.photos.live.com
+  - +.1drv.ms
+  - +.livefilestore.com
+  - +.onedrive.co
+  - +.onedrive.co.uk
+  - +.onedrive.com
+  - +.onedrive.eu
   - +.onedrive.live.com
-  - +.skydrive.wns.windows.com
+  - +.onedrive.net
+  - +.onedrive.org
+  - +.storage.live.com

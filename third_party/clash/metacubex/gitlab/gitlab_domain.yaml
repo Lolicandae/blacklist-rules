@@ -2,8 +2,8 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gitlab.yaml
 # Notices: third_party/licenses/MetaCubeX/LICENSE
 payload:
-  - gitlab-assets.oss-cn-hongkong.aliyuncs.com
+  - +.gitlab-static.net
   - +.gitlab.com
   - +.gitlab.io
   - +.gitlab.net
-  - +.gitlab-static.net
+  - gitlab-assets.oss-cn-hongkong.aliyuncs.com

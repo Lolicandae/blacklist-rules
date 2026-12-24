@@ -1,7 +1,6 @@
 # Converted by blacklist-rules; matching rules retain upstream ownership.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.yaml
 # Notices: third_party/licenses/MetaCubeX/LICENSE
-servd-anthropic-website.b-cdn.net
 .ant.dev
 .anthropic.com
 .anthropic.team
@@ -22,3 +21,4 @@ servd-anthropic-website.b-cdn.net
 .claudeusercontent.com
 http-intake.logs.us5.datadoghq.com
 o1158394.ingest.us.sentry.io
+servd-anthropic-website.b-cdn.net

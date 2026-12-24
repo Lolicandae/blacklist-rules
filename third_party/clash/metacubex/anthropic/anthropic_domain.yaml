@@ -2,7 +2,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.yaml
 # Notices: third_party/licenses/MetaCubeX/LICENSE
 payload:
-  - servd-anthropic-website.b-cdn.net
   - +.ant.dev
   - +.anthropic.com
   - +.anthropic.team
@@ -23,3 +22,4 @@ payload:
   - +.claudeusercontent.com
   - http-intake.logs.us5.datadoghq.com
   - o1158394.ingest.us.sentry.io
+  - servd-anthropic-website.b-cdn.net
