@@ -1,6 +1,6 @@
 # blacklist-rules
 
-**Select your Language: English | [简体中文](README.zh-cn.md)**
+**Language: English | [简体中文](README.zh-cn.md)**
 
 ## Introduction
 
@@ -30,262 +30,46 @@ See [rule_sources/README.md](rule_sources/README.md) for the source format and m
 
 Third-party providers are synchronized daily in Clash, Surge and sing-box formats. See [third_party/README.md](third_party/README.md) for links and maintenance, and [third_party/NOTICE.md](third_party/NOTICE.md) for their upstream licenses.
 
-## Related documents and links
+## Related Documents & Links
 
-**Note**: CDN links can lag because of caching. Use the original links if you need the latest files.
+> **Note**: CDN links may lag due to caching. Use the `Raw` links if you need the latest files.
 
-### For Clash Kernel - Choose your TYPE
+For client profiles, modular fragments, and override scripts, see [client_conf/README.md](client_conf/README.md).
+
+### Clash
 
 Domain rules are available as YAML and MRS. For Mihomo, use MRS with `format: mrs` and `behavior: domain`. Process rules use YAML with `behavior: classical`.
 
-<table>
-  <tr align="center">
-    <th rowspan="2" scope="col">
-      TYPE
-    </th>
-    <th colspan="2" scope="colgroup">
-      Original links
-    </th>
-    <th colspan="2" scope="colgroup">
-      CDN links
-    </th>
-  </tr>
-  <tr align="center">
-    <th scope="col">YAML</th>
-    <th scope="col">MRS</th>
-    <th scope="col">YAML</th>
-    <th scope="col">MRS</th>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="https://github.com/Lolicandae/blacklist-rules/tree/main/artifact/common/clash">CustomRules Collection</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/common/clash/blacklistrules_domainonly.yaml">Domain Only</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/common/clash/blacklistrules_domainonly.mrs">Domain Only</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/common/clash/blacklistrules_domainonly.yaml">Domain Only</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/common/clash/blacklistrules_domainonly.mrs">Domain Only</a>
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="https://github.com/Lolicandae/blacklist-rules/tree/main/artifact/individual/boost/clash">Common-Boost</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.yaml">No game & Domain Only</a>
-      <br>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.yaml">Game Only & Domain Only</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.mrs">No game & Domain Only</a>
-      <br>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.mrs">Game Only & Domain Only</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.yaml">No game & Domain Only</a>
-      <br>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.yaml">Game Only & Domain Only</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.mrs">No game & Domain Only</a>
-      <br>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.mrs">Game Only & Domain Only</a>
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="https://github.com/Lolicandae/blacklist-rules/tree/main/artifact/individual/security/clash">Common-Security</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/clash/anonymityservice_domainonly.yaml">Domain Only</a>
-      <br>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/clash/anonymityservice_processnameonly.yaml">Process Name Only</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/clash/anonymityservice_domainonly.mrs">Domain Only</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/clash/anonymityservice_domainonly.yaml">Domain Only</a>
-      <br>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/clash/anonymityservice_processnameonly.yaml">Process Name Only</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/clash/anonymityservice_domainonly.mrs">Domain Only</a>
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="https://github.com/Lolicandae/blacklist-rules/tree/main/artifact/individual/unlock/clash">Common-Unlock</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/clash/blockeddomains_nogame_domainonly.yaml">No game & Domain Only</a>
-      <br>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/clash/blockedgames_domainonly.yaml">Game Only & Domain Only</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/clash/blockeddomains_nogame_domainonly.mrs">No game & Domain Only</a>
-      <br>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/clash/blockedgames_domainonly.mrs">Game Only & Domain Only</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/clash/blockeddomains_nogame_domainonly.yaml">No game & Domain Only</a>
-      <br>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/clash/blockedgames_domainonly.yaml">Game Only & Domain Only</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/clash/blockeddomains_nogame_domainonly.mrs">No game & Domain Only</a>
-      <br>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/clash/blockedgames_domainonly.mrs">Game Only & Domain Only</a>
-    </td>
-  </tr>
-</table>
+| Type | Rules | Raw | CDN |
+| :--- | :--- | :---: | :---: |
+| [CustomRules Collection](artifact/common/clash/README.md) | Domain Only | [YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/common/clash/blacklistrules_domainonly.yaml) · [MRS](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/common/clash/blacklistrules_domainonly.mrs) | [YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/common/clash/blacklistrules_domainonly.yaml) · [MRS](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/common/clash/blacklistrules_domainonly.mrs) |
+| [Common-Boost](artifact/individual/boost/clash/README.md) | No game & Domain Only | [YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.yaml) · [MRS](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.mrs) | [YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.yaml) · [MRS](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.mrs) |
+| [Common-Boost](artifact/individual/boost/clash/README.md) | Game Only & Domain Only | [YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.yaml) · [MRS](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.mrs) | [YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.yaml) · [MRS](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.mrs) |
+| [Common-Security](artifact/individual/security/clash/README.md) | Domain Only | [YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/clash/anonymityservice_domainonly.yaml) · [MRS](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/clash/anonymityservice_domainonly.mrs) | [YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/clash/anonymityservice_domainonly.yaml) · [MRS](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/clash/anonymityservice_domainonly.mrs) |
+| [Common-Security](artifact/individual/security/clash/README.md) | Process Name Only | [YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/clash/anonymityservice_processnameonly.yaml) | [YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/clash/anonymityservice_processnameonly.yaml) |
+| [Common-Unlock](artifact/individual/unlock/clash/README.md) | No game & Domain Only | [YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/clash/blockeddomains_nogame_domainonly.yaml) · [MRS](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/clash/blockeddomains_nogame_domainonly.mrs) | [YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/clash/blockeddomains_nogame_domainonly.yaml) · [MRS](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/clash/blockeddomains_nogame_domainonly.mrs) |
+| [Common-Unlock](artifact/individual/unlock/clash/README.md) | Game Only & Domain Only | [YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/clash/blockedgames_domainonly.yaml) · [MRS](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/clash/blockedgames_domainonly.mrs) | [YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/clash/blockedgames_domainonly.yaml) · [MRS](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/clash/blockedgames_domainonly.mrs) |
 
-### For sing-box Kernel - Choose your TYPE
+### sing-box
 
-<table>
-  <tr align="center">
-    <td>
-      <b>TYPE</b>
-    </td>
-    <td>
-      <b>View or Download by an Oringal Link</b>
-    </td>
-    <td>
-      <b>View or Download by a CDN Link</b>
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="https://github.com/Lolicandae/blacklist-rules/tree/main/artifact/common/sing-box">CustomRules Collection</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/common/sing-box/blacklistrules_domainonly.json">Domain Only</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/common/sing-box/blacklistrules_domainonly.json">Domain Only</a>
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="https://github.com/Lolicandae/blacklist-rules/tree/main/artifact/individual/boost/sing-box">Common-Boost</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/sing-box/slowdomains_nogame_domainonly.json">No game & Domain Only</a>
-      <br>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/sing-box/slowdomains_gameonly_domainonly.json">Game Only & Domain Only</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/sing-box/slowdomains_nogame_domainonly.json">No game & Domain Only</a>
-      <br>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/sing-box/slowdomains_gameonly_domainonly.json">Game Only & Domain Only</a>
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="https://github.com/Lolicandae/blacklist-rules/tree/main/artifact/individual/security/sing-box">Common-Security</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/sing-box/anonymityservice_domainonly.json">Domain Only</a>
-      <br>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/sing-box/anonymityservice_processnameonly.json">Process Name Only</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/sing-box/anonymityservice_domainonly.json">Domain Only</a>
-      <br>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/sing-box/anonymityservice_processnameonly.json">Process Name Only</a>
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="https://github.com/Lolicandae/blacklist-rules/tree/main/artifact/individual/unlock/sing-box">Common-Unlock</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/sing-box/blockeddomains_nogame_domainonly.json">No game & Domain Only</a>
-      <br>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/sing-box/blockedgames_domainonly.json">Game Only & Domain Only</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/sing-box/blockeddomains_nogame_domainonly.json">No game & Domain Only</a>
-      <br>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/sing-box/blockedgames_domainonly.json">Game Only & Domain Only</a>
-    </td>
-  </tr>
-</table>
+| Type | Rules | Links |
+| :--- | :--- | :---: |
+| [CustomRules Collection](artifact/common/sing-box/README.md) | Domain Only | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/common/sing-box/blacklistrules_domainonly.json) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/common/sing-box/blacklistrules_domainonly.json) |
+| [Common-Boost](artifact/individual/boost/sing-box/README.md) | No game & Domain Only | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/sing-box/slowdomains_nogame_domainonly.json) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/sing-box/slowdomains_nogame_domainonly.json) |
+| [Common-Boost](artifact/individual/boost/sing-box/README.md) | Game Only & Domain Only | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/sing-box/slowdomains_gameonly_domainonly.json) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/sing-box/slowdomains_gameonly_domainonly.json) |
+| [Common-Security](artifact/individual/security/sing-box/README.md) | Domain Only | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/sing-box/anonymityservice_domainonly.json) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/sing-box/anonymityservice_domainonly.json) |
+| [Common-Security](artifact/individual/security/sing-box/README.md) | Process Name Only | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/sing-box/anonymityservice_processnameonly.json) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/sing-box/anonymityservice_processnameonly.json) |
+| [Common-Unlock](artifact/individual/unlock/sing-box/README.md) | No game & Domain Only | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/sing-box/blockeddomains_nogame_domainonly.json) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/sing-box/blockeddomains_nogame_domainonly.json) |
+| [Common-Unlock](artifact/individual/unlock/sing-box/README.md) | Game Only & Domain Only | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/sing-box/blockedgames_domainonly.json) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/sing-box/blockedgames_domainonly.json) |
 
-### For Surge Kernel - Choose your TYPE
+### Surge
 
-<table>
-  <tr align="center">
-    <td>
-      <b>TYPE</b>
-    </td>
-    <td>
-      <b>View or Download by an Oringal Link</b>
-    </td>
-    <td>
-      <b>View or Download by a CDN Link</b>
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="https://github.com/Lolicandae/blacklist-rules/tree/main/artifact/common/surge">CustomRules Collection</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/common/surge/blacklistrules_domainonly.list">Domain Only</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/common/surge/blacklistrules_domainonly.list">Domain Only</a>
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="https://github.com/Lolicandae/blacklist-rules/tree/main/artifact/individual/boost/surge">Common-Boost</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/surge/slowdomains_nogame_domainonly.list">No game & Domain Only</a>
-      <br>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/surge/slowdomains_gameonly_domainonly.list">Game Only & Domain Only</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/surge/slowdomains_nogame_domainonly.list">No game & Domain Only</a>
-      <br>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/surge/slowdomains_gameonly_domainonly.list">Game Only & Domain Only</a>
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="https://github.com/Lolicandae/blacklist-rules/tree/main/artifact/individual/security/surge">Common-Security</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/surge/anonymityservice_domainonly.list">Domain Only</a>
-      <br>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/surge/anonymityservice_processnameonly.list">Process Name Only</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/surge/anonymityservice_domainonly.list">Domain Only</a>
-      <br>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/surge/anonymityservice_processnameonly.list">Process Name Only</a>
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="https://github.com/Lolicandae/blacklist-rules/tree/main/artifact/individual/unlock/surge">Common-Unlock</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/surge/blockeddomains_nogame_domainonly.list">No game & Domain Only</a>
-      <br>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/surge/blockedgames_domainonly.list">Game Only & Domain Only</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/surge/blockeddomains_nogame_domainonly.list">No game & Domain Only</a>
-      <br>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/surge/blockedgames_domainonly.list">Game Only & Domain Only</a>
-    </td>
-  </tr>
-</table>
+| Type | Rules | Links |
+| :--- | :--- | :---: |
+| [CustomRules Collection](artifact/common/surge/README.md) | Domain Only | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/common/surge/blacklistrules_domainonly.list) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/common/surge/blacklistrules_domainonly.list) |
+| [Common-Boost](artifact/individual/boost/surge/README.md) | No game & Domain Only | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/surge/slowdomains_nogame_domainonly.list) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/surge/slowdomains_nogame_domainonly.list) |
+| [Common-Boost](artifact/individual/boost/surge/README.md) | Game Only & Domain Only | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/surge/slowdomains_gameonly_domainonly.list) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/surge/slowdomains_gameonly_domainonly.list) |
+| [Common-Security](artifact/individual/security/surge/README.md) | Domain Only | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/surge/anonymityservice_domainonly.list) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/surge/anonymityservice_domainonly.list) |
+| [Common-Security](artifact/individual/security/surge/README.md) | Process Name Only | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/surge/anonymityservice_processnameonly.list) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/surge/anonymityservice_processnameonly.list) |
+| [Common-Unlock](artifact/individual/unlock/surge/README.md) | No game & Domain Only | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/surge/blockeddomains_nogame_domainonly.list) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/surge/blockeddomains_nogame_domainonly.list) |
+| [Common-Unlock](artifact/individual/unlock/surge/README.md) | Game Only & Domain Only | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/surge/blockedgames_domainonly.list) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/surge/blockedgames_domainonly.list) |
