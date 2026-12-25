@@ -1,8 +1,21 @@
-# Rule Source Maintenance Guide
+[Repository Home](../README.md) / **Rule Source Maintenance Guide**
 
-**Select your Language: English | [简体中文](README.zh-cn.md)**
+<h1 align="center">Rule Source Maintenance Guide</h1>
 
-This directory is where manual rule edits happen. Change the `*.rules` files here first. Pull requests and pushes to other branches validate the generated candidates without writing files; you do not need to commit generated outputs. After changes reach `main`, GitHub Actions validates them, then builds and commits the Clash / Surge / sing-box outputs.
+<p align="center">Source rule format specifications, build workflow, and local verification commands</p>
+
+<p align="center">English | <a href="README.zh-cn.md">简体中文</a></p>
+
+<p align="center">
+  <a href="#basic-format">Basic Format</a> ·
+  <a href="#syntax-reference">Syntax Reference</a> ·
+  <a href="#local-verification">Local Verification</a>
+</p>
+
+> [!IMPORTANT]
+> Edit only the `*.rules` files in this directory. Never edit generated outputs under `artifact/` directly.
+
+Pull requests and pushes to non-`main` branches validate generated candidates without writing output files. Once merged into `main`, GitHub Actions validates, builds, and commits the Clash, Surge, and sing-box outputs automatically.
 
 ## Basic Format
 
@@ -18,23 +31,26 @@ doodles.google # Currently blocked.
 ! 3b8d4a717682c1cc5839b50bc93667cf.baas.nintendo.com # Disabled note.
 ```
 
-## Conventions
+## Syntax Reference
 
-- `## <category>` defines a top-level category and is generated as `# /*<category>*/`.
-- `### <group>` defines a group and is generated as `# <group>`.
-- A normal line is an enabled entry. Domains, IP entries, and `PROCESS-NAME,...` are supported.
-- `! <entry>` marks a disabled entry.
-- A trailing `# note` is a maintenance note. It is only emitted to Clash outputs; Surge outputs only include the rule body.
-- `+.` is kept as-is in Clash outputs and converted to `.domain` in Surge outputs.
-- sing-box outputs native JSON with exact-domain, suffix and single-label wildcard semantics; `PROCESS-NAME,...` becomes `process_name`. Disabled entries and comments are omitted.
-- Clash outputs with `"mrs": "domain"` or `"mrs": "ipcidr"` in `rules.build.json` also generate a same-name `.mrs` file beside the YAML. Process rules remain YAML; MRS omits comments and disabled entries.
-- Do not edit generated outputs directly. Edit the source files here instead.
+| Syntax | Description | Clash | Surge | sing-box |
+| :--- | :--- | :--- | :--- | :--- |
+| `## <category>` | Top-level category | `# /*<category>*/` | `# /*<category>*/` | Omitted |
+| `### <group>` | Group heading | `# <group>` | `# <group>` | Omitted |
+| `domain` / IP / `PROCESS-NAME,...` | Enabled rule entry | Retained | Retained | Native JSON (`domain`, `domain_suffix`, `domain_regex`, `process_name`) |
+| `+.example.com` | Domain and subdomains | Retained as `+.example.com` | Converted to `.example.com` | Suffix semantics |
+| `! <entry>` | Disabled entry | Commented in YAML; omitted in MRS | Omitted | Omitted |
+| `# note` (inline) | Maintenance note | Retained in YAML only | Omitted | Omitted |
+
+- Clash outputs configured with `"mrs": "domain"` or `"mrs": "ipcidr"` in `rules.build.json` also emit a companion `.mrs` file alongside the YAML file. Process rules remain YAML; MRS omits comments and disabled entries.
+- sing-box outputs conform to JSON rule-set format version 3.
 
 ## Local Verification
 
-These commands are optional. Use them when you want to check the generated files before pushing or debug a build problem.
+<details>
+<summary>Optional local build and validation commands</summary>
 
-The build uses Mihomo v1.19.32. Add its executable to `PATH`, or set `MIHOMO_BIN` before running these commands:
+The build targets Mihomo v1.19.32 (available on `PATH` or via `MIHOMO_BIN`):
 
 ```powershell
 $env:MIHOMO_BIN = "C:\path\to\mihomo.exe"
@@ -44,4 +60,8 @@ python workflow_scripts/build_rules.py
 python workflow_scripts/build_rules.py --check
 ```
 
-`--validate` checks the source-generated candidates, including MRS conversion, without writing files or requiring the published outputs to match. `--check` compares the generated candidates with the existing output files. Automatic publishing runs only on `main`, including manually dispatched runs; dispatching another branch only validates it.
+- `--validate`: Validates source-generated candidates (including MRS conversion) without writing files or requiring published outputs to match.
+- `--check`: Compares generated candidates against existing committed outputs.
+- Automated publishing executes exclusively on `main` (including manual workflow dispatch; dispatching another branch performs validation only).
+
+</details>

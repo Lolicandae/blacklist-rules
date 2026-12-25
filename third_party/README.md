@@ -1,36 +1,28 @@
-# Third-Party Rules
+[Repository Home](../README.md) / **Third-Party Rules**
 
-**Select your Language: English | [简体中文](README.zh-cn.md)**
+<h1 align="center">Third-Party Rules</h1>
 
-## Introduction
+<div align="center">
 
-Synchronizes a fixed list of upstream files and separates their rules by type, including Domain, IP, Keyword, Process, ASN, UserAgent and Logical. Rules are grouped into author and service directories with lowercase filenames. Custom rules remain in the existing `artifact/` directories.
+Daily synchronized upstream rule sets for **Clash / Mihomo** (MRS & YAML), **sing-box** (JSON v3), and **Surge** (LIST) covering CN, GFW, AI, streaming, and developer services
 
-**Usage**: Choose a rule link for your client from the tables below, then assign a routing policy in your client configuration, such as direct, proxy or reject. Rule files contain only matching conditions; your client configuration determines how matching traffic is handled. This repository regularly synchronizes third-party rule content from upstream.
+English | [简体中文](README.zh-cn.md)
 
-**Update frequency**: one scheduled sync per day, at **03:23** Hong Kong time (UTC+8, the same as Beijing time), corresponding to **19:23 UTC on the previous day**.
+[Rule Subscriptions](#rule-subscriptions) · [Third-Party Licenses](#third-party-licenses) · [Maintenance](#maintenance)
 
-The schedule takes effect after the [workflow](../.github/workflows/sync-third-party-rules.yml) is published to `main`. 03:23 is the scheduled trigger time; [GitHub Actions scheduling can be delayed](https://docs.github.com/en/actions/how-tos/troubleshoot-workflows#scheduled-workflows-running-at-unexpected-times). Check the Actions run history for actual start and completion times; updated rule files are not guaranteed to be available at 03:23.
+</div>
 
-## Repository Maintenance
+- **Usage**: Select the rule link corresponding to your client below and assign a routing policy (direct, proxy, or reject) in your client configuration. Rule files contain matching conditions only.
+- **Sync schedule**: Triggered daily at **03:23** Hong Kong time (UTC+8, same as Beijing time; **19:23 UTC** on the previous day) via the [sync workflow](../.github/workflows/sync-third-party-rules.yml). [GitHub Actions scheduling may be delayed](https://docs.github.com/en/actions/how-tos/troubleshoot-workflows#scheduled-workflows-running-at-unexpected-times); refer to the run history for actual execution and completion times.
 
-The sync inventory is fixed in `UPSTREAM_RULES` in `workflow_scripts/sync_third_party_rules.py`; it is not read from client profiles. Each entry specifies its upstream URL, input type and output name. Edit this list to change the sync scope. `third_party/sources.json` records each download and its output paths. The workflow converts Domain/IP/Process sources into Clash YAML, Surge and sing-box formats, and copies upstream MRS files unchanged. When the same repository and service already provide Surge rules, the upstream Surge file is used without generating another converted copy. Mihomo validates the MRS files. Set `MIHOMO_BIN` to the core executable when running the sync script locally; the workflow already configures it. Surge sources are split into separate files for every matching type, retaining Surge-specific syntax, and appear in the Surge table below. Different upstreams are stored and updated separately. Unsupported rules fail validation rather than being silently omitted. License files remain fixed copies and are maintained through manual review.
+## Rule Subscriptions
 
-Successful syncs use the current upstream content and remove rules deleted upstream. If an upstream repository or file returns HTTP 404/410, its existing files and last successful source record remain unchanged while other sources continue syncing. A missing source without a matching local copy, other download failures, or invalid content prevent publication and preserve the previously published files. All available sources are validated before outputs are updated. Unchanged contents create no commit. Run Sync Third-Party Rules manually from Actions when needed.
+> [!NOTE]
+> CDN links may lag due to caching. Prefer the original links when you need the latest files.
 
-Files are generated only for categories that contain upstream rules. When a category has no rules, its files, download links and references in the example profiles are removed. A fixed list specifies which upstream files to sync; client profiles are read only to update references.
+### sing-box Kernel
 
-## Third-Party Licenses
-
-Rules retain their upstream copyright and license terms; this repository does not replace those terms. See [NOTICE.md](NOTICE.md) and [licenses/](licenses/) for complete notices and original texts. AdRules aggregates multiple sources; its 0BSD script license does not license all rule data. Entries without a stated license retain the upstream declaration.
-
-## Related documents and links
-
-**Note**: CDN links can lag because of caching. Use the original links for the latest files.
-
-### For sing-box Kernel - Choose your TYPE
-
-Remote rule sets use the original URL with `type: remote` and `format: source`. The applications provider contains process rules and requires an environment that supports process identification.
+Configure remote rule sets using the original URL with `type: remote` and `format: source`. The `applications` provider contains process rules and requires an environment supporting process identification.
 
 <table>
   <tr align="center">
@@ -235,11 +227,9 @@ Remote rule sets use the original URL with `type: remote` and `format: source`. 
   </tr>
 </table>
 
-### For Clash Kernel - Choose your TYPE
+### Clash Kernel
 
-Use `behavior: domain` for Domain files, `behavior: ipcidr` for IP files and `behavior: classical` for applications. Set `format: mrs` for MRS files and `format: yaml` for YAML files. MRS supports Mihomo Domain and IP rules; Process rules use YAML.
-
-MRS and YAML files share `clash/author/service/` directories, for example `clash/peiyingyao/steam/steam_domain.mrs`.
+Provides converted YAML rule sets alongside unchanged upstream MRS files. For Mihomo, prefer MRS (`format: mrs`) where available.
 
 <table>
   <tr align="center">
@@ -444,9 +434,9 @@ MRS and YAML files share `clash/author/service/` directories, for example `clash
   </tr>
 </table>
 
-### For Surge Kernel - Choose your TYPE
+### Surge Kernel
 
-Use `DOMAIN-SET` for Domain files and `RULE-SET` for the other types. Existing IP conversions add `no-resolve`; split Surge IP files preserve upstream options. The table lists only categories that contain upstream rules; empty categories produce no files. When upstream adds a category or removes its last rule, the sync updates the category files, links below and the repository's Surge example profile.
+Includes converted rule sets as well as Surge-specific rule lists split by matching type.
 
 <table>
   <tr align="center">
@@ -797,3 +787,22 @@ Use `DOMAIN-SET` for Domain files and `RULE-SET` for the other types. Existing I
   </tr>
 <!-- synced-surge-rules:end -->
 </table>
+
+## Third-Party Licenses
+
+Rules retain their respective upstream copyright and license terms; this repository's license does not supersede them. See [NOTICE.md](NOTICE.md) and [licenses/](licenses/) for full notices and license texts. AdRules aggregates multiple upstream sources; its 0BSD script license does not cover all rule data. Entries without an explicit license retain the upstream declaration.
+
+## Maintenance
+
+<details>
+<summary>Synchronization mechanics and failure handling</summary>
+
+The sync inventory is defined in `UPSTREAM_RULES` inside `workflow_scripts/sync_third_party_rules.py` and is not derived from client profiles. Each entry declares its upstream URL, input type, and output name. `third_party/sources.json` records download results and output paths.
+
+- The workflow converts Domain, IP, and Process sources into Clash YAML, Surge, and sing-box formats, and copies upstream MRS files unchanged. When the same repository and service already supply Surge rules, the upstream Surge file is used directly without generating a duplicate converted copy.
+- Mihomo validates MRS files. When running the sync script locally, set `MIHOMO_BIN` to the core executable path; the workflow configures it automatically.
+- Surge sources are split into separate files per matching type while retaining Surge-specific syntax, and are listed in the Surge table above. Separate upstreams are stored and updated independently. Unsupported rules fail validation instead of being omitted silently.
+- Successful syncs mirror the current upstream content and remove deleted rules. When an upstream returns HTTP 404/410, its existing files and last successful record are retained while other sources continue syncing. Missing sources without a local copy, other download failures, or invalid content abort publication. Unchanged outputs create no commit. Trigger Sync Third-Party Rules manually from Actions when necessary.
+- Files are generated solely for categories containing upstream rules. When a category becomes empty, its files, download links, and references in example profiles are removed. License files remain fixed copies maintained through manual review.
+
+</details>
