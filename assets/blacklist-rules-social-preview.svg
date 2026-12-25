@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-labelledby="title desc">
+  <title id="title">blacklist-rules</title>
+  <desc id="desc">Outbound routing rule sets, client profiles, and per-rule UDP leak protection for Clash / Mihomo, sing-box, and Surge.</desc>
+  <style>
+    .sans {
+      font-family: 'MiSans', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    .mono {
+      font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace;
+    }
+  </style>
+
+  <!-- Flat GitHub Primer Dark canvas -->
+  <rect width="1280" height="640" fill="#0D1117"/>
+
+  <!-- Top-left identity block (left spine: x=96) -->
+  <text x="96" y="142" class="sans" font-size="34" font-weight="400" fill="#8B949E">Lolicandae/</text>
+  <text x="96" y="232" class="sans" font-size="82" font-weight="700" letter-spacing="-2.4" fill="#F0F6FC">blacklist-rules</text>
+
+  <!-- Top-right flat emblem (right spine: x=1184, exact match to assets/blacklist-rules-icon.svg) -->
+  <g id="emblem" transform="translate(1038.3125, 102) scale(0.578125)">
+    <rect x="4" y="4" width="248" height="248" rx="48" fill="#22193A"/>
+    <rect x="50" y="78" width="38" height="12" rx="6" fill="#5E4B94"/>
+    <rect x="50" y="166" width="38" height="12" rx="6" fill="#5E4B94"/>
+    <rect x="102" y="58" width="12" height="42" rx="6" fill="#5E4B94"/>
+    <rect x="102" y="156" width="12" height="42" rx="6" fill="#5E4B94"/>
+    <path d="M110 128 C134 128 136 172 160 172 H171" fill="none" stroke="#A390DC" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="192" y="152" width="14" height="40" rx="7" fill="#5FD4C2"/>
+    <path d="M58 128 H110 C134 128 136 84 160 84 H194" fill="none" stroke="#F2F0F7" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M182 68 L198 84 L182 100" fill="none" stroke="#F2F0F7" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Concise two-line tagline -->
+  <text x="96" y="326" class="sans" font-size="31" font-weight="400" fill="#A3ACB6">Outbound routing rule sets, client profiles,</text>
+  <text x="96" y="372" class="sans" font-size="31" font-weight="400" fill="#A3ACB6">and per-rule UDP leak protection.</text>
+
+  <!-- Bottom metadata row -->
+  <line x1="96" y1="470" x2="1184" y2="470" stroke="#21262D" stroke-width="1.5"/>
+  <text x="96" y="532" class="sans" font-size="24" font-weight="500" fill="#D2DAE3">Clash / Mihomo<tspan fill="#484F58">  ·  </tspan>sing-box<tspan fill="#484F58">  ·  </tspan>Surge</text>
+  <text x="1184" y="532" text-anchor="end" class="mono" font-size="22" font-weight="500" fill="#8B949E">YAML / MRS<tspan fill="#484F58"> · </tspan>JSON v3<tspan fill="#484F58"> · </tspan>LIST</text>
+
+  <!-- GitHub-signature full-bleed bottom accent strip -->
+  <rect x="0" y="624" width="1040" height="16" fill="#4C3B78"/>
+  <rect x="1040" y="624" width="240" height="16" fill="#5FD4C2"/>
+</svg>

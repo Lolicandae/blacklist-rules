@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title desc">
+  <title id="title">blacklist-rules</title>
+  <desc id="desc">A flat geometric split-routing gate emblem in alabaster, twilight violet, and glacier mint on a dark plum rounded square.</desc>
+  <rect x="4" y="4" width="248" height="248" rx="48" fill="#22193A"/>
+  <rect x="50" y="78" width="38" height="12" rx="6" fill="#5E4B94"/>
+  <rect x="50" y="166" width="38" height="12" rx="6" fill="#5E4B94"/>
+  <rect x="102" y="58" width="12" height="42" rx="6" fill="#5E4B94"/>
+  <rect x="102" y="156" width="12" height="42" rx="6" fill="#5E4B94"/>
+  <path d="M110 128 C134 128 136 172 160 172 H171" fill="none" stroke="#A390DC" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="192" y="152" width="14" height="40" rx="7" fill="#5FD4C2"/>
+  <path d="M58 128 H110 C134 128 136 84 160 84 H194" fill="none" stroke="#F2F0F7" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M182 68 L198 84 L182 100" fill="none" stroke="#F2F0F7" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
