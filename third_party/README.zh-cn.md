@@ -1,36 +1,28 @@
-# 第三方规则
+[仓库首页](../README.zh-cn.md) / **第三方规则**
 
-**语言选择：[English](README.md) | 简体中文**
+<h1 align="center">第三方规则</h1>
 
-## 项目介绍
+<div align="center">
 
-按固定清单同步上游文件，并按 Domain、IP、Keyword、Process、ASN、UserAgent、Logical 等类型拆分规则。规则按作者和服务分目录存放，文件名统一使用小写；自有规则仍位于原有 `artifact/` 目录。
+每日自动同步的上游第三方规则集，覆盖 **Clash / Mihomo**（MRS / YAML）、**sing-box**（JSON v3）与 **Surge**（LIST），涵盖国内、GFW、AI、流媒体与开发工具等服务
 
-**使用方式**：在下方选择适合客户端的规则链接，并在客户端配置中指定对应的分流策略，例如直连、代理或拦截。规则文件只包含匹配条件，具体流量如何处理由你的客户端配置决定。第三方规则内容由本仓库定期从上游同步更新。
+[English](README.md) | 简体中文
 
-**更新频率**：每天定时同步一次，计划在香港时间（UTC+8，与北京时间相同）凌晨 **03:23** 触发，对应前一天 UTC **19:23**。
+[规则订阅](#规则订阅) · [第三方许可](#第三方许可) · [维护说明](#维护说明)
 
-定时配置随 [Workflow](../.github/workflows/sync-third-party-rules.yml) 发布到 `main` 后生效。03:23 是计划触发时间；[GitHub Actions 调度可能延迟](https://docs.github.com/en/actions/how-tos/troubleshoot-workflows#scheduled-workflows-running-at-unexpected-times)，实际开始与完成时间以 Actions 运行记录为准，不能保证规则文件在 03:23 已更新完成。
+</div>
 
-## 维护方式
+- **使用方式**：在下方选择适配客户端的规则链接，并在客户端配置中指定分流策略（直连、代理或拦截）。规则文件仅包含匹配条件，具体路由动作由客户端配置决定。
+- **同步频率**：每日香港时间（UTC+8，与北京时间相同）**03:23**（UTC 前一日 **19:23**）通过 [Workflow](../.github/workflows/sync-third-party-rules.yml) 定时触发。[GitHub Actions 调度可能存在延迟](https://docs.github.com/en/actions/how-tos/troubleshoot-workflows#scheduled-workflows-running-at-unexpected-times)，实际执行与完成时间以运行记录为准。
 
-同步清单固定在 `workflow_scripts/sync_third_party_rules.py` 的 `UPSTREAM_RULES` 中，不从客户端配置中读取。每项明确上游地址、输入类型和产物名称；修改同步范围时编辑该清单。`third_party/sources.json` 记录下载结果和产物路径。Workflow 将 Domain/IP/Process 来源转换为 Clash YAML、Surge 和 sing-box 格式，同时原样同步上游 MRS 文件。同一来源、服务已有 Surge 规则时，直接使用上游 Surge 文件，不再生成转换副本。MRS 由 Mihomo 校验；本地运行同步脚本时，通过 `MIHOMO_BIN` 指定内核程序，Workflow 已配置。Surge 来源按全部匹配类型分别输出，保留 Surge 专有语法，链接放在下方 Surge 表格中；不同上游各自存放、更新。遇到尚不支持的规则时验证失败，不会静默漏掉。许可文件保留固定副本，变更需人工审核。
+## 规则订阅
 
-成功同步时，规则按上游当前内容更新，上游删除的规则也会一并移除。上游仓库或文件返回 HTTP 404/410 时，保留该来源的现有文件和最后成功的来源记录，其他来源继续同步。缺失来源没有匹配的本地副本、其他下载错误或内容无效时，Workflow 失败且不提交新规则，已发布文件继续保留。全部可用来源验证成功后才更新产物。内容不变时不生成提交。可在 Actions 中手动运行 Sync Third-Party Rules。
+> [!NOTE]
+> CDN 镜像链接可能因缓存而存在延迟；如需获取最新版本，请优先使用原始链接。
 
-只生成有规则的分类文件。上游某一类已没有规则时，删除对应文件，并移除下载链接和示例配置中的引用。同步哪些上游文件由固定清单决定，客户端配置只用于更新引用。
+### sing-box 内核
 
-## 第三方许可
-
-规则沿用各来源的版权与许可，仓库自身的许可证不替代第三方许可。完整说明及原文见 [NOTICE.zh-cn.md](NOTICE.zh-cn.md) 和 [licenses/](licenses/)。AdRules 的生成规则是多来源聚合；其脚本的 0BSD 许可不能作为全部规则数据的许可。原始来源表中未明确许可的条目按上游声明保留，不另行指定许可。
-
-## 相关文档与链接
-
-**提示**：CDN 镜像可能因为缓存而滞后。需要最新文件时，请优先使用原始链接。
-
-### 适用于 sing-box 内核 - 选择您的类型
-
-远程规则集填写原始链接，设置 `type: remote`、`format: source`。applications 是客户端进程规则，需使用支持进程识别的运行环境。
+远程规则集请使用原始链接，并配置 `type: remote` 与 `format: source`。`applications` 为进程规则集，需运行在支持进程识别的环境中。
 
 <table>
   <tr align="center">
@@ -235,11 +227,9 @@
   </tr>
 </table>
 
-### 适用于 Clash 内核 - 选择您的类型
+### Clash 内核
 
-Domain 文件使用 `behavior: domain`，IP 文件使用 `behavior: ipcidr`，applications 使用 `behavior: classical`。MRS 使用 `format: mrs`，YAML 使用 `format: yaml`；MRS 适用于 Mihomo 的域名和 IP 规则，进程规则使用 YAML。
-
-MRS、YAML 均放在 `clash/作者/服务/` 下，例如 `clash/peiyingyao/steam/steam_domain.mrs`。
+提供转换后的 YAML 规则集及原样同步的上游 MRS 文件。使用 Mihomo 时，建议优先选用 MRS 格式（`format: mrs`）。
 
 <table>
   <tr align="center">
@@ -444,9 +434,9 @@ MRS、YAML 均放在 `clash/作者/服务/` 下，例如 `clash/peiyingyao/steam
   </tr>
 </table>
 
-### 适用于 Surge 内核 - 选择您的类型
+### Surge 内核
 
-Domain 文件使用 `DOMAIN-SET`，其他类型使用 `RULE-SET`。原有 IP 转换产物添加 `no-resolve`，拆分出的 Surge IP 文件保留上游选项。下表只列出上游实际包含规则的分类；没有规则的分类不生成文件。上游新增分类或删除某类全部规则时，同步更新分类文件、下方链接和仓库内的 Surge 示例配置。
+包含转换后的通用规则集与按匹配类型拆分的 Surge 专有规则列表。
 
 <table>
   <tr align="center">
@@ -797,3 +787,22 @@ Domain 文件使用 `DOMAIN-SET`，其他类型使用 `RULE-SET`。原有 IP 转
   </tr>
 <!-- synced-surge-rules:end -->
 </table>
+
+## 第三方许可
+
+规则沿用各上游来源的版权与许可条款，本仓库许可证不替代第三方许可。完整声明及原文见 [NOTICE.zh-cn.md](NOTICE.zh-cn.md) 与 [licenses/](licenses/)。AdRules 生成数据聚合自多个来源，其脚本的 0BSD 许可不涵盖全部规则数据；未明确声明许可的条目按上游说明保留。
+
+## 维护说明
+
+<details>
+<summary>展开查看同步机制与异常处理策略</summary>
+
+同步清单固定定义于 `workflow_scripts/sync_third_party_rules.py` 中的 `UPSTREAM_RULES`，不从客户端配置读取。每个条目明确指定上游地址、输入类型与产物名称；`third_party/sources.json` 记录下载结果与产物路径。
+
+- Workflow 将 Domain / IP / Process 来源转换为 Clash YAML、Surge 与 sing-box 格式，同时原样同步上游 MRS 文件。同一来源与服务若已提供 Surge 规则，则直接采用上游文件，不再生成转换副本。
+- MRS 文件由 Mihomo 校验；本地运行同步脚本时需通过 `MIHOMO_BIN` 指定内核路径，Workflow 已预先配置。
+- Surge 来源按匹配类型分别输出并保留 Surge 专有语法，列于上方 Surge 表格中。不同上游分目录独立存放与更新；遇到暂不支持的规则将直接校验失败，避免静默遗漏。
+- 同步成功时按上游最新内容更新并移除上游已删除规则；上游返回 HTTP 404/410 时保留现有文件与最后成功记录，其余来源继续同步。缺失来源无匹配的本地副本、其他下载错误或校验失败时，Workflow 将终止且不提交变更。内容无变化时不生成提交；需要时可在 Actions 中手动触发 Sync Third-Party Rules。
+- 仅针对存在规则的分类生成文件；当上游某分类为空时，同步移除对应文件、下载链接及示例配置引用。许可文件保留固定副本，变更须经人工审核。
+
+</details>
