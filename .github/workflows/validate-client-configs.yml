@@ -1,0 +1,78 @@
+name: Validate Client Configs & Docs
+
+on:
+  push:
+    branches:
+      - "**"
+    paths:
+      - "client_conf/**"
+      - "README.md"
+      - "README.zh-cn.md"
+      - "artifact/**/README*.md"
+      - "rule_sources/README*.md"
+      - "third_party/README*.md"
+      - "workflow_scripts/check_client_configs.py"
+      - "workflow_scripts/check_mihomo_override.js"
+      - ".github/workflows/validate-client-configs.yml"
+  pull_request:
+    paths:
+      - "client_conf/**"
+      - "README.md"
+      - "README.zh-cn.md"
+      - "artifact/**/README*.md"
+      - "rule_sources/README*.md"
+      - "third_party/README*.md"
+      - "workflow_scripts/check_client_configs.py"
+      - "workflow_scripts/check_mihomo_override.js"
+      - ".github/workflows/validate-client-configs.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+
+      - name: Install PyYAML
+        run: python -m pip install --no-cache-dir PyYAML==6.0.2
+
+      - name: Set up Mihomo for configuration validation
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/mihomo"
+          curl -fsSL --retry 3 --max-time 180 -o "$RUNNER_TEMP/mihomo/mihomo.gz" https://github.com/MetaCubeX/mihomo/releases/download/v1.19.32/mihomo-linux-amd64-compatible-v1.19.32.gz
+          echo "ba3ce607747a07f948fc35780e108a4a7c7f552a38b9bd4d115f313ebcb89c20  $RUNNER_TEMP/mihomo/mihomo.gz" | sha256sum --check -
+          gzip -dc "$RUNNER_TEMP/mihomo/mihomo.gz" > "$RUNNER_TEMP/mihomo/mihomo"
+          chmod +x "$RUNNER_TEMP/mihomo/mihomo"
+          echo "MIHOMO_BIN=$RUNNER_TEMP/mihomo/mihomo" >> "$GITHUB_ENV"
+
+      - name: Check Mihomo override variants
+        run: node workflow_scripts/check_mihomo_override.js
+
+      - name: Check client config validator self-tests
+        run: python workflow_scripts/check_client_configs.py --self-test
+
+      - name: Pre-fetch GeoIP and GeoSite databases
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/mihomo-home"
+          curl -fsSL --retry 3 --max-time 180 -o "$RUNNER_TEMP/mihomo-home/geoip.metadb" https://github.com/MetaCubeX/meta-rules-dat/releases/latest/download/geoip.metadb
+          curl -fsSL --retry 3 --max-time 180 -o "$RUNNER_TEMP/mihomo-home/geosite.dat" https://github.com/MetaCubeX/meta-rules-dat/releases/latest/download/geosite.dat
+
+      - name: Validate client configs, rules parity, and docs
+        run: python workflow_scripts/check_client_configs.py --require-mihomo --mihomo-home "$RUNNER_TEMP/mihomo-home"
