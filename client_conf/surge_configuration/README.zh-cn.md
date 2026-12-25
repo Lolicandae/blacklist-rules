@@ -1,102 +1,101 @@
-# surge_configuration
+[仓库首页](../../README.zh-cn.md) / [客户端配置](../README.zh-cn.md) / **surge_configuration**
 
-**语言选择：[English](README.md) | 简体中文**
+<h1 align="center">Surge 配置文件</h1>
 
-如果发现问题或有改进建议，请在本仓库的 [Issues](https://github.com/Lolicandae/blacklist-rules/issues) 中反馈。
+<p align="center">包含地区节点策略组、精细化服务策略组与出站分流规则的 <strong>Surge</strong> 完整配置文件</p>
 
-## 说明
+<p align="center"><a href="README.md">English</a> | 简体中文</p>
 
-此文件主要用于代理以下内容：
+<p align="center">
+  <a href="#概述">概述</a> ·
+  <a href="#订阅链接">订阅链接</a> ·
+  <a href="#策略组说明">策略组说明</a>
+</p>
 
-- 受您可能知晓的非法防火墙屏蔽的已知 IP 或域名；
-- 当前所在地区尚不可用的部分应用服务；
-- 由于当前 ISP 提供的互联网连接缓慢，长时间无法完整加载全部资源的部分应用服务。
+## 概述
 
-## 配置订阅
+- 将已知受限 IP 与域名经由指定代理出站；
+- 访问当前所在地区不可用的应用服务；
+- 优化受当前 ISP 链路影响、连接缓慢或不稳定的服务。
 
-> **提示**：CDN 镜像链接可能因为缓存而滞后。需要最新文件时，请优先使用原始链接。
+如有问题或建议，请在 [Issues](https://github.com/Lolicandae/blacklist-rules/issues) 中反馈。
 
-<table>
-  <tr align="center">
-    <td>
-      <b>类型</b>
-    </td>
-    <td>
-      <b>原始链接</b>
-    </td>
-    <td>
-      <b>镜像链接</b>
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="surge_configuration.conf">surge_configuration.conf</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/surge_configuration/surge_configuration.conf">CONF</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/surge_configuration/surge_configuration.conf">CONF</a>
-    </td>
-  </tr>
-</table>
+## 订阅链接
 
-## 关于“代理组”
+> [!NOTE]
+> CDN 镜像链接可能因缓存而存在延迟；如需获取最新版本，请优先使用原始链接（Raw）。
 
-- 节点选择组
-  - `Proxy`：主开关。请先选择一种模式，以访问大多数受防火墙屏蔽的 IP 或域名。
-  - `All Nodes`：显示订阅中的全部节点，可直接选择节点，也可选择其他 `[Region] Nodes` 中的节点。
-  - `HK/TW/JP/US/SG/UK Nodes`：仅显示对应地区的订阅节点；也可在 `All Nodes` 或其他 `[Region] Nodes` 中选择节点。
-  - `Minimum delay`：自动选择 `All Nodes` 中延迟最低的节点。
-  - `Fallback`：按节点顺序使用 `All Nodes` 中第一个可用节点；当前节点不可用时，自动切换到其他可用节点。
-  - `Load Balancing (Hashing)`：将目标地址相同的请求分配到 `All Nodes` 中的同一代理节点。
-  - `Load Balancing (Round Robin)`：将所有请求轮流分配到 `All Nodes` 中的不同代理节点。
-- 通讯
-  - `Discord`：包含文本、图片和游戏资源，不包含语音频道服务；默认为 `Proxy`。
-  - `Telegram`：默认为 `Proxy`。
-- AI
-  - `ChatGPT`：默认为 `Proxy`。
-  - `Claude`：默认为 `Proxy`。
-  - `Copilot`：默认为 `DIRECT`。注意：若在此代理组中选择代理节点，`www.bing.com` 也会被代理，这会影响使用 Bing 搜索引擎时的体验。
-  - `Gemini`：默认为 `Proxy`。
-- 媒体
-  - `Bilibili`：默认为 `DIRECT`。
-  - `Disney`：默认为 `Proxy`。
-  - `DMM`：默认为 `Proxy`。
-  - `Netflix`：默认为 `Proxy`。
-  - `Niconico`：默认为 `Proxy`。
-  - `Pixiv`：默认为 `Proxy`。
-  - `Spotify`：默认为 `Proxy`。
-  - `Twitch`：默认为 `Proxy`。
-  - `Youtube`：默认为 `Proxy`。
-  - `Z-Library`：默认为 `Proxy`。
-- 社交
-  - `Bluesky`：默认为 `Proxy`。
-  - `LINUX DO`：默认为 `Proxy`。
-  - `Twitter`：默认为 `Proxy`。
-- 云存储
-  - `iCloud`：默认为 `DIRECT`。
-  - `OneDrive`：默认为 `DIRECT`。
-- 技术服务
-  - `Aliyun`：默认为 `DIRECT`。
-  - `Cloudflare`：默认为 `Proxy`。
-  - `Docker`：默认为 `DIRECT`。
-  - `Homebrew`：默认为 `DIRECT`。
-  - `Python`：默认为 `DIRECT`。
-  - `GitHub`：默认为 `Proxy`。
-  - `GitLab`：默认为 `Proxy`。
-- 服务提供商
-  - `Apple`：默认为 `DIRECT`。
-  - `Google`：默认为 `Proxy`。
-  - `Microsoft`：默认为 `DIRECT`。
-- 其他代理组
-  - `Steam`：默认为 `DIRECT`。
-  - `Canva`：默认为 `Proxy`。
-  - `Adobe Activation Service`：默认为 `REJECT`。如果您使用的是正版 Adobe 软件，可选择 `DIRECT` 模式。
-  - `AdBlock`：用于阻止跟踪连接和广告；默认为 `REJECT`。
-  - `Domestic`：包含中国大陆域名和 IP；默认为 `DIRECT`。
-  - `Game Boosting`：加速部分无法通过当前 ISP 稳定联网的游戏；默认为 `DIRECT`。
-  - `Game Unlocking`：解锁部分未向某些地区提供服务的游戏；默认为 `Proxy`。
-  - `Google FCM`：默认为 `Proxy`。
-  - `Others`：默认为 `DIRECT`。若在此代理组中选择代理模式，将代理未被上述代理组列出的全部服务，但不会影响国内连接。
-  - `Safe Browse`：默认为 `Proxy`。
+> [!TIP]
+> 使用前请将 `All Nodes` 策略组中的 `Your Subscription URL` 替换为实际订阅链接。
+
+| 文件 | 说明 | 原始链接 | 镜像链接 |
+| :--- | :--- | :---: | :---: |
+| [surge_configuration.conf](surge_configuration.conf) | 完整 Surge 配置文件。 | [CONF](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/surge_configuration/surge_configuration.conf) | [CONF](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/surge_configuration/surge_configuration.conf) |
+
+## 策略组说明
+
+### 节点选择
+
+| 策略组 | 说明 |
+| :--- | :--- |
+| `Proxy` | 默认代理策略组。用于访问大多数受限 IP 与域名。 |
+| `All Nodes` | 汇总已配置订阅中的全部节点，支持直接选用或供地区策略组筛选。 |
+| `HK/TW/JP/US/SG/UK Nodes` | 按地区（`HK`、`TW`、`JP`、`US`、`SG`、`UK`）筛选订阅节点。 |
+| `Minimum delay` | 自动选择 `All Nodes` 中延迟最低的节点。 |
+| `Fallback` | 按顺序选用 `All Nodes` 中首个可用节点；故障时自动切换。 |
+| `Load Balancing (Hashing)` | 将目标地址相同的请求分配至 `All Nodes` 中的同一节点。 |
+| `Load Balancing (Round Robin)` | 将请求轮询分配至 `All Nodes` 中的不同节点。 |
+
+### 核心策略组
+
+| 策略组 | 默认出口 | 说明 |
+| :--- | :---: | :--- |
+| `Domestic` | `DIRECT` | 中国大陆域名与 IP 段。 |
+| `Others` | `DIRECT` | 未匹配流量兜底。切换为代理后仅代理未列出的非国内服务，不影响国内连接。 |
+| `AdBlock` | `REJECT` | 拦截跟踪连接与广告域名。 |
+| `Adobe Activation Service` | `REJECT` | 使用正版 Adobe 软件时可切换为 `DIRECT`。 |
+| `Safe Browse` | `Proxy` | 安全相关的域名与进程规则。 |
+| `Game Boosting` | `DIRECT` | 优化直连不稳定的游戏联网流量。 |
+| `Game Unlocking` | `Proxy` | 解除部分游戏的地区访问限制。 |
+| `Google FCM` | `Proxy` | — |
+
+<details>
+<summary>展开查看全部 33 个服务分组</summary>
+
+| 分类 | 策略组 | 默认出口 | 说明 |
+| :--- | :--- | :---: | :--- |
+| AI | `ChatGPT` | `Proxy` | — |
+| AI | `Claude` | `Proxy` | — |
+| AI | `Copilot` | `DIRECT` | 切换为代理后 `www.bing.com` 将同步走代理，可能影响 Bing 搜索体验。 |
+| AI | `Gemini` | `Proxy` | — |
+| 通讯 | `Discord` | `Proxy` | 涵盖文本、图片及游戏资源，不含语音频道服务。 |
+| 通讯 | `Telegram` | `Proxy` | — |
+| 媒体 | `Bilibili` | `DIRECT` | — |
+| 媒体 | `Disney` | `Proxy` | — |
+| 媒体 | `DMM` | `Proxy` | — |
+| 媒体 | `Netflix` | `Proxy` | — |
+| 媒体 | `Niconico` | `Proxy` | — |
+| 媒体 | `Pixiv` | `Proxy` | — |
+| 媒体 | `Spotify` | `Proxy` | — |
+| 媒体 | `Twitch` | `Proxy` | — |
+| 媒体 | `Youtube` | `Proxy` | — |
+| 媒体 | `Z-Library` | `Proxy` | — |
+| 社交 | `Bluesky` | `Proxy` | — |
+| 社交 | `LINUX DO` | `Proxy` | — |
+| 社交 | `Twitter` | `Proxy` | — |
+| 云存储 | `iCloud` | `DIRECT` | — |
+| 云存储 | `OneDrive` | `DIRECT` | — |
+| 开发与基础设施 | `Aliyun` | `DIRECT` | — |
+| 开发与基础设施 | `Cloudflare` | `Proxy` | — |
+| 开发与基础设施 | `Docker` | `DIRECT` | — |
+| 开发与基础设施 | `GitHub` | `Proxy` | — |
+| 开发与基础设施 | `GitLab` | `Proxy` | — |
+| 开发与基础设施 | `Homebrew` | `DIRECT` | — |
+| 开发与基础设施 | `Python` | `DIRECT` | — |
+| 平台与应用 | `Apple` | `DIRECT` | — |
+| 平台与应用 | `Google` | `Proxy` | — |
+| 平台与应用 | `Microsoft` | `DIRECT` | — |
+| 平台与应用 | `Steam` | `DIRECT` | — |
+| 平台与应用 | `Canva` | `Proxy` | — |
+
+</details>
