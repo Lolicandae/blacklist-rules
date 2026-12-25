@@ -64,6 +64,8 @@ jobs:
         env:
           PYTHONDONTWRITEBYTECODE: "1"
         run: python workflow_scripts/sync_third_party_rules.py --self-test
+      - name: Check offline repository validation
+        run: python workflow_scripts/sync_third_party_rules.py --check-self-test
       - name: Check actual repository rules and references
         run: python workflow_scripts/sync_third_party_rules.py --check
 

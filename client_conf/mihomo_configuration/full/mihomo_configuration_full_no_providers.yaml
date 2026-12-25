@@ -620,58 +620,111 @@ proxy-groups:
     }
 rules:
   - RULE-SET, adrules, AdBlock
+  - AND,((NETWORK,UDP),(RULE-SET,adrules)),REJECT
   - RULE-SET, private_ip, DIRECT, no-resolve
   - RULE-SET, private_domain, DIRECT
   - RULE-SET, blacklistrules-unlock_game, Game Unlocking
+  - AND,((NETWORK,UDP),(RULE-SET,blacklistrules-unlock_game)),REJECT
   - RULE-SET, blacklistrules-unlock_nogame, Proxy
+  - AND,((NETWORK,UDP),(RULE-SET,blacklistrules-unlock_nogame)),REJECT
   - RULE-SET, blacklistrules-security_domain, Safe Browse
+  - AND,((NETWORK,UDP),(RULE-SET,blacklistrules-security_domain)),REJECT
   - RULE-SET, blacklistrules-security_process, Safe Browse
+  - AND,((NETWORK,UDP),(RULE-SET,blacklistrules-security_process)),REJECT
   - RULE-SET, blacklistrules-boost_game, Game Boosting
+  - AND,((NETWORK,UDP),(RULE-SET,blacklistrules-boost_game)),REJECT
   - RULE-SET, blacklistrules-boost_nogame, Proxy
+  - AND,((NETWORK,UDP),(RULE-SET,blacklistrules-boost_nogame)),REJECT
   - RULE-SET, canva, Canva
+  - AND,((NETWORK,UDP),(RULE-SET,canva)),REJECT
   - RULE-SET, steam, Steam
+  - AND,((NETWORK,UDP),(RULE-SET,steam)),REJECT
   - RULE-SET, adobeactivation, Adobe Activation Service
+  - AND,((NETWORK,UDP),(RULE-SET,adobeactivation)),REJECT
   - RULE-SET, googlefcm, Google FCM
+  - AND,((NETWORK,UDP),(RULE-SET,googlefcm)),REJECT
   - RULE-SET, z-library, Z-Library
+  - AND,((NETWORK,UDP),(RULE-SET,z-library)),REJECT
   - RULE-SET, bluesky, Bluesky
+  - AND,((NETWORK,UDP),(RULE-SET,bluesky)),REJECT
   - RULE-SET, linuxdo, LINUX DO
+  - AND,((NETWORK,UDP),(RULE-SET,linuxdo)),REJECT
   - RULE-SET, twitter_ip, Twitter
+  - AND,((NETWORK,UDP),(RULE-SET,twitter_ip)),REJECT
   - RULE-SET, twitter_domain, Twitter
+  - AND,((NETWORK,UDP),(RULE-SET,twitter_domain)),REJECT
   - RULE-SET, anthropic, Claude
+  - AND,((NETWORK,UDP),(RULE-SET,anthropic)),REJECT
   - RULE-SET, openai, ChatGPT
+  - AND,((NETWORK,UDP),(RULE-SET,openai)),REJECT
   - RULE-SET, copilot_ip, Copilot
+  - AND,((NETWORK,UDP),(RULE-SET,copilot_ip)),REJECT
   - RULE-SET, copilot_domain, Copilot
+  - AND,((NETWORK,UDP),(RULE-SET,copilot_domain)),REJECT
   - RULE-SET, gemini, Gemini
+  - AND,((NETWORK,UDP),(RULE-SET,gemini)),REJECT
   - RULE-SET, github, GitHub
+  - AND,((NETWORK,UDP),(RULE-SET,github)),REJECT
   - RULE-SET, gitlab, GitLab
+  - AND,((NETWORK,UDP),(RULE-SET,gitlab)),REJECT
   - RULE-SET, onedrive, OneDrive
+  - AND,((NETWORK,UDP),(RULE-SET,onedrive)),REJECT
   - RULE-SET, microsoft, Microsoft
+  - AND,((NETWORK,UDP),(RULE-SET,microsoft)),REJECT
   - RULE-SET, discord, Discord
+  - AND,((NETWORK,UDP),(RULE-SET,discord)),REJECT
   - RULE-SET, aliyun, Aliyun
+  - AND,((NETWORK,UDP),(RULE-SET,aliyun)),REJECT
   - RULE-SET, cloudflare, Cloudflare
+  - AND,((NETWORK,UDP),(RULE-SET,cloudflare)),REJECT
   - RULE-SET, docker, Docker
+  - AND,((NETWORK,UDP),(RULE-SET,docker)),REJECT
   - RULE-SET, homebrew, Homebrew
+  - AND,((NETWORK,UDP),(RULE-SET,homebrew)),REJECT
   - RULE-SET, python, Python
+  - AND,((NETWORK,UDP),(RULE-SET,python)),REJECT
   - RULE-SET, icloud, iCloud
+  - AND,((NETWORK,UDP),(RULE-SET,icloud)),REJECT
   - RULE-SET, apple, Apple
+  - AND,((NETWORK,UDP),(RULE-SET,apple)),REJECT
   - RULE-SET, youtube, Youtube
+  - AND,((NETWORK,UDP),(RULE-SET,youtube)),REJECT
   - RULE-SET, google_ip, Google
+  - AND,((NETWORK,UDP),(RULE-SET,google_ip)),REJECT
   - RULE-SET, google_domain, Google
+  - AND,((NETWORK,UDP),(RULE-SET,google_domain)),REJECT
   - RULE-SET, twitch, Twitch
+  - AND,((NETWORK,UDP),(RULE-SET,twitch)),REJECT
   - RULE-SET, niconico, Niconico
+  - AND,((NETWORK,UDP),(RULE-SET,niconico)),REJECT
   - RULE-SET, pixiv, Pixiv
+  - AND,((NETWORK,UDP),(RULE-SET,pixiv)),REJECT
   - RULE-SET, netflix_ip, Netflix
+  - AND,((NETWORK,UDP),(RULE-SET,netflix_ip)),REJECT
   - RULE-SET, netflix_domain, Netflix
+  - AND,((NETWORK,UDP),(RULE-SET,netflix_domain)),REJECT
   - RULE-SET, disney, Disney
+  - AND,((NETWORK,UDP),(RULE-SET,disney)),REJECT
   - RULE-SET, bilibili, Bilibili
+  - AND,((NETWORK,UDP),(RULE-SET,bilibili)),REJECT
   - RULE-SET, spotify, Spotify
+  - AND,((NETWORK,UDP),(RULE-SET,spotify)),REJECT
   - RULE-SET, dmm, DMM
+  - AND,((NETWORK,UDP),(RULE-SET,dmm)),REJECT
   - RULE-SET, telegram_ip, Telegram
+  - AND,((NETWORK,UDP),(RULE-SET,telegram_ip)),REJECT
   - RULE-SET, telegram_domain, Telegram
+  - AND,((NETWORK,UDP),(RULE-SET,telegram_domain)),REJECT
   - RULE-SET, gfw, Proxy
+  - AND,((NETWORK,UDP),(RULE-SET,gfw)),REJECT
   - RULE-SET, applications, Domestic
+  - AND,((NETWORK,UDP),(RULE-SET,applications)),REJECT
   - RULE-SET, cn_domain, Domestic
+  - AND,((NETWORK,UDP),(RULE-SET,cn_domain)),REJECT
   - GEOIP, CN, Domestic, no-resolve
+  - AND,((NETWORK,UDP),(GEOIP,CN,no-resolve)),REJECT
+  - NETWORK, UDP, Others
+  - NETWORK, UDP, REJECT
   - MATCH, Others
 rule-anchor:
   ruleProviderYaml: &ruleProviderYaml { type: http, interval: 86400, format: yaml }
