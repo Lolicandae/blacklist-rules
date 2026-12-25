@@ -638,6 +638,8 @@ def render_mihomo_references(text: str, selected: dict, sources: dict, javascrip
         if not rule.search(text):
             raise BuildError(f"Missing Mihomo rule for absent provider: {index}")
         text = rule.sub(lambda match: disable(match[0]), text)
+        guard = re.compile(r'^[ \t]*(?:- |")(?:AND|OR|NOT),[^\n]*\(\s*RULE-SET\s*,\s*' + re.escape(index) + r'\s*\)[^\n]*\n', re.M)
+        text = guard.sub(lambda match: disable(match[0]), text)
     return text
 
 
@@ -840,6 +842,12 @@ def validate_mihomo_references(text: str, selected: dict, sources: dict, javascr
             if len(fields) < 3 or not fields[2] or fields[1] not in providers:
                 raise BuildError(f"Invalid RULE-SET reference: {value}")
             references.setdefault(fields[1], []).append(inactive(match))
+        elif fields[0] in {"AND", "OR", "NOT"}:
+            for nested in re.finditer(r'\(\s*RULE-SET\s*,\s*([^,()]+?)\s*\)', value):
+                target = nested[1].strip()
+                if target not in providers:
+                    raise BuildError(f"Invalid nested RULE-SET reference: {value}")
+                references.setdefault(target, []).append(inactive(match))
         cursor = match.end()
     if plain[cursor:rules.end(1)].strip():
         raise BuildError("Unsupported rules template syntax")
@@ -1463,9 +1471,13 @@ def repository_self_test() -> None:
                 if javascript:
                     providers.append(f'  "{index}": {{\n    ...{template},\n    "behavior": "{behavior}",\n    "url": "{SURGE_URL}{path}",\n    "path": "{cache}"\n  }},\n')
                     rules.append(f'  "RULE-SET, {index}, Custom Policy",\n')
+                    if index == "private_domain":
+                        rules.append(f'  "AND,((NETWORK,UDP),(RULE-SET,{index})),REJECT",\n')
                 else:
                     providers.append(f'  {index}:\n    {{\n      <<: *{template},\n      behavior: {behavior},\n      url: "{SURGE_URL}{path}",\n      path: "{cache}",\n    }}\n')
                     rules.append(f'  - RULE-SET, {index}, Custom Policy\n')
+                    if index == "private_domain":
+                        rules.append(f'  - AND,((NETWORK,UDP),(RULE-SET,{index})),REJECT\n')
             text = ('const ruleProviderYaml = {\n  "type": "http",\n  "format": "yaml",\n  "interval": 86400\n};\nconst ruleProviderMrs = {\n  "type": "http",\n  "format": "mrs",\n  "interval": 86400\n};\nconst ruleProviders = {\n' + "".join(providers) + '};\nconst rules = [\n' + "".join(rules) + '];\n') if javascript else ('rules:\n' + "".join(rules) + 'rule-anchor:\n  ruleProviderYaml: &ruleProviderYaml { type: http, interval: 86400, format: yaml }\n  ruleProviderMrs: &ruleProviderMrs { type: http, interval: 86400, format: mrs }\nrule-providers:\n' + "".join(providers))
             path = root / relative
             path.parent.mkdir(parents=True, exist_ok=True)
@@ -1576,6 +1588,7 @@ def repository_self_test() -> None:
             for before, after in ((b"private_domain.mrs", b"wrong.mrs"), (b"behavior: domain", b"behavior: ipcidr") if relative.endswith(".yaml") else (b'"behavior": "domain"', b'"behavior": "ipcidr"'), (b"format: mrs", b"format: yaml") if relative.endswith(".yaml") else (b'"format": "mrs"', b'"format": "yaml"')):
                 reject(relative, original.replace(before, after, 1))
             reject(relative, original.replace(b"RULE-SET, private_domain, Custom Policy", b"RULE-SET, unknown_provider, Custom Policy", 1))
+            reject(relative, original.replace(b"(RULE-SET,private_domain)", b"(RULE-SET,unknown_provider)", 1))
             reject(relative, None)
         relative = "client_conf/surge_configuration/surge_configuration.conf"
         reject(relative, (root / relative).read_bytes().replace(b"DOMAIN-SET", b"RULE-SET", 1))
