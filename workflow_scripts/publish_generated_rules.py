@@ -23,7 +23,9 @@ SCOPES = {
     "sync": (
         "third_party/clash", "third_party/surge", "third_party/sing-box",
         "third_party/sources.json", "third_party/README.md", "third_party/README.zh-cn.md",
-        "client_conf/mihomo_configuration/mihomo_configuration.yaml",
+        "client_conf/mihomo_configuration/routing/mihomo_configuration_routing.yaml",
+        "client_conf/mihomo_configuration/full/mihomo_configuration_full_no_providers.yaml",
+        "client_conf/mihomo_configuration/full/mihomo_configuration_full_with_providers.yaml",
         "client_conf/mihomo_override/mihomo_override.js",
         "client_conf/mihomo_override/mihomo_override_no_dns.js",
         "client_conf/surge_configuration/surge_configuration.conf",

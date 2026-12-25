@@ -28,16 +28,73 @@
   </tr>
   <tr align="center">
     <td>
-      <a href="mihomo_configuration.yaml">mihomo_configuration.yaml</a>
+      <a href="routing/mihomo_configuration_routing.yaml">mihomo_configuration_routing.yaml</a>
     </td>
     <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/mihomo_configuration.yaml">YAML</a>
+      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/routing/mihomo_configuration_routing.yaml">YAML</a>
     </td>
     <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/mihomo_configuration.yaml">YAML</a>
+      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/routing/mihomo_configuration_routing.yaml">YAML</a>
+    </td>
+  </tr>
+  <tr align="center">
+    <td>
+      <a href="dns/mihomo_configuration_dns.yaml">mihomo_configuration_dns.yaml</a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/dns/mihomo_configuration_dns.yaml">YAML</a>
+    </td>
+    <td>
+      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/dns/mihomo_configuration_dns.yaml">YAML</a>
+    </td>
+  </tr>
+  <tr align="center">
+    <td>
+      <a href="sniffer/mihomo_configuration_sniffer.yaml">mihomo_configuration_sniffer.yaml</a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/sniffer/mihomo_configuration_sniffer.yaml">YAML</a>
+    </td>
+    <td>
+      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/sniffer/mihomo_configuration_sniffer.yaml">YAML</a>
+    </td>
+  </tr>
+  <tr align="center">
+    <td>
+      <a href="tun/mihomo_configuration_tun_route_exclude_address.txt">mihomo_configuration_tun_route_exclude_address.txt</a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/tun/mihomo_configuration_tun_route_exclude_address.txt">TXT</a>
+    </td>
+    <td>
+      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/tun/mihomo_configuration_tun_route_exclude_address.txt">TXT</a>
+    </td>
+  </tr>
+  <tr align="center">
+    <td>
+      <a href="full/mihomo_configuration_full_no_providers.yaml">mihomo_configuration_full_no_providers.yaml</a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/full/mihomo_configuration_full_no_providers.yaml">YAML</a>
+    </td>
+    <td>
+      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/full/mihomo_configuration_full_no_providers.yaml">YAML</a>
+    </td>
+  </tr>
+  <tr align="center">
+    <td>
+      <a href="full/mihomo_configuration_full_with_providers.yaml">mihomo_configuration_full_with_providers.yaml</a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/full/mihomo_configuration_full_with_providers.yaml">YAML</a>
+    </td>
+    <td>
+      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/full/mihomo_configuration_full_with_providers.yaml">YAML</a>
     </td>
   </tr>
 </table>
+
+> 说明：`mihomo_configuration_routing.yaml` 仅保留 `proxy-groups`、`rules` 与 `rule-providers`（展开了所有顶层 YAML 锚点），适用于仅导入策略组与分流规则的自定义配置场景；`mihomo_configuration_dns.yaml` 与 `mihomo_configuration_sniffer.yaml` 为展开锚点且不含外层 `dns:` / `sniffer:` 键的纯片段，适用于客户端单段 YAML 快速编辑；`mihomo_configuration_tun_route_exclude_address.txt` 为每行一个 CIDR（含本地私有网段及 Tailscale 网段），适用于 TUN 排除路由网段的批量导入；`mihomo_configuration_full_no_providers.yaml` 为不含 `proxy-providers` 的完整配置；`mihomo_configuration_full_with_providers.yaml` 为带 `proxy-providers` 占位示例的完整配置。
 
 ## 关于“代理组”
 

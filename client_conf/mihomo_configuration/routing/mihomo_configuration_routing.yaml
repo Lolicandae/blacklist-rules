@@ -1,0 +1,1344 @@
+proxy-groups:
+  - {
+      interval: 720,
+      timeout: 3000,
+      url: "https://www.gstatic.com/generate_204",
+      name: Proxy,
+      type: select,
+      proxies:
+        [
+          All Nodes,
+          Minimum delay,
+          HK Nodes,
+          TW Nodes,
+          JP Nodes,
+          US Nodes,
+          SG Nodes,
+          UK Nodes,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+        ],
+    }
+  - {
+      interval: 720,
+      timeout: 3000,
+      url: "https://www.gstatic.com/generate_204",
+      name: All Nodes,
+      type: select,
+      include-all: true,
+    }
+  - {
+      interval: 720,
+      timeout: 3000,
+      url: "https://www.gstatic.com/generate_204",
+      name: HK Nodes,
+      type: select,
+      include-all: true,
+      filter: "(?i)港|hk|hongkong|hong kong",
+    }
+  - {
+      interval: 720,
+      timeout: 3000,
+      url: "https://www.gstatic.com/generate_204",
+      name: TW Nodes,
+      type: select,
+      include-all: true,
+      filter: "(?i)台|tw|twn|taiwan",
+    }
+  - {
+      interval: 720,
+      timeout: 3000,
+      url: "https://www.gstatic.com/generate_204",
+      name: JP Nodes,
+      type: select,
+      include-all: true,
+      filter: "(?i)日本|jp|japan",
+    }
+  - {
+      interval: 720,
+      timeout: 3000,
+      url: "https://www.gstatic.com/generate_204",
+      name: US Nodes,
+      type: select,
+      include-all: true,
+      filter: "(?i)美国|us|unitedstates|united states",
+    }
+  - {
+      interval: 720,
+      timeout: 3000,
+      url: "https://www.gstatic.com/generate_204",
+      name: SG Nodes,
+      type: select,
+      include-all: true,
+      filter: "(?i)新加坡|sg|Singapore",
+    }
+  - {
+      interval: 720,
+      timeout: 3000,
+      url: "https://www.gstatic.com/generate_204",
+      name: UK Nodes,
+      type: select,
+      include-all: true,
+      filter: "(?i)英国|uk|gbr",
+    }
+  - {
+      timeout: 3000,
+      url: "https://www.gstatic.com/generate_204",
+      name: Minimum delay,
+      type: url-test,
+      include-all: true,
+      tolerance: 20,
+      interval: 300,
+      filter: "^((?!(直连)).)*$",
+      exclude-filter: "剩余流量|remaining-traffic|套餐到期|plan-expired|提前用完买重置包|距离下次重置剩余|remaining-reset",
+    }
+  - {
+      timeout: 3000,
+      url: "https://www.gstatic.com/generate_204",
+      name: Fallback,
+      type: fallback,
+      include-all: true,
+      interval: 300,
+      exclude-filter: "剩余流量|remaining-traffic|套餐到期|plan-expired|提前用完买重置包|距离下次重置剩余|remaining-reset",
+    }
+  - {
+      interval: 720,
+      timeout: 3000,
+      url: "https://www.gstatic.com/generate_204",
+      name: Load Balancing (Hashing),
+      type: load-balance,
+      strategy: consistent-hashing,
+      include-all: true,
+      exclude-filter: "剩余流量|remaining-traffic|套餐到期|plan-expired|提前用完买重置包|距离下次重置剩余|remaining-reset",
+    }
+  - {
+      interval: 720,
+      timeout: 3000,
+      url: "https://www.gstatic.com/generate_204",
+      name: Load Balancing (Round Robin),
+      type: load-balance,
+      strategy: round-robin,
+      include-all: true,
+      exclude-filter: "剩余流量|remaining-traffic|套餐到期|plan-expired|提前用完买重置包|距离下次重置剩余|remaining-reset",
+    }
+  - {
+      url: "https://discord.com",
+      name: Discord,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://telegram.org",
+      name: Telegram,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://chatgpt.com",
+      expected-status: 200,
+      name: ChatGPT,
+      type: select,
+      include-all: true,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://claude.ai",
+      expected-status: 200,
+      name: Claude,
+      type: select,
+      include-all: true,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://copilot.microsoft.com",
+      expected-status: 200,
+      name: Copilot,
+      type: select,
+      include-all: true,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          DIRECT,
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+        ],
+    }
+  - {
+      url: "https://gemini.google.com",
+      expected-status: 200,
+      name: Gemini,
+      type: select,
+      include-all: true,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://bilibili.com",
+      name: Bilibili,
+      type: select,
+      include-all: true,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          DIRECT,
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+        ],
+    }
+  - {
+      url: "https://disney.com",
+      expected-status: 200,
+      name: Disney,
+      type: select,
+      include-all: true,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://dmm.com",
+      expected-status: 200,
+      name: DMM,
+      type: select,
+      include-all: true,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://netflix.com",
+      expected-status: 200,
+      name: Netflix,
+      type: select,
+      include-all: true,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://niconico.com",
+      expected-status: 200,
+      name: Niconico,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://pixiv.net",
+      expected-status: 200,
+      name: Pixiv,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://spotify.com",
+      expected-status: 200,
+      name: Spotify,
+      type: select,
+      include-all: true,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://twitch.tv",
+      name: Twitch,
+      type: select,
+      include-all: true,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://youtube.com",
+      name: Youtube,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://z-library.sk",
+      name: Z-Library,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://bsky.app",
+      name: Bluesky,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://linux.do",
+      name: LINUX DO,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://x.com",
+      name: Twitter,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://icloud.com",
+      name: iCloud,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          DIRECT,
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+        ],
+    }
+  - {
+      url: "https://onedrive.com",
+      name: OneDrive,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          DIRECT,
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+        ],
+    }
+  - {
+      url: "https://aliyun.com",
+      name: Aliyun,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          DIRECT,
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+        ],
+    }
+  - {
+      url: "https://cloudflare.com",
+      name: Cloudflare,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://docker.com",
+      name: Docker,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          DIRECT,
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+        ],
+    }
+  - {
+      url: "https://brew.sh",
+      name: Homebrew,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          DIRECT,
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+        ],
+    }
+  - {
+      url: "https://www.python.org",
+      name: Python,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          DIRECT,
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+        ],
+    }
+  - {
+      url: "https://github.com",
+      name: GitHub,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://gitlab.com",
+      name: GitLab,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://apple.com",
+      name: Apple,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          DIRECT,
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+        ],
+    }
+  - {
+      url: "https://google.com",
+      name: Google,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://microsoft.com",
+      name: Microsoft,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          DIRECT,
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+        ],
+    }
+  - {
+      url: "https://store.steampowered.com",
+      name: Steam,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          DIRECT,
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+        ],
+    }
+  - {
+      url: "https://www.canva.com",
+      name: Canva,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://dns.aliyun.com",
+      name: Adobe Activation Service,
+      type: select,
+      proxies: [REJECT, DIRECT, Proxy],
+    }
+  - {
+      url: "https://dns.aliyun.com",
+      name: AdBlock,
+      type: select,
+      proxies: [REJECT, DIRECT, Proxy],
+    }
+  - {
+      url: "https://dns.alidns.com",
+      name: Domestic,
+      type: select,
+      proxies:
+        [
+          DIRECT,
+          Proxy,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+        ],
+    }
+  - {
+      url: "https://www.gstatic.com/generate_204",
+      name: Game Boosting,
+      type: select,
+      include-all: true,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          DIRECT,
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+        ],
+    }
+  - {
+      url: "https://www.gstatic.com/generate_204",
+      name: Game Unlocking,
+      type: select,
+      include-all: true,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://mtalk.google.com",
+      name: Google FCM,
+      type: select,
+      include-all: true,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+  - {
+      url: "https://www.gstatic.com/generate_204",
+      name: Others,
+      type: select,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          DIRECT,
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+        ],
+    }
+  - {
+      url: "https://www.gstatic.com/generate_204",
+      name: Safe Browse,
+      type: select,
+      include-all: true,
+      interval: 720,
+      timeout: 3000,
+      proxies:
+        [
+          Proxy,
+          All Nodes,
+          Minimum delay,
+          Fallback,
+          Load Balancing (Hashing),
+          Load Balancing (Round Robin),
+          DIRECT,
+        ],
+    }
+rules:
+  - RULE-SET, adrules, AdBlock
+  - RULE-SET, private_ip, DIRECT, no-resolve
+  - RULE-SET, private_domain, DIRECT
+  - RULE-SET, blacklistrules-unlock_game, Game Unlocking
+  - RULE-SET, blacklistrules-unlock_nogame, Proxy
+  - RULE-SET, blacklistrules-security_domain, Safe Browse
+  - RULE-SET, blacklistrules-security_process, Safe Browse
+  - RULE-SET, blacklistrules-boost_game, Game Boosting
+  - RULE-SET, blacklistrules-boost_nogame, Proxy
+  - RULE-SET, canva, Canva
+  - RULE-SET, steam, Steam
+  - RULE-SET, adobeactivation, Adobe Activation Service
+  - RULE-SET, googlefcm, Google FCM
+  - RULE-SET, z-library, Z-Library
+  - RULE-SET, bluesky, Bluesky
+  - RULE-SET, linuxdo, LINUX DO
+  - RULE-SET, twitter_ip, Twitter
+  - RULE-SET, twitter_domain, Twitter
+  - RULE-SET, anthropic, Claude
+  - RULE-SET, openai, ChatGPT
+  - RULE-SET, copilot_ip, Copilot
+  - RULE-SET, copilot_domain, Copilot
+  - RULE-SET, gemini, Gemini
+  - RULE-SET, github, GitHub
+  - RULE-SET, gitlab, GitLab
+  - RULE-SET, onedrive, OneDrive
+  - RULE-SET, microsoft, Microsoft
+  - RULE-SET, discord, Discord
+  - RULE-SET, aliyun, Aliyun
+  - RULE-SET, cloudflare, Cloudflare
+  - RULE-SET, docker, Docker
+  - RULE-SET, homebrew, Homebrew
+  - RULE-SET, python, Python
+  - RULE-SET, icloud, iCloud
+  - RULE-SET, apple, Apple
+  - RULE-SET, youtube, Youtube
+  - RULE-SET, google_ip, Google
+  - RULE-SET, google_domain, Google
+  - RULE-SET, twitch, Twitch
+  - RULE-SET, niconico, Niconico
+  - RULE-SET, pixiv, Pixiv
+  - RULE-SET, netflix_ip, Netflix
+  - RULE-SET, netflix_domain, Netflix
+  - RULE-SET, disney, Disney
+  - RULE-SET, bilibili, Bilibili
+  - RULE-SET, spotify, Spotify
+  - RULE-SET, dmm, DMM
+  - RULE-SET, telegram_ip, Telegram
+  - RULE-SET, telegram_domain, Telegram
+  - RULE-SET, gfw, Proxy
+  - RULE-SET, applications, Domestic
+  - RULE-SET, cn_domain, Domestic
+  - GEOIP, CN, Domestic, no-resolve
+  - MATCH, Others
+rule-providers:
+  adrules:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/cats-team/adrules/adrules_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/cats-team/adrules/adrules_domain.mrs",
+    }
+  private_ip:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: ipcidr,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/private/private_ip.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/private/private_ip.mrs",
+    }
+  private_domain:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/private/private_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/private/private_domain.mrs",
+    }
+  blacklistrules-unlock_game:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/clash/blockedgames_domainonly.mrs",
+      path: "./ruleset/Lolicandae/blockedgames_domainonly.mrs",
+    }
+  blacklistrules-unlock_nogame:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/clash/blockeddomains_nogame_domainonly.mrs",
+      path: "./ruleset/Lolicandae/blockeddomains_nogame_domainonly.mrs",
+    }
+  blacklistrules-security_domain:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/clash/anonymityservice_domainonly.mrs",
+      path: "./ruleset/Lolicandae/anonymityservice_domainonly.mrs",
+    }
+  blacklistrules-security_process:
+    {
+      type: http,
+      interval: 86400,
+      format: yaml,
+      behavior: classical,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/clash/anonymityservice_processnameonly.yaml",
+      path: "./ruleset/Lolicandae/anonymityservice_processnameonly.yaml",
+    }
+  blacklistrules-boost_game:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.mrs",
+      path: "./ruleset/Lolicandae/slowdomains_gameonly_domainonly.mrs",
+    }
+  blacklistrules-boost_nogame:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.mrs",
+      path: "./ruleset/Lolicandae/slowdomains_nogame_domainonly.mrs",
+    }
+  steam:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/peiyingyao/steam/steam_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/peiyingyao/steam/steam_domain.mrs",
+    }
+  canva:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/canva/canva_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/canva/canva_domain.mrs",
+    }
+  copilot_ip:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: ipcidr,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/peiyingyao/copilot/copilot_ip.mrs",
+      path: "./ruleset/Lolicandae/third_party/peiyingyao/copilot/copilot_ip.mrs",
+    }
+  copilot_domain:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/peiyingyao/copilot/copilot_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/peiyingyao/copilot/copilot_domain.mrs",
+    }
+  gemini:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/google-gemini/google-gemini_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/google-gemini/google-gemini_domain.mrs",
+    }
+  adobeactivation:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/adobe-activation/adobe-activation_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/adobe-activation/adobe-activation_domain.mrs",
+    }
+  googlefcm:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/googlefcm/googlefcm_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/googlefcm/googlefcm_domain.mrs",
+    }
+  z-library:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/z-library/z-library_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/z-library/z-library_domain.mrs",
+    }
+  bluesky:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/other/clash/bluesky/bluesky.mrs",
+      path: "./ruleset/Lolicandae/bluesky.mrs",
+    }
+  linuxdo:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/linuxdo/linuxdo_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/linuxdo/linuxdo_domain.mrs",
+    }
+  twitter_ip:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: ipcidr,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/twitter/twitter_ip.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/twitter/twitter_ip.mrs",
+    }
+  twitter_domain:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/twitter/twitter_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/twitter/twitter_domain.mrs",
+    }
+  github:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/github/github_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/github/github_domain.mrs",
+    }
+  gitlab:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/gitlab/gitlab_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/gitlab/gitlab_domain.mrs",
+    }
+  onedrive:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/onedrive/onedrive_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/onedrive/onedrive_domain.mrs",
+    }
+  microsoft:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/peiyingyao/microsoft/microsoft_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/peiyingyao/microsoft/microsoft_domain.mrs",
+    }
+  openai:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/openai/openai_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/openai/openai_domain.mrs",
+    }
+  anthropic:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/anthropic/anthropic_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/anthropic/anthropic_domain.mrs",
+    }
+  discord:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/discord/discord_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/discord/discord_domain.mrs",
+    }
+  aliyun:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/aliyun/aliyun_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/aliyun/aliyun_domain.mrs",
+    }
+  cloudflare:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/cloudflare/cloudflare_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/cloudflare/cloudflare_domain.mrs",
+    }
+  docker:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/docker/docker_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/docker/docker_domain.mrs",
+    }
+  homebrew:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/homebrew/homebrew_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/homebrew/homebrew_domain.mrs",
+    }
+  python:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/python/python_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/python/python_domain.mrs",
+    }
+  icloud:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/icloud/icloud_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/icloud/icloud_domain.mrs",
+    }
+  apple:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/apple/apple_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/apple/apple_domain.mrs",
+    }
+  youtube:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/youtube/youtube_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/youtube/youtube_domain.mrs",
+    }
+  google_ip:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: ipcidr,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/peiyingyao/google/google_ip.mrs",
+      path: "./ruleset/Lolicandae/third_party/peiyingyao/google/google_ip.mrs",
+    }
+  google_domain:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/peiyingyao/google/google_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/peiyingyao/google/google_domain.mrs",
+    }
+  twitch:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/twitch/twitch_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/twitch/twitch_domain.mrs",
+    }
+  niconico:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/niconico/niconico_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/niconico/niconico_domain.mrs",
+    }
+  pixiv:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/peiyingyao/pixiv/pixiv_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/peiyingyao/pixiv/pixiv_domain.mrs",
+    }
+  netflix_ip:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: ipcidr,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/netflix/netflix_ip.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/netflix/netflix_ip.mrs",
+    }
+  netflix_domain:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/netflix/netflix_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/netflix/netflix_domain.mrs",
+    }
+  disney:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/disney/disney_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/disney/disney_domain.mrs",
+    }
+  bilibili:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/bilibili/bilibili_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/bilibili/bilibili_domain.mrs",
+    }
+  spotify:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/spotify/spotify_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/spotify/spotify_domain.mrs",
+    }
+  dmm:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/dmm/dmm_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/dmm/dmm_domain.mrs",
+    }
+  telegram_ip:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: ipcidr,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/peiyingyao/telegram/telegram_ip.mrs",
+      path: "./ruleset/Lolicandae/third_party/peiyingyao/telegram/telegram_ip.mrs",
+    }
+  telegram_domain:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/peiyingyao/telegram/telegram_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/peiyingyao/telegram/telegram_domain.mrs",
+    }
+  gfw:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/gfw/gfw_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/gfw/gfw_domain.mrs",
+    }
+  applications:
+    {
+      type: http,
+      interval: 86400,
+      format: yaml,
+      behavior: classical,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/loyalsoldier/applications/applications_process.yaml",
+      path: "./ruleset/Lolicandae/third_party/loyalsoldier/applications/applications_process.yaml",
+    }
+  cn_domain:
+    {
+      type: http,
+      interval: 86400,
+      format: mrs,
+      behavior: domain,
+      url: "https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/third_party/clash/metacubex/cn/cn_domain.mrs",
+      path: "./ruleset/Lolicandae/third_party/metacubex/cn/cn_domain.mrs",
+    }
