@@ -28,16 +28,73 @@ This file is mainly designed to proxy these following:
   </tr>
   <tr align="center">
     <td>
-      <a href="mihomo_configuration.yaml">mihomo_configuration.yaml</a>
+      <a href="routing/mihomo_configuration_routing.yaml">mihomo_configuration_routing.yaml</a>
     </td>
     <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/mihomo_configuration.yaml">YAML</a>
+      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/routing/mihomo_configuration_routing.yaml">YAML</a>
     </td>
     <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/mihomo_configuration.yaml">YAML</a>
+      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/routing/mihomo_configuration_routing.yaml">YAML</a>
+    </td>
+  </tr>
+  <tr align="center">
+    <td>
+      <a href="dns/mihomo_configuration_dns.yaml">mihomo_configuration_dns.yaml</a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/dns/mihomo_configuration_dns.yaml">YAML</a>
+    </td>
+    <td>
+      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/dns/mihomo_configuration_dns.yaml">YAML</a>
+    </td>
+  </tr>
+  <tr align="center">
+    <td>
+      <a href="sniffer/mihomo_configuration_sniffer.yaml">mihomo_configuration_sniffer.yaml</a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/sniffer/mihomo_configuration_sniffer.yaml">YAML</a>
+    </td>
+    <td>
+      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/sniffer/mihomo_configuration_sniffer.yaml">YAML</a>
+    </td>
+  </tr>
+  <tr align="center">
+    <td>
+      <a href="tun/mihomo_configuration_tun_route_exclude_address.txt">mihomo_configuration_tun_route_exclude_address.txt</a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/tun/mihomo_configuration_tun_route_exclude_address.txt">TXT</a>
+    </td>
+    <td>
+      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/tun/mihomo_configuration_tun_route_exclude_address.txt">TXT</a>
+    </td>
+  </tr>
+  <tr align="center">
+    <td>
+      <a href="full/mihomo_configuration_full_no_providers.yaml">mihomo_configuration_full_no_providers.yaml</a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/full/mihomo_configuration_full_no_providers.yaml">YAML</a>
+    </td>
+    <td>
+      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/full/mihomo_configuration_full_no_providers.yaml">YAML</a>
+    </td>
+  </tr>
+  <tr align="center">
+    <td>
+      <a href="full/mihomo_configuration_full_with_providers.yaml">mihomo_configuration_full_with_providers.yaml</a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/full/mihomo_configuration_full_with_providers.yaml">YAML</a>
+    </td>
+    <td>
+      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/full/mihomo_configuration_full_with_providers.yaml">YAML</a>
     </td>
   </tr>
 </table>
+
+> Note: `mihomo_configuration_routing.yaml` keeps only `proxy-groups`, `rules`, and `rule-providers` (with all top-level YAML anchors expanded) for importing routing rules and proxy groups without extra top-level keys. `mihomo_configuration_dns.yaml` and `mihomo_configuration_sniffer.yaml` are anchor-free fragments without outer `dns:` / `sniffer:` keys for per-section YAML quick edit. `mihomo_configuration_tun_route_exclude_address.txt` lists one CIDR per line (private and Tailscale ranges) for batch-importing TUN route exclude addresses. `mihomo_configuration_full_no_providers.yaml` is the full configuration without `proxy-providers`, and `mihomo_configuration_full_with_providers.yaml` includes placeholder `proxy-providers`.
 
 ## About "Proxy Groups"
 

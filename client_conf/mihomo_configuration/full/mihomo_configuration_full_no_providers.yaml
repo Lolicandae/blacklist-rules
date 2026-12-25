@@ -1,31 +1,10 @@
-proxy-providers:
-  AirPort_01:
-    type: http
-    interval: 1440
-    health-check:
-      enable: true
-      url: https://www.gstatic.com/generate_204
-      interval: 300
-    url: "Your Subscription's URL."
-  AirPort_02:
-    type: http
-    interval: 1440
-    health-check:
-      enable: true
-      url: https://www.gstatic.com/generate_204
-      interval: 300
-    url: "Your Subscription's URL."
-
 geox-url:
-  geoip: "https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.dat"
   geosite: "https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat"
   mmdb: "https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.metadb"
   asn: "https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/GeoLite2-ASN.mmdb"
 unified-delay: true
-geodata-mode: false
 geo-auto-update: true
 geo-update-interval: 24
-global-client-fingerprint: chrome
 
 sniffer:
   enable: true
@@ -340,7 +319,6 @@ proxy-groups:
       name: Fallback,
       type: fallback,
       include-all: true,
-      tolerance: 20,
       interval: 300,
       exclude-filter: "剩余流量|remaining-traffic|套餐到期|plan-expired|提前用完买重置包|距离下次重置剩余|remaining-reset",
     }

@@ -32,7 +32,9 @@ from build_rules import BuildError, Rule, render_items, render_json_rules, self_
 ROOT = Path(__file__).resolve().parents[1]
 FORMATS = {"clash": ".yaml", "surge": ".list", "sing-box": ".json"}
 MIHOMO_CLIENTS = (
-    ("client_conf/mihomo_configuration/mihomo_configuration.yaml", False),
+    ("client_conf/mihomo_configuration/routing/mihomo_configuration_routing.yaml", False),
+    ("client_conf/mihomo_configuration/full/mihomo_configuration_full_no_providers.yaml", False),
+    ("client_conf/mihomo_configuration/full/mihomo_configuration_full_with_providers.yaml", False),
     ("client_conf/mihomo_override/mihomo_override.js", True),
     ("client_conf/mihomo_override/mihomo_override_no_dns.js", True),
 )
@@ -624,6 +626,8 @@ def render_mihomo_references(text: str, selected: dict, sources: dict, javascrip
         template = blocks[0][0]
         if path:
             template = template.replace("ruleProviderYaml", "ruleProviderMrs") if native else template.replace("ruleProviderMrs", "ruleProviderYaml")
+            if not javascript and "ruleProvider" not in template:
+                template = re.sub(r'(\bformat:[ \t]*)(?:yaml|mrs)\b', lambda match: match[1] + ("mrs" if native else "yaml"), template)
             template = re.sub(r'((?:"url"|url):[ \t]*")[^"]*(")', lambda match: match[1] + SURGE_URL + path + match[2], template)
             cache = "./ruleset/Lolicandae/third_party/" + path.removeprefix("clash/")
             template = re.sub(r'((?:"path"|path):[ \t]*")[^"]*(")', lambda match: match[1] + cache + match[2], template)
@@ -785,16 +789,18 @@ def validate_mihomo_references(text: str, selected: dict, sources: dict, javascr
             result[match[1]] = json.loads(value) if value.startswith('"') else value
         return result
 
+    anchored = javascript or bool(re.search(r'^rule-anchor:\n', plain, re.M))
     templates = {}
-    for name in ("ruleProviderYaml", "ruleProviderMrs"):
-        if javascript:
-            match = section(r'^const ' + name + r' = (\{\n.*?^\});\n', name)
-            templates[name] = json.loads(match[1], object_pairs_hook=unique_object)
-        else:
-            match = section(r'^  ' + name + r': &' + name + r' \{ ([^\n{}]+) \}\n', name)
-            templates[name] = yaml_fields("\n".join(match[1].split(",")))
-        if not isinstance(templates[name], dict) or templates[name].get("type") != "http" or templates[name].get("format") != ("yaml" if name.endswith("Yaml") else "mrs"):
-            raise BuildError(f"Invalid {name} type/format")
+    if anchored:
+        for name in ("ruleProviderYaml", "ruleProviderMrs"):
+            if javascript:
+                match = section(r'^const ' + name + r' = (\{\n.*?^\});\n', name)
+                templates[name] = json.loads(match[1], object_pairs_hook=unique_object)
+            else:
+                match = section(r'^  ' + name + r': &' + name + r' \{ ([^\n{}]+) \}\n', name)
+                templates[name] = yaml_fields("\n".join(match[1].split(",")))
+            if not isinstance(templates[name], dict) or templates[name].get("type") != "http" or templates[name].get("format") != ("yaml" if name.endswith("Yaml") else "mrs"):
+                raise BuildError(f"Invalid {name} type/format")
     container = section(r'^const ruleProviders = \{\n(.*?)^\};\n' if javascript else r'^rule-providers:\n(.*?)(?=^\S|\Z)', "rule-providers")
     pattern = r'^  "([A-Za-z0-9_-]+)": \{\n((?:^    [^\n]*\n)*)^  \},?\n' if javascript else r'^  ([A-Za-z0-9_-]+):\n    \{\n((?:^      [^\n]*\n)*)^    \}\n'
     providers = {}
@@ -805,12 +811,18 @@ def validate_mihomo_references(text: str, selected: dict, sources: dict, javascr
         if plain[cursor:match.start()].strip() or match[1] in providers:
             raise BuildError(f"Unsupported or duplicate provider template: {match[1]}")
         body = match[2]
-        inheritance = re.fullmatch(r'    \.\.\.(ruleProviderYaml|ruleProviderMrs),\n' if javascript else r'      <<: \*(ruleProviderYaml|ruleProviderMrs),\n', body.splitlines(keepends=True)[0] if body else "")
-        if not inheritance:
-            raise BuildError(f"Unsupported provider inheritance: {match[1]}")
-        fields = body[len(inheritance[0]):]
-        attributes = json.loads("{" + re.sub(r',\s*\Z', '', fields) + "}", object_pairs_hook=unique_object) if javascript else yaml_fields(fields)
-        providers[match[1]] = ({**templates[inheritance[1]], **attributes}, inactive(match))
+        if anchored:
+            inheritance = re.fullmatch(r'    \.\.\.(ruleProviderYaml|ruleProviderMrs),\n' if javascript else r'      <<: \*(ruleProviderYaml|ruleProviderMrs),\n', body.splitlines(keepends=True)[0] if body else "")
+            if not inheritance:
+                raise BuildError(f"Unsupported provider inheritance: {match[1]}")
+            fields = body[len(inheritance[0]):]
+            attributes = json.loads("{" + re.sub(r',\s*\Z', '', fields) + "}", object_pairs_hook=unique_object) if javascript else yaml_fields(fields)
+            providers[match[1]] = ({**templates[inheritance[1]], **attributes}, inactive(match))
+        else:
+            attributes = yaml_fields(body)
+            if attributes.get("type") != "http" or attributes.get("format") not in {"yaml", "mrs"} or attributes.get("interval") != "86400":
+                raise BuildError(f"Invalid inline provider type/format/interval: {match[1]}")
+            providers[match[1]] = (attributes, inactive(match))
         cursor = match.end()
     if plain[cursor:container.end(1)].strip():
         raise BuildError("Unsupported rule-providers template syntax")

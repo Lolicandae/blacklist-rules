@@ -31,13 +31,68 @@
   </tr>
   <tr align="center">
     <td>
-      <a href="mihomo_configuration/README.md">mihomo_configuration.yaml</a>
+      <a href="mihomo_configuration/README.md">mihomo_configuration_routing.yaml</a>
     </td>
     <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/mihomo_configuration.yaml">YAML</a>
+      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/routing/mihomo_configuration_routing.yaml">YAML</a>
     </td>
     <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/mihomo_configuration.yaml">YAML</a>
+      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/routing/mihomo_configuration_routing.yaml">YAML</a>
+    </td>
+  </tr>
+  <tr align="center">
+    <td>
+      <a href="mihomo_configuration/README.md">mihomo_configuration_dns.yaml</a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/dns/mihomo_configuration_dns.yaml">YAML</a>
+    </td>
+    <td>
+      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/dns/mihomo_configuration_dns.yaml">YAML</a>
+    </td>
+  </tr>
+  <tr align="center">
+    <td>
+      <a href="mihomo_configuration/README.md">mihomo_configuration_sniffer.yaml</a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/sniffer/mihomo_configuration_sniffer.yaml">YAML</a>
+    </td>
+    <td>
+      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/sniffer/mihomo_configuration_sniffer.yaml">YAML</a>
+    </td>
+  </tr>
+  <tr align="center">
+    <td>
+      <a href="mihomo_configuration/README.md">mihomo_configuration_tun_route_exclude_address.txt</a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/tun/mihomo_configuration_tun_route_exclude_address.txt">TXT</a>
+    </td>
+    <td>
+      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/tun/mihomo_configuration_tun_route_exclude_address.txt">TXT</a>
+    </td>
+  </tr>
+  <tr align="center">
+    <td>
+      <a href="mihomo_configuration/README.md">mihomo_configuration_full_no_providers.yaml</a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/full/mihomo_configuration_full_no_providers.yaml">YAML</a>
+    </td>
+    <td>
+      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/full/mihomo_configuration_full_no_providers.yaml">YAML</a>
+    </td>
+  </tr>
+  <tr align="center">
+    <td>
+      <a href="mihomo_configuration/README.md">mihomo_configuration_full_with_providers.yaml</a>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/full/mihomo_configuration_full_with_providers.yaml">YAML</a>
+    </td>
+    <td>
+      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/full/mihomo_configuration_full_with_providers.yaml">YAML</a>
     </td>
   </tr>
   <tr align="center">
