@@ -1,38 +1,29 @@
-# mihomo
+[Repository Home](../../README.md) / [Client Configurations](../README.md) / **mihomo**
 
-**Select your Language: English | [简体中文](README.zh-cn.md)**
+<h1 align="center">Mihomo Base Core Configuration</h1>
 
-Please report problems or share suggestions in this repository's [Issues](https://github.com/Lolicandae/blacklist-rules/issues).
+<p align="center">Base <strong>Mihomo (Clash Meta)</strong> YAML core template with local proxy ports, TUN, DNS, traffic sniffer, and RESTful controller settings</p>
 
-## Note
+<p align="center">English | <a href="README.zh-cn.md">简体中文</a></p>
 
-This is a base configuration template for mihomo. It includes local proxy ports, TUN, DNS, traffic sniffing, and dashboard settings. Add your proxy nodes or subscriptions, proxy groups, and routing rules before use.
+<p align="center">
+  <a href="#subscriptions">Subscriptions</a> ·
+  <a href="#deployment-steps">Deployment Steps</a>
+</p>
 
-## Configuration subscriptions
+## Subscriptions
 
-> **Note**: CDN links may lag due to caching. Use the original links if you need the latest files.
+> [!NOTE]
+> CDN links may lag due to caching. Prefer the Raw links when you need the latest files.
 
-<table>
-  <tr align="center">
-    <td>
-      <b>TYPE</b>
-    </td>
-    <td>
-      <b>Original links</b>
-    </td>
-    <td>
-      <b>CDN links</b>
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="mihomo.yaml">mihomo.yaml</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo/mihomo.yaml">YAML</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo/mihomo.yaml">YAML</a>
-    </td>
-  </tr>
-</table>
+| File | Description | Raw | CDN |
+| :--- | :--- | :---: | :---: |
+| [mihomo.yaml](mihomo.yaml) | Base core template without proxies, proxy groups, or routing rules. | [YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo/mihomo.yaml) | [YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo/mihomo.yaml) |
+
+## Deployment Steps
+
+1. Download `mihomo.yaml` and replace `secret` with a secure controller password.
+2. Configure `proxies` or `proxy-providers`.
+3. Add `proxy-groups` and `rules` (see [Mihomo Configuration Profiles & Fragments](../mihomo_configuration/README.md)), then launch Mihomo.
+
+Please submit issues or suggestions in [Issues](https://github.com/Lolicandae/blacklist-rules/issues).
