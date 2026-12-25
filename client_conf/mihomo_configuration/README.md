@@ -1,157 +1,97 @@
 # mihomo_configuration
 
-**Select your Language: English | [简体中文](README.zh-cn.md)**
+**Language: English | [简体中文](README.zh-cn.md)**
 
-Please report problems or share suggestions in this repository's [Issues](https://github.com/Lolicandae/blacklist-rules/issues).
+Mihomo configuration files and modular fragments for this repository. Please report issues or suggestions in [Issues](https://github.com/Lolicandae/blacklist-rules/issues).
 
-## Note
+## Overview
 
-This file is mainly designed to proxy these following:
+- Routes known blocked IPs and domains through your selected proxy.
+- Unlocks services that are unavailable in your current region.
+- Speeds up services with slow or unstable direct connections from your ISP.
+- Includes per-rule UDP leak protection for TCP-only proxies without blocking domestic UDP or QUIC when your node supports UDP.
 
-- Known IPs or domain that banned by the illegal Firewall you may know;
-- Some application service that not available yet at your current region.
-- Due to slow connection of some application service in current Internet provided by your ISP, cannot load all resources successfully for a long time.
+## Files & Subscriptions
 
-## Configuration subscriptions
+> **Note**: CDN links may lag due to caching. Use the `Raw` links if you need the latest files.
 
-<table>
-  <tr align="center">
-    <td>
-      <b>TYPE</b>
-    </td>
-    <td>
-      <b>Original links</b>
-    </td>
-    <td>
-      <b>CDN links</b>
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="routing/mihomo_configuration_routing.yaml">mihomo_configuration_routing.yaml</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/routing/mihomo_configuration_routing.yaml">YAML</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/routing/mihomo_configuration_routing.yaml">YAML</a>
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="dns/mihomo_configuration_dns.yaml">mihomo_configuration_dns.yaml</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/dns/mihomo_configuration_dns.yaml">YAML</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/dns/mihomo_configuration_dns.yaml">YAML</a>
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="sniffer/mihomo_configuration_sniffer.yaml">mihomo_configuration_sniffer.yaml</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/sniffer/mihomo_configuration_sniffer.yaml">YAML</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/sniffer/mihomo_configuration_sniffer.yaml">YAML</a>
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="tun/mihomo_configuration_tun_route_exclude_address.txt">mihomo_configuration_tun_route_exclude_address.txt</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/tun/mihomo_configuration_tun_route_exclude_address.txt">TXT</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/tun/mihomo_configuration_tun_route_exclude_address.txt">TXT</a>
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="full/mihomo_configuration_full_no_providers.yaml">mihomo_configuration_full_no_providers.yaml</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/full/mihomo_configuration_full_no_providers.yaml">YAML</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/full/mihomo_configuration_full_no_providers.yaml">YAML</a>
-    </td>
-  </tr>
-  <tr align="center">
-    <td>
-      <a href="full/mihomo_configuration_full_with_providers.yaml">mihomo_configuration_full_with_providers.yaml</a>
-    </td>
-    <td>
-      <a href="https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/full/mihomo_configuration_full_with_providers.yaml">YAML</a>
-    </td>
-    <td>
-      <a href="https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/full/mihomo_configuration_full_with_providers.yaml">YAML</a>
-    </td>
-  </tr>
-</table>
+### Full Configurations
 
-> Note: `mihomo_configuration_routing.yaml` keeps only `proxy-groups`, `rules`, and `rule-providers` (with all top-level YAML anchors expanded) for importing routing rules and proxy groups without extra top-level keys. `mihomo_configuration_dns.yaml` and `mihomo_configuration_sniffer.yaml` are anchor-free fragments without outer `dns:` / `sniffer:` keys for per-section YAML quick edit. `mihomo_configuration_tun_route_exclude_address.txt` lists one CIDR per line (private and Tailscale ranges) for batch-importing TUN route exclude addresses. `mihomo_configuration_full_no_providers.yaml` is the full configuration without `proxy-providers`, and `mihomo_configuration_full_with_providers.yaml` includes placeholder `proxy-providers`.
+| File | Description | Links |
+| :--- | :--- | :---: |
+| [mihomo_configuration_full_no_providers.yaml](full/mihomo_configuration_full_no_providers.yaml) | Complete configuration without `proxy-providers`. | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/full/mihomo_configuration_full_no_providers.yaml) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/full/mihomo_configuration_full_no_providers.yaml) |
+| [mihomo_configuration_full_with_providers.yaml](full/mihomo_configuration_full_with_providers.yaml) | Complete configuration with placeholder `proxy-providers` entries. | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/full/mihomo_configuration_full_with_providers.yaml) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/full/mihomo_configuration_full_with_providers.yaml) |
 
-## About "Proxy Groups"
+### Modular Fragments
 
-- Node selection Groups
-  - `Proxy`: Your main switch, choose a mode first to access most of IPs or domains that banned by the Firewall.
-  - `All Nodes`: You can see all nodes of subscription(s), choose a node (or choose a node in other `[Region] Nodes`).
-  - `HK/TW/JP/US/SG/UK Nodes`: You only can see HK/TW/JP/US/SG/UK nodes of subscription(s), choose a node (otherwise, choose a node in `All Nodes` or other `[Region] Nodes`).
-  - `Minimum delay`: Automatically choose a node which has a minimum delay in `All Nodes`.
-  - `Fallback`: Uses the first available node in `All Nodes`, following the node order. Automatically switches to another available node if the current one fails.
-  - `Load Balancing (Hashing)`: It will assign requests with the same target address to the same proxy node within `All Nodes`.
-  - `Load Balancing (Round Robin)`: It will distribute all requests among different proxy nodes within `All Nodes`.
-- Contact
-  - `Discord`: Include text, picture and game resources, exclude voice channel service. `Proxy` in default.
-  - `Telegram`: `Proxy` in default.
-- AI
-  - `ChatGPT`: `Proxy` in default.
-  - `Claude`: `Proxy` in default.
-  - `Copilot`: `DIRECT` in default. Attention, if you choose proxy mode node in this proxy group, `www.bing.com` will be proxied. It will affect your experience when you search something in bing search engine.
-  - `Gemini`: `Proxy` in default.
-- Media
-  - `Bilibili`: `DIRECT` in default.
-  - `Disney`: `Proxy` in default.
-  - `DMM`: `Proxy` in default.
-  - `Netflix`: `Proxy` in default.
-  - `Niconico`: `Proxy` in default.
-  - `Pixiv`: `Proxy` in default.
-  - `Spotify`: `Proxy` in default.
-  - `Twitch`: `Proxy` in default.
-  - `Youtube`: `Proxy` in default.
-  - `Z-Library`: `Proxy` in default.
-- Social
-  - `Bluesky`: `Proxy` in default.
-  - `LINUX DO`: `Proxy` in default.
-  - `Twitter`: `Proxy` in default.
-- Cloud Storage
-  - `iCloud`: `DIRECT` in default.
-  - `OneDrive`: `DIRECT` in default.
-- Tech
-  - `Aliyun`: `DIRECT` in default.
-  - `Cloudflare`: `Proxy` in default.
-  - `Docker`: `DIRECT` in default.
-  - `Homebrew`: `DIRECT` in default.
-  - `Python`: `DIRECT` in default.
-  - `GitHub`: `Proxy` in default.
-  - `GitLab`: `Proxy` in default.
-- Services Provider
-  - `Apple`: `DIRECT` in default.
-  - `Google`: `Proxy` in default.
-  - `Microsoft`: `DIRECT` in default.
-- Other Groups
-  - `Steam`: `DIRECT` in default.
-  - `Canva`: `Proxy` in default.
-  - `Adobe Activation Service`: `REJECT` in default. You can choose `DIRECT` mode if you're using truly licensed Adobe software.
-  - `AdBlock`: It will block spy connections and advertisements. `REJECT` in default.
-  - `Domestic`: Include CN domains & IPs. `DIRECT` in default.
-  - `Game Boosting`: Boost some game that may not stably connect to the internet provided by your ISP. `DIRECT` in default.
-  - `Game Unlocking`: Unlock some game that not serve for some regions. `Proxy` in default.
-  - `Google FCM`: `Proxy` in default.
-  - `Others`: `DIRECT` in default. If you choose proxy mode in this proxy group, it will proxy all services that are not listed in above proxy groups. It won't affect domestic connections.
-  - `Safe Browse`: `Proxy` in default.
+| File | Description | Links |
+| :--- | :--- | :---: |
+| [mihomo_configuration_routing.yaml](routing/mihomo_configuration_routing.yaml) | Only `proxy-groups`, `rules`, and `rule-providers` with all top-level YAML anchors expanded, for custom imports without extra top-level keys. | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/routing/mihomo_configuration_routing.yaml) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/routing/mihomo_configuration_routing.yaml) |
+| [mihomo_configuration_dns.yaml](dns/mihomo_configuration_dns.yaml) | Anchor-free DNS fragment without the outer `dns:` key, for per-section YAML quick edit. | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/dns/mihomo_configuration_dns.yaml) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/dns/mihomo_configuration_dns.yaml) |
+| [mihomo_configuration_sniffer.yaml](sniffer/mihomo_configuration_sniffer.yaml) | Anchor-free sniffer fragment without the outer `sniffer:` key, for per-section YAML quick edit. | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/sniffer/mihomo_configuration_sniffer.yaml) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/sniffer/mihomo_configuration_sniffer.yaml) |
+| [mihomo_configuration_tun_route_exclude_address.txt](tun/mihomo_configuration_tun_route_exclude_address.txt) | One CIDR per line (private and Tailscale ranges) for batch-importing TUN route exclude addresses. | [Raw](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/client_conf/mihomo_configuration/tun/mihomo_configuration_tun_route_exclude_address.txt) · [CDN](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/client_conf/mihomo_configuration/tun/mihomo_configuration_tun_route_exclude_address.txt) |
+
+## Proxy Groups
+
+### Node Selection
+
+| Group | Description |
+| :--- | :--- |
+| `Proxy` | Main switch. Pick a mode or region here first for most blocked IPs and domains. |
+| `All Nodes` | Lists every node from your subscription(s); pick a single node directly or use a region group. |
+| `HK/TW/JP/US/SG/UK Nodes` | Filters subscription nodes to the corresponding region (`HK`, `TW`, `JP`, `US`, `SG`, or `UK`). |
+| `Minimum delay` | Automatically selects the lowest-latency node in `All Nodes`. |
+| `Fallback` | Uses the first available node in `All Nodes` in order, switching automatically if it fails. |
+| `Load Balancing (Hashing)` | Routes requests to the same target address through the same node in `All Nodes`. |
+| `Load Balancing (Round Robin)` | Distributes requests across nodes in `All Nodes` in turn. |
+
+### Core & Policy Groups
+
+| Group | Default | Notes |
+| :--- | :---: | :--- |
+| `Domestic` | `DIRECT` | Chinese mainland domains and IPs. |
+| `Others` | `DIRECT` | Catch-all for unmatched traffic. Switching it to a proxy routes all unlisted non-domestic services without affecting domestic connections. |
+| `AdBlock` | `REJECT` | Blocks tracking connections and advertisements. |
+| `Adobe Activation Service` | `REJECT` | Switch to `DIRECT` if you use licensed Adobe software. |
+| `Safe Browse` | `Proxy` | Security-related domain and process rules. |
+| `Game Boosting` | `DIRECT` | Accelerates games with unstable direct ISP connectivity. |
+| `Game Unlocking` | `Proxy` | Unlocks region-restricted games. |
+| `Google FCM` | `Proxy` | — |
+
+### Service Groups
+
+| Category | Group | Default | Notes |
+| :--- | :--- | :---: | :--- |
+| AI | `ChatGPT` | `Proxy` | — |
+| AI | `Claude` | `Proxy` | — |
+| AI | `Copilot` | `DIRECT` | Switching to a proxy also proxies `www.bing.com`, which may affect Bing Search. |
+| AI | `Gemini` | `Proxy` | — |
+| Contact | `Discord` | `Proxy` | Covers text, images, and game resources; excludes voice channels. |
+| Contact | `Telegram` | `Proxy` | — |
+| Media | `Bilibili` | `DIRECT` | — |
+| Media | `Disney` | `Proxy` | — |
+| Media | `DMM` | `Proxy` | — |
+| Media | `Netflix` | `Proxy` | — |
+| Media | `Niconico` | `Proxy` | — |
+| Media | `Pixiv` | `Proxy` | — |
+| Media | `Spotify` | `Proxy` | — |
+| Media | `Twitch` | `Proxy` | — |
+| Media | `Youtube` | `Proxy` | — |
+| Media | `Z-Library` | `Proxy` | — |
+| Social | `Bluesky` | `Proxy` | — |
+| Social | `LINUX DO` | `Proxy` | — |
+| Social | `Twitter` | `Proxy` | — |
+| Cloud Storage | `iCloud` | `DIRECT` | — |
+| Cloud Storage | `OneDrive` | `DIRECT` | — |
+| Tech & Dev | `Aliyun` | `DIRECT` | — |
+| Tech & Dev | `Cloudflare` | `Proxy` | — |
+| Tech & Dev | `Docker` | `DIRECT` | — |
+| Tech & Dev | `GitHub` | `Proxy` | — |
+| Tech & Dev | `GitLab` | `Proxy` | — |
+| Tech & Dev | `Homebrew` | `DIRECT` | — |
+| Tech & Dev | `Python` | `DIRECT` | — |
+| Platforms & Apps | `Apple` | `DIRECT` | — |
+| Platforms & Apps | `Google` | `Proxy` | — |
+| Platforms & Apps | `Microsoft` | `DIRECT` | — |
+| Platforms & Apps | `Steam` | `DIRECT` | — |
+| Platforms & Apps | `Canva` | `Proxy` | — |

@@ -10,6 +10,8 @@ This is a base configuration template for mihomo. It includes local proxy ports,
 
 ## Configuration subscriptions
 
+> **Note**: CDN links may lag due to caching. Use the original links if you need the latest files.
+
 <table>
   <tr align="center">
     <td>
