@@ -1,21 +1,34 @@
-# CommonRules Collection - Security Series
+[Repository Home](../../../../README.md) / **Security Rules (sing-box)**
 
-**Select your Language: English | [简体中文](README.zh-cn.md)**
+<h1 align="center">Security Rules (sing-box)</h1>
 
-## Type Ⅰ - DOMAIN ONLY
+<p align="center">Domain and process routing rules for security and anonymity tools in native sing-box JSON format (version 3).</p>
 
- **If you would like to use `anonymityservice_domainonly.json`, you can get it with following links:**
+<p align="center">English | <a href="README.zh-cn.md">简体中文</a></p>
 
-- Original: [View or Download](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/sing-box/anonymityservice_domainonly.json)
-- CDN(maybe 24-hour-delaying sync): [View or Download](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/sing-box/anonymityservice_domainonly.json)
+<p align="center">
+  <a href="#subscriptions">Subscriptions</a> ·
+  <a href="#configuration-example">Configuration Example</a>
+</p>
 
-### Note
+## Subscriptions
 
-**To use `anonymityservice_domainonly.json`, the `format` property should be `source`.**
+> [!NOTE]
+> CDN links may lag due to caching. Prefer the Raw links when you need the latest files.
 
-This file uses version 3 of the JSON rule-set format. `Safe Browse` in the example is an existing outbound tag; replace it as needed.
+| Variant | File | `format` | Raw | CDN |
+| :--- | :--- | :---: | :---: | :---: |
+| Domain Only | `anonymityservice_domainonly.json` | `source` | [JSON](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/sing-box/anonymityservice_domainonly.json) | [JSON](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/sing-box/anonymityservice_domainonly.json) |
+| Process Name Only | `anonymityservice_processnameonly.json` | `source` | [JSON](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/sing-box/anonymityservice_processnameonly.json) | [JSON](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/sing-box/anonymityservice_processnameonly.json) |
 
-### Example
+## Configuration Example
+
+> [!TIP]
+> Replace the `outbound` tag in the example with an existing outbound in your configuration. Files conform to JSON rule-set format version 3.
+>
+> Source `PROCESS-NAME,...` entries are converted to `process_name`. Matching requires local process information; application package names use `package_name` and are not converted automatically.
+
+### Domain Only
 
 ```json
 {
@@ -41,22 +54,7 @@ This file uses version 3 of the JSON rule-set format. `Safe Browse` in the examp
 }
 ```
 
-## Type Ⅱ - PROCESS NAME ONLY
-
- **If you would like to use `anonymityservice_processnameonly.json`, you can get it with following links:**
-
-- Original: [View or Download](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/sing-box/anonymityservice_processnameonly.json)
-- CDN(maybe 24-hour-delaying sync): [View or Download](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/sing-box/anonymityservice_processnameonly.json)
-
-### Note
-
-**To use `anonymityservice_processnameonly.json`, the `format` property should be `source`.**
-
-This file uses version 3 of the JSON rule-set format. `Safe Browse` in the example is an existing outbound tag; replace it as needed.
-
-Source `PROCESS-NAME,...` entries become `process_name`. Matching requires local process information. Application package names use the separate `package_name` field and are not converted automatically here.
-
-### Example
+### Process Name Only
 
 ```json
 {

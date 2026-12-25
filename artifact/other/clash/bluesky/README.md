@@ -1,21 +1,29 @@
-# Other Rules - Bluesky
+[Repository Home](../../../../README.md) / **Bluesky Rules (Clash)**
 
-**Select your Language: English | [简体中文](README.zh-cn.md)**
+<h1 align="center">Bluesky Rules (Clash)</h1>
 
-## For Clash Kernel Only
+<p align="center">Standalone domain routing rules for Bluesky in Clash and Mihomo.</p>
 
-**If you would like to use `bluesky.yaml`, you can get it with the following links:**
+<p align="center">English | <a href="README.zh-cn.md">简体中文</a></p>
 
-- Original: [YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/other/clash/bluesky/bluesky.yaml) · [MRS](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/other/clash/bluesky/bluesky.mrs)
-- CDN (may have a 24-hour sync delay): [YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/other/clash/bluesky/bluesky.yaml) · [MRS](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/other/clash/bluesky/bluesky.mrs)
+<p align="center">
+  <a href="#subscriptions">Subscriptions</a> ·
+  <a href="#configuration-example">Configuration Example</a>
+</p>
 
-### Note
+## Subscriptions
 
-**To use `bluesky.yaml`, the `behavior` property should be `domain`.**
+> [!NOTE]
+> CDN links may lag due to caching. Prefer the Raw links when you need the latest files.
 
-For Mihomo, use the MRS link with `format: mrs` and `behavior: domain`; change the example's URL and cache path to the `.mrs` file.
+| Variant | File | `behavior` | Raw YAML | Raw MRS | CDN YAML | CDN MRS |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| Domain Only | `bluesky.yaml` | `domain` | [YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/other/clash/bluesky/bluesky.yaml) | [MRS](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/other/clash/bluesky/bluesky.mrs) | [YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/other/clash/bluesky/bluesky.yaml) | [MRS](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/other/clash/bluesky/bluesky.mrs) |
 
-### Example
+## Configuration Example
+
+> [!TIP]
+> For Mihomo, prefer the `.mrs` file with `format: mrs` and `behavior: domain`, replacing the URL and cache path in the example with the `.mrs` file.
 
 ```yaml
 rule-providers:

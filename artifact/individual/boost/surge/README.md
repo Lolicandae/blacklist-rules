@@ -1,40 +1,39 @@
-# CommonRules Collection - Boost Series
+[Repository Home](../../../../README.md) / **Boost Rules (Surge)**
 
-**Select your Language: English | [简体中文](README.zh-cn.md)**
+<h1 align="center">Boost Rules (Surge)</h1>
 
-## Type Ⅰ - NO GAME & DOMAIN ONLY
+<p align="center">Domain rules for services with slow or unstable direct ISP connectivity for Surge, separated into non-game and game sets.</p>
 
- **If you would like to use `slowdomains_nogame_domainonly.list`, you can get it with following links:**
+<p align="center">English | <a href="README.zh-cn.md">简体中文</a></p>
 
-- Original: [View or Download](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/surge/slowdomains_nogame_domainonly.list)
-- CDN(maybe 24-hour-delaying sync): [View or Download](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/surge/slowdomains_nogame_domainonly.list)
+<p align="center">
+  <a href="#subscriptions">Subscriptions</a> ·
+  <a href="#configuration-example">Configuration Example</a>
+</p>
 
-### Note
+## Subscriptions
 
-**To use `slowdomains_nogame_domainonly.list`, `behavior` property should be `DOMAIN-SET`.**
+> [!NOTE]
+> CDN links may lag due to caching. Prefer the Raw links when you need the latest files.
 
-### Example
+| Variant | File | Rule Type | Raw | CDN |
+| :--- | :--- | :---: | :---: | :---: |
+| Non-Game & Domain Only | `slowdomains_nogame_domainonly.list` | `DOMAIN-SET` | [LIST](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/surge/slowdomains_nogame_domainonly.list) | [LIST](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/surge/slowdomains_nogame_domainonly.list) |
+| Game Only & Domain Only | `slowdomains_gameonly_domainonly.list` | `DOMAIN-SET` | [LIST](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/surge/slowdomains_gameonly_domainonly.list) | [LIST](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/surge/slowdomains_gameonly_domainonly.list) |
 
-```list
+## Configuration Example
+
+### Non-Game & Domain Only
+
+```ini
 [Rule]
 # > blacklistrules-boost_nogame
 DOMAIN-SET, https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/surge/slowdomains_nogame_domainonly.list, Proxy, update-interval=86400
 ```
 
-## Type Ⅱ - GAME ONLY & DOMAIN ONLY
+### Game Only & Domain Only
 
- **If you would like to use `slowdomains_gameonly_domainonly.list`, you can get it with following links:**
-
-- Original: [View or Download](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/surge/slowdomains_gameonly_domainonly.list)
-- CDN(maybe 24-hour-delaying sync): [View or Download](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/surge/slowdomains_gameonly_domainonly.list)
-
-### Note
-
-**To use `slowdomains_gameonly_domainonly.list`, `behavior` property should be `DOMAIN-SET`.**
-
-### Example
-
-```list
+```ini
 [Rule]
 # > blacklistrules-boost_game
 DOMAIN-SET, https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/surge/slowdomains_gameonly_domainonly.list, Game Boosting, update-interval=86400
