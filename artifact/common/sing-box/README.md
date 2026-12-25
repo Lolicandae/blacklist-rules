@@ -1,21 +1,29 @@
-# BlacklistRules Collection
+[Repository Home](../../../README.md) / **BlacklistRules Collection (sing-box)**
 
-**Select your Language: English | [简体中文](README.zh-cn.md)**
+<h1 align="center">BlacklistRules Collection (sing-box)</h1>
 
-## For sing-box Kernel
+<p align="center">Combined custom domain routing rules in native sing-box JSON format (version 3).</p>
 
- **If you would like to use `blacklistrules_domainonly.json`, you can get it with following links:**
+<p align="center">English | <a href="README.zh-cn.md">简体中文</a></p>
 
-- Original: [View or Download](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/common/sing-box/blacklistrules_domainonly.json)
-- CDN(maybe 24-hour-delaying sync): [View or Download](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/common/sing-box/blacklistrules_domainonly.json)
+<p align="center">
+  <a href="#subscriptions">Subscriptions</a> ·
+  <a href="#configuration-example">Configuration Example</a>
+</p>
 
-### Note
+## Subscriptions
 
-**To use `blacklistrules_domainonly.json`, the `format` property should be `source`.**
+> [!NOTE]
+> CDN links may lag due to caching. Prefer the Raw links when you need the latest files.
 
-This file uses version 3 of the JSON rule-set format. `Proxy` in the example is an existing outbound tag; replace it as needed.
+| Variant | File | `format` | Raw | CDN |
+| :--- | :--- | :---: | :---: | :---: |
+| Domain Only | `blacklistrules_domainonly.json` | `source` | [JSON](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/common/sing-box/blacklistrules_domainonly.json) | [JSON](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/common/sing-box/blacklistrules_domainonly.json) |
 
-### Example
+## Configuration Example
+
+> [!TIP]
+> Replace the `outbound` tag in the example with an existing outbound in your configuration. Files conform to JSON rule-set format version 3.
 
 ```json
 {

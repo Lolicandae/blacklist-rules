@@ -1,21 +1,28 @@
-# Other Rules - Bluesky
+[Repository Home](../../../../README.md) / **Bluesky Rules (Surge)**
 
-**Select your Language: English | [简体中文](README.zh-cn.md)**
+<h1 align="center">Bluesky Rules (Surge)</h1>
 
-## For Surge Kernel Only
+<p align="center">Standalone domain routing rules for Bluesky in Surge.</p>
 
- **If you would like to use `bluesky.list`, you can get it with following links:**
+<p align="center">English | <a href="README.zh-cn.md">简体中文</a></p>
 
-- Original: [View or Download](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/other/surge/bluesky/bluesky.list)
-- CDN(maybe 24-hour-delaying sync): [View or Download](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/other/surge/bluesky/bluesky.list)
+<p align="center">
+  <a href="#subscriptions">Subscriptions</a> ·
+  <a href="#configuration-example">Configuration Example</a>
+</p>
 
-### Note
+## Subscriptions
 
-**To use `bluesky.list`, `behavior` property should be `DOMAIN-SET`.**
+> [!NOTE]
+> CDN links may lag due to caching. Prefer the Raw links when you need the latest files.
 
-### Example
+| Variant | File | Rule Type | Raw | CDN |
+| :--- | :--- | :---: | :---: | :---: |
+| Domain Only | `bluesky.list` | `DOMAIN-SET` | [LIST](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/other/surge/bluesky/bluesky.list) | [LIST](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/other/surge/bluesky/bluesky.list) |
 
-```list
+## Configuration Example
+
+```ini
 [Rule]
 # > bluesky
 DOMAIN-SET, https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/other/surge/bluesky/bluesky.list, Bluesky, update-interval=86400

@@ -1,21 +1,32 @@
-# CommonRules Collection - Boost Series
+[Repository Home](../../../../README.md) / **Boost Rules (sing-box)**
 
-**Select your Language: English | [简体中文](README.zh-cn.md)**
+<h1 align="center">Boost Rules (sing-box)</h1>
 
-## Type Ⅰ - NO GAME & DOMAIN ONLY
+<p align="center">Domain rules for services with slow or unstable direct ISP connectivity in native sing-box JSON format (version 3).</p>
 
- **If you would like to use `slowdomains_nogame_domainonly.json`, you can get it with following links:**
+<p align="center">English | <a href="README.zh-cn.md">简体中文</a></p>
 
-- Original: [View or Download](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/sing-box/slowdomains_nogame_domainonly.json)
-- CDN(maybe 24-hour-delaying sync): [View or Download](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/sing-box/slowdomains_nogame_domainonly.json)
+<p align="center">
+  <a href="#subscriptions">Subscriptions</a> ·
+  <a href="#configuration-example">Configuration Example</a>
+</p>
 
-### Note
+## Subscriptions
 
-**To use `slowdomains_nogame_domainonly.json`, the `format` property should be `source`.**
+> [!NOTE]
+> CDN links may lag due to caching. Prefer the Raw links when you need the latest files.
 
-This file uses version 3 of the JSON rule-set format. `Proxy` in the example is an existing outbound tag; replace it as needed.
+| Variant | File | `format` | Raw | CDN |
+| :--- | :--- | :---: | :---: | :---: |
+| Non-Game & Domain Only | `slowdomains_nogame_domainonly.json` | `source` | [JSON](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/sing-box/slowdomains_nogame_domainonly.json) | [JSON](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/sing-box/slowdomains_nogame_domainonly.json) |
+| Game Only & Domain Only | `slowdomains_gameonly_domainonly.json` | `source` | [JSON](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/sing-box/slowdomains_gameonly_domainonly.json) | [JSON](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/sing-box/slowdomains_gameonly_domainonly.json) |
 
-### Example
+## Configuration Example
+
+> [!TIP]
+> Replace the `outbound` tag in the example with an existing outbound in your configuration. Files conform to JSON rule-set format version 3.
+
+### Non-Game & Domain Only
 
 ```json
 {
@@ -41,20 +52,7 @@ This file uses version 3 of the JSON rule-set format. `Proxy` in the example is 
 }
 ```
 
-## Type Ⅱ - GAME ONLY & DOMAIN ONLY
-
- **If you would like to use `slowdomains_gameonly_domainonly.json`, you can get it with following links:**
-
-- Original: [View or Download](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/sing-box/slowdomains_gameonly_domainonly.json)
-- CDN(maybe 24-hour-delaying sync): [View or Download](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/sing-box/slowdomains_gameonly_domainonly.json)
-
-### Note
-
-**To use `slowdomains_gameonly_domainonly.json`, the `format` property should be `source`.**
-
-This file uses version 3 of the JSON rule-set format. `Game Boosting` in the example is an existing outbound tag; replace it as needed.
-
-### Example
+### Game Only & Domain Only
 
 ```json
 {

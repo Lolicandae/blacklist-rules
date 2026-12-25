@@ -1,21 +1,29 @@
-# BlacklistRules Collection
+[Repository Home](../../../README.md) / **BlacklistRules Collection (Clash)**
 
-**Select your Language: English | [简体中文](README.zh-cn.md)**
+<h1 align="center">BlacklistRules Collection (Clash)</h1>
 
-## For Clash Kernel
+<p align="center">Combined custom domain routing rules for Clash and Mihomo.</p>
 
- **If you would like to use `blacklistrules_domainonly.yaml`, you can get it with following links:**
+<p align="center">English | <a href="README.zh-cn.md">简体中文</a></p>
 
-- Original: [YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/common/clash/blacklistrules_domainonly.yaml) · [MRS](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/common/clash/blacklistrules_domainonly.mrs)
-- CDN(maybe 24-hour-delaying sync): [YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/common/clash/blacklistrules_domainonly.yaml) · [MRS](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/common/clash/blacklistrules_domainonly.mrs)
+<p align="center">
+  <a href="#subscriptions">Subscriptions</a> ·
+  <a href="#configuration-example">Configuration Example</a>
+</p>
 
-### Note
+## Subscriptions
 
-**To use `blacklistrules_domainonly.yaml`, `behavior` property should be `domain`.**
+> [!NOTE]
+> CDN links may lag due to caching. Prefer the Raw links when you need the latest files.
 
-For Mihomo, use the MRS link with `format: mrs` and `behavior: domain`; change the example's URL and cache path to the `.mrs` file.
+| Variant | File | `behavior` | Raw YAML | Raw MRS | CDN YAML | CDN MRS |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| Domain Only | `blacklistrules_domainonly.yaml` | `domain` | [YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/common/clash/blacklistrules_domainonly.yaml) | [MRS](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/common/clash/blacklistrules_domainonly.mrs) | [YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/common/clash/blacklistrules_domainonly.yaml) | [MRS](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/common/clash/blacklistrules_domainonly.mrs) |
 
-### Example
+## Configuration Example
+
+> [!TIP]
+> For Mihomo, prefer the `.mrs` file with `format: mrs` and `behavior: domain`, replacing the URL and cache path in the example with the `.mrs` file.
 
 ```yaml
 rule-providers:

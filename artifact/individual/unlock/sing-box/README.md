@@ -1,21 +1,32 @@
-# CommonRules Collection - Unlock Series
+[Repository Home](../../../../README.md) / **Unlock Rules (sing-box)**
 
-**Select your Language: English | [简体中文](README.zh-cn.md)**
+<h1 align="center">Unlock Rules (sing-box)</h1>
 
-## Type Ⅰ - NO GAME & DOMAIN ONLY
+<p align="center">Region-restricted domain and game rules in native sing-box JSON format (version 3).</p>
 
- **If you would like to use `blockeddomains_nogame_domainonly.json`, you can get it with following links:**
+<p align="center">English | <a href="README.zh-cn.md">简体中文</a></p>
 
-- Original: [View or Download](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/sing-box/blockeddomains_nogame_domainonly.json)
-- CDN(maybe 24-hour-delaying sync): [View or Download](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/sing-box/blockeddomains_nogame_domainonly.json)
+<p align="center">
+  <a href="#subscriptions">Subscriptions</a> ·
+  <a href="#configuration-example">Configuration Example</a>
+</p>
 
-### Note
+## Subscriptions
 
-**To use `blockeddomains_nogame_domainonly.json`, the `format` property should be `source`.**
+> [!NOTE]
+> CDN links may lag due to caching. Prefer the Raw links when you need the latest files.
 
-This file uses version 3 of the JSON rule-set format. `Proxy` in the example is an existing outbound tag; replace it as needed.
+| Variant | File | `format` | Raw | CDN |
+| :--- | :--- | :---: | :---: | :---: |
+| Non-Game & Domain Only | `blockeddomains_nogame_domainonly.json` | `source` | [JSON](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/sing-box/blockeddomains_nogame_domainonly.json) | [JSON](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/sing-box/blockeddomains_nogame_domainonly.json) |
+| Game Only & Domain Only | `blockedgames_domainonly.json` | `source` | [JSON](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/sing-box/blockedgames_domainonly.json) | [JSON](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/sing-box/blockedgames_domainonly.json) |
 
-### Example
+## Configuration Example
+
+> [!TIP]
+> Replace the `outbound` tag in the example with an existing outbound in your configuration. Files conform to JSON rule-set format version 3.
+
+### Non-Game & Domain Only
 
 ```json
 {
@@ -41,20 +52,7 @@ This file uses version 3 of the JSON rule-set format. `Proxy` in the example is 
 }
 ```
 
-## Type Ⅱ - GAME ONLY & DOMAIN ONLY
-
- **If you would like to use `blockedgames_domainonly.json`, you can get it with following links:**
-
-- Original: [View or Download](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/unlock/sing-box/blockedgames_domainonly.json)
-- CDN(maybe 24-hour-delaying sync): [View or Download](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/unlock/sing-box/blockedgames_domainonly.json)
-
-### Note
-
-**To use `blockedgames_domainonly.json`, the `format` property should be `source`.**
-
-This file uses version 3 of the JSON rule-set format. `Game Unlocking` in the example is an existing outbound tag; replace it as needed.
-
-### Example
+### Game Only & Domain Only
 
 ```json
 {

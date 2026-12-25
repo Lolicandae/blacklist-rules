@@ -1,21 +1,29 @@
-# Other Rules - Bluesky
+[Repository Home](../../../../README.md) / **Bluesky Rules (sing-box)**
 
-**Select your Language: English | [简体中文](README.zh-cn.md)**
+<h1 align="center">Bluesky Rules (sing-box)</h1>
 
-## For sing-box Kernel Only
+<p align="center">Standalone domain routing rules for Bluesky in native sing-box JSON format (version 3).</p>
 
- **If you would like to use `bluesky.json`, you can get it with following links:**
+<p align="center">English | <a href="README.zh-cn.md">简体中文</a></p>
 
-- Original: [View or Download](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/other/sing-box/bluesky/bluesky.json)
-- CDN(maybe 24-hour-delaying sync): [View or Download](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/other/sing-box/bluesky/bluesky.json)
+<p align="center">
+  <a href="#subscriptions">Subscriptions</a> ·
+  <a href="#configuration-example">Configuration Example</a>
+</p>
 
-### Note
+## Subscriptions
 
-**To use `bluesky.json`, the `format` property should be `source`.**
+> [!NOTE]
+> CDN links may lag due to caching. Prefer the Raw links when you need the latest files.
 
-This file uses version 3 of the JSON rule-set format. `Bluesky` in the example is an existing outbound tag; replace it as needed.
+| Variant | File | `format` | Raw | CDN |
+| :--- | :--- | :---: | :---: | :---: |
+| Domain Only | `bluesky.json` | `source` | [JSON](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/other/sing-box/bluesky/bluesky.json) | [JSON](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/other/sing-box/bluesky/bluesky.json) |
 
-### Example
+## Configuration Example
+
+> [!TIP]
+> Replace the `outbound` tag in the example with an existing outbound in your configuration. Files conform to JSON rule-set format version 3.
 
 ```json
 {

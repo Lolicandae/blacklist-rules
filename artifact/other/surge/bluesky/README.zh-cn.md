@@ -1,21 +1,28 @@
-# 其它规则 - Bluesky
+[仓库首页](../../../../README.zh-cn.md) / **Bluesky 规则（Surge）**
 
-**语言选择：[English](README.md)  | 简体中文**
+<h1 align="center">Bluesky 规则（Surge）</h1>
 
-## 仅适用于 Surge 内核
+<p align="center">适用于 Surge 的独立 Bluesky 域名分流规则。</p>
 
- **如果您需要使用 `bluesky.list` 文件，您可以通过如下超链接进行获取：**
+<p align="center"><a href="README.md">English</a> | 简体中文</p>
 
-- 原始链接：[查看或下载](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/other/surge/bluesky/bluesky.list)
-- 镜像链接（可能会有24小时的延迟）：[查看或下载](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/other/surge/bluesky/bluesky.list)
+<p align="center">
+  <a href="#订阅链接">订阅链接</a> ·
+  <a href="#配置示例">配置示例</a>
+</p>
 
-### 注意事项
+## 订阅链接
 
-**为了能够正常调用 `bluesky.list` 文件，`behavior` 属性应为 `DOMAIN-SET` 字项。**
+> [!NOTE]
+> CDN 镜像链接可能因缓存而存在延迟；如需获取最新版本，请优先使用原始链接（Raw）。
 
-### 示例代码
+| 范围 | 文件 | 规则类型 | 原始链接 | 镜像链接 |
+| :--- | :--- | :---: | :---: | :---: |
+| 仅域名 | `bluesky.list` | `DOMAIN-SET` | [LIST](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/other/surge/bluesky/bluesky.list) | [LIST](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/other/surge/bluesky/bluesky.list) |
 
-```list
+## 配置示例
+
+```ini
 [Rule]
 # > bluesky
 DOMAIN-SET, https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/other/surge/bluesky/bluesky.list, Bluesky, update-interval=86400

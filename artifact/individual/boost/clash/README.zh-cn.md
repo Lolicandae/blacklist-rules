@@ -1,21 +1,32 @@
-# 通用规则合集 - 加速系列
+[仓库首页](../../../../README.zh-cn.md) / **加速规则（Clash）**
 
-**语言选择：[English](README.md)  | 简体中文**
+<h1 align="center">加速规则（Clash）</h1>
 
-## 类型 Ⅰ - 排除游戏且仅域名
+<p align="center">针对直连较慢或不稳定的服务的加速域名规则，分为非游戏与游戏两组。</p>
 
- **如果您需要使用 `slowdomains_nogame_domainonly.yaml` 文件，您可以通过如下超链接进行获取：**
+<p align="center"><a href="README.md">English</a> | 简体中文</p>
 
-- 原始链接：[YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.yaml) · [MRS](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.mrs)
-- 镜像链接（可能会有24小时的延迟）：[YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.yaml) · [MRS](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.mrs)
+<p align="center">
+  <a href="#订阅链接">订阅链接</a> ·
+  <a href="#配置示例">配置示例</a>
+</p>
 
-### 注意事项
+## 订阅链接
 
-**为了能够正常调用 `slowdomains_nogame_domainonly.yaml` 文件，`behavior` 属性应为 `domain` 字项。**
+> [!NOTE]
+> CDN 镜像链接可能因缓存而存在延迟；如需获取最新版本，请优先使用原始链接（Raw）。
 
-Mihomo 可使用上面的 MRS 链接：设置 `format: mrs`、`behavior: domain`，并把示例中的 URL 和缓存路径换成 `.mrs`。
+| 范围 | 文件 | `behavior` | 原始 YAML | 原始 MRS | 镜像 YAML | 镜像 MRS |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| 排除游戏且仅域名 | `slowdomains_nogame_domainonly.yaml` | `domain` | [YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.yaml) | [MRS](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.mrs) | [YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.yaml) | [MRS](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.mrs) |
+| 仅游戏且仅域名 | `slowdomains_gameonly_domainonly.yaml` | `domain` | [YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.yaml) | [MRS](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.mrs) | [YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.yaml) | [MRS](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.mrs) |
 
-### 示例代码:
+## 配置示例
+
+> [!TIP]
+> Mihomo 可优先使用 `.mrs` 文件：配置 `format: mrs`、`behavior: domain`，并将示例中的 URL 与缓存路径替换为 `.mrs` 文件。
+
+### 排除游戏且仅域名
 
 ```yaml
 rule-providers:
@@ -30,24 +41,11 @@ rule-providers:
     }
 ```
 
-## 类型 Ⅱ - 仅游戏且仅域名
-
- **如果您需要使用 `slowdomains_gameonly_domainonly.yaml` 文件，您可以通过如下超链接进行获取：**
-
-- 原始链接：[YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.yaml) · [MRS](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.mrs)
-- 镜像链接（可能会有24小时的延迟）：[YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.yaml) · [MRS](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.mrs)
-
-### 注意事项
-
-**为了能够正常调用 `slowdomains_gameonly_domainonly.yaml` 文件，`behavior` 属性应为 `domain` 字项。**
-
-Mihomo 可使用上面的 MRS 链接：设置 `format: mrs`、`behavior: domain`，并把示例中的 URL 和缓存路径换成 `.mrs`。
-
-### 示例代码
+### 仅游戏且仅域名
 
 ```yaml
 rule-providers:
-  blacklistrules-unlock_game:
+  blacklistrules-boost:
     {
       type: http,
       interval: 86400,

@@ -1,21 +1,28 @@
-# BlacklistRules Collection
+[Repository Home](../../../README.md) / **BlacklistRules Collection (Surge)**
 
-**Select your Language: English | [简体中文](README.zh-cn.md)**
+<h1 align="center">BlacklistRules Collection (Surge)</h1>
 
-## For Surge Kernel
+<p align="center">Combined custom domain routing rules for Surge.</p>
 
- **If you would like to use `blacklistrules_domainonly.list`, you can get it with following links:**
+<p align="center">English | <a href="README.zh-cn.md">简体中文</a></p>
 
-- Original: [View or Download](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/common/surge/blacklistrules_domainonly.list)
-- CDN(maybe 24-hour-delaying sync): [View or Download](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/common/surge/blacklistrules_domainonly.list)
+<p align="center">
+  <a href="#subscriptions">Subscriptions</a> ·
+  <a href="#configuration-example">Configuration Example</a>
+</p>
 
-### Note
+## Subscriptions
 
-**To use `blacklistrules_domainonly.list`, `behavior` property should be `DOMAIN-SET`.**
+> [!NOTE]
+> CDN links may lag due to caching. Prefer the Raw links when you need the latest files.
 
-### Example
+| Variant | File | Rule Type | Raw | CDN |
+| :--- | :--- | :---: | :---: | :---: |
+| Domain Only | `blacklistrules_domainonly.list` | `DOMAIN-SET` | [LIST](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/common/surge/blacklistrules_domainonly.list) | [LIST](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/common/surge/blacklistrules_domainonly.list) |
 
-```list
+## Configuration Example
+
+```ini
 [Rule]
 # > blacklistrules
 DOMAIN-SET, https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/common/surge/blacklistrules_domainonly.list, Proxy, update-interval=86400

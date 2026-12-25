@@ -1,21 +1,32 @@
-# CommonRules Collection - Boost Series
+[Repository Home](../../../../README.md) / **Boost Rules (Clash)**
 
-**Select your Language: English | [简体中文](README.zh-cn.md)**
+<h1 align="center">Boost Rules (Clash)</h1>
 
-## Type Ⅰ - NO GAME & DOMAIN ONLY
+<p align="center">Domain rules for services with slow or unstable direct ISP connectivity, separated into non-game and game sets.</p>
 
- **If you would like to use `slowdomains_nogame_domainonly.yaml`, you can get it with following links:**
+<p align="center">English | <a href="README.zh-cn.md">简体中文</a></p>
 
-- Original: [YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.yaml) · [MRS](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.mrs)
-- CDN(maybe 24-hour-delaying sync): [YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.yaml) · [MRS](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.mrs)
+<p align="center">
+  <a href="#subscriptions">Subscriptions</a> ·
+  <a href="#configuration-example">Configuration Example</a>
+</p>
 
-### Note
+## Subscriptions
 
-**To use `slowdomains_nogame_domainonly.yaml`, `behavior` property should be `domain`.**
+> [!NOTE]
+> CDN links may lag due to caching. Prefer the Raw links when you need the latest files.
 
-For Mihomo, use the MRS link with `format: mrs` and `behavior: domain`; change the example's URL and cache path to the `.mrs` file.
+| Variant | File | `behavior` | Raw YAML | Raw MRS | CDN YAML | CDN MRS |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| Non-Game & Domain Only | `slowdomains_nogame_domainonly.yaml` | `domain` | [YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.yaml) | [MRS](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.mrs) | [YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.yaml) | [MRS](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_nogame_domainonly.mrs) |
+| Game Only & Domain Only | `slowdomains_gameonly_domainonly.yaml` | `domain` | [YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.yaml) | [MRS](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.mrs) | [YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.yaml) | [MRS](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.mrs) |
 
-### Example
+## Configuration Example
+
+> [!TIP]
+> For Mihomo, prefer the `.mrs` file with `format: mrs` and `behavior: domain`, replacing the URL and cache path in the example with the `.mrs` file.
+
+### Non-Game & Domain Only
 
 ```yaml
 rule-providers:
@@ -30,24 +41,7 @@ rule-providers:
     }
 ```
 
-# CommonRules Collection - Boost Series
-
-**Select your Language: English | [简体中文](README.zh-cn.md)**
-
-## Type Ⅱ - GAME ONLY & DOMAIN ONLY
-
- **If you would like to use `slowdomains_gameonly_domainonly.yaml`, you can get it with following links:**
-
-- Original: [YAML](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.yaml) · [MRS](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.mrs)
-- CDN(maybe 24-hour-delaying sync): [YAML](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.yaml) · [MRS](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/boost/clash/slowdomains_gameonly_domainonly.mrs)
-
-### Note
-
-**To use `slowdomains_gameonly_domainonly.yaml`, `behavior` property should be `domain`.**
-
-For Mihomo, use the MRS link with `format: mrs` and `behavior: domain`; change the example's URL and cache path to the `.mrs` file.
-
-### Example
+### Game Only & Domain Only
 
 ```yaml
 rule-providers:

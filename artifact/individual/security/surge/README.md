@@ -1,40 +1,39 @@
-# CommonRules Collection - Unlock Series
+[Repository Home](../../../../README.md) / **Security Rules (Surge)**
 
-**Select your Language: English | [简体中文](README.zh-cn.md)**
+<h1 align="center">Security Rules (Surge)</h1>
 
-## Type Ⅰ - DOMAIN ONLY
+<p align="center">Domain and process routing rules for security and anonymity tools in Surge.</p>
 
- **If you would like to use `anonymityservice_domainonly.list`, you can get it with following links:**
+<p align="center">English | <a href="README.zh-cn.md">简体中文</a></p>
 
-- Original: [View or Download](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/surge/anonymityservice_domainonly.list)
-- CDN(maybe 24-hour-delaying sync): [View or Download](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/surge/anonymityservice_domainonly.list)
+<p align="center">
+  <a href="#subscriptions">Subscriptions</a> ·
+  <a href="#configuration-example">Configuration Example</a>
+</p>
 
-### Note
+## Subscriptions
 
-**To use `anonymityservice_domainonly.list`, `behavior` property should be `DOMAIN-SET`.**
+> [!NOTE]
+> CDN links may lag due to caching. Prefer the Raw links when you need the latest files.
 
-### Example
+| Variant | File | Rule Type | Raw | CDN |
+| :--- | :--- | :---: | :---: | :---: |
+| Domain Only | `anonymityservice_domainonly.list` | `DOMAIN-SET` | [LIST](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/surge/anonymityservice_domainonly.list) | [LIST](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/surge/anonymityservice_domainonly.list) |
+| Process Name Only | `anonymityservice_processnameonly.list` | `RULE-SET` | [LIST](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/surge/anonymityservice_processnameonly.list) | [LIST](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/surge/anonymityservice_processnameonly.list) |
 
-```list
+## Configuration Example
+
+### Domain Only
+
+```ini
 [Rule]
 # > blacklistrules-security_domain
 DOMAIN-SET, https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/surge/anonymityservice_domainonly.list, Safe Browse, update-interval=86400
 ```
 
-## Type Ⅱ - PROCESS NAME ONLY
+### Process Name Only
 
- **If you would like to use `anonymityservice_processnameonly.list`, you can get it with following links:**
-
-- Original: [View or Download](https://raw.githubusercontent.com/Lolicandae/blacklist-rules/main/artifact/individual/security/surge/anonymityservice_processnameonly.list)
-- CDN(maybe 24-hour-delaying sync): [View or Download](https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/surge/anonymityservice_processnameonly.list)
-
-### Note
-
-**To use `anonymityservice_processnameonly.list`, `behavior` property should be `RULE-SET`.**
-
-### Example
-
-```list
+```ini
 [Rule]
 # > blacklistrules-security_process
 RULE-SET, https://fastly.jsdelivr.net/gh/Lolicandae/blacklist-rules@main/artifact/individual/security/surge/anonymityservice_processnameonly.list, Safe Browse, update-interval=86400
